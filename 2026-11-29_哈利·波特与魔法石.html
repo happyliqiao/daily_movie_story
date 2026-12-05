@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哈利·波特与魔法石 · 分段故事梗概 · 2026-11-29</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>哈利·波特与魔法石<span class="year">2001</span></h1>
+    <div class="chips"><span class="chip hot">2026-11-29</span><span class="chip">电影</span><span class="chip">英国/美国</span><span class="chip">奇幻/冒险</span><span class="chip">2001</span><span class="chip">电影片长约 152 分钟，按每 10 分钟一段切分，共 15 段</span><span class="chip">20世纪初，英国霍格沃茨魔法学校</span></div>
+    <div class="logline">孤儿哈利发现自己是巫师，进入霍格沃茨，与朋友们揭开魔法石的秘密，对抗伏地魔的阴谋。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 15 段</h2>
+      <ol><li><a href="#seg1">孤儿觉醒</a></li>
+<li><a href="#seg2">霍格沃茨来信</a></li>
+<li><a href="#seg3">霍格沃茨准备</a></li>
+<li><a href="#seg4">禁林危机解救</a></li>
+<li><a href="#seg5">禁林后续辅导</a></li>
+<li><a href="#seg6">密室之谜揭晓</a></li>
+<li><a href="#seg7">密室真相大白</a></li>
+<li><a href="#seg8">密室真相大白</a></li>
+<li><a href="#seg9">密室之后</a></li>
+<li><a href="#seg10">密室真相揭露</a></li>
+<li><a href="#seg11">密室之谜续探</a></li>
+<li><a href="#seg12">密室真相大白</a></li>
+<li><a href="#seg13">密室真相大白</a></li>
+<li><a href="#seg14">密室守护者真相</a></li>
+<li><a href="#seg15">密室真相大白</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">哈利·波特</span><span class="r">主角</span></div><div class="d">孤儿巫师，寻找父母真相</div></div>
+<div class="person"><div><span class="n">赫敏·格兰杰</span><span class="r">关键配角</span></div><div class="d">聪明女生，哈利的朋友</div></div>
+<div class="person"><div><span class="n">罗恩·韦斯莱</span><span class="r">关键配角</span></div><div class="d">哈利的朋友，乐观的韦斯莱家族成员</div></div>
+<div class="person"><div><span class="n">邓布利多</span><span class="r">关键配角</span></div><div class="d">霍格沃茨校长，哈利的重要导师</div></div>
+<div class="person"><div><span class="n">伏地魔</span><span class="r">对手</span></div><div class="d">黑暗巫师，哈利最大的敌人</div></div>
+<div class="person"><div><span class="n">斯内普</span><span class="r">关键配角</span></div><div class="d">霍格沃茨教师，有复杂背景</div></div>
+<div class="person"><div><span class="n">卢平</span><span class="r">关键配角</span></div><div class="d">霍格沃茨教师，黑魔法防御术教授</div></div>
+<div class="person"><div><span class="n">福吉</span><span class="r">关键配角</span></div><div class="d">魔法部官员，对哈利的事务感兴趣</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">霍格沃茨入学</span><span class="ds">哈利发现自己是巫师，进入霍格沃茨</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">魔法石之谜</span><span class="ds">哈利和朋友们揭开魔法石的神秘力量</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">伏地魔的阴谋</span><span class="ds">哈利发现魔法石与伏地魔的阴谋有关</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>孤儿觉醒</h3>
+  </div>
+  <p>哈利在姨父家醒来，发现一个神秘的信封，里面有一张霍格沃茨魔法学校的入学通知书。他震惊不已，因为自己从未听说过这个学校。哈利回忆起自己儿时的一些奇怪经历，包括在梦中与一个黑巫师的对话。他开始意识到自己可能并不是一个普通的孩子。在姨父的惊讶和姨母的关心下，哈利决定前往霍格沃茨魔法学校。</p>
+  <div class="events"><span class="ev">哈利收到入学通知书</span><span class="ev">哈利回忆怪异经历</span><span class="ev">哈利决定前往霍格沃茨</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>霍格沃茨来信</h3>
+  </div>
+  <p>哈利收到霍格沃茨的入学通知书，内心充满疑惑和激动。他向姨妈和姨父展示信件，但他们对此嗤之以鼻。哈利决定保守秘密，独自研究信件内容，并开始想象霍格沃茨的生活。他在睡前对着信封许下愿望，希望能进入这所神秘的学校。</p>
+  <div class="events"><span class="ev">哈利收到入学通知书</span><span class="ev">哈利保守秘密</span><span class="ev">哈利想象霍格沃茨生活</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>霍格沃茨准备</h3>
+  </div>
+  <p>哈利收到姨父的魔杖，开始学习魔法基础。他在姨父的帮助下，整理行李，准备前往霍格沃茨。哈利在姨父的指导下，学会了如何使用魔杖，并开始学习一些基础的魔法咒语。他们一起整理行李，哈利对即将到来的新生活充满期待。姨父虽然表面上不支持，但内心对哈利的前途感到担忧。哈利在姨父的鼓励下，坚定了前往霍格沃茨的决心。</p>
+  <div class="events"><span class="ev">哈利学习使用魔杖</span><span class="ev">整理行李准备前往霍格沃茨</span><span class="ev">姨父的担忧与鼓励</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:41</span>
+    <h3>禁林危机解救</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在禁林探险中，再次遭遇黑湖怪鸟的袭击。哈利和罗恩使用魔杖对抗，赫敏则寻找逃跑的机会。关键时刻，卢平教授及时出现，用魔法赶走了怪鸟，并教导哈利如何应对危险。三人安全返回学校，对卢平教授的救命之恩感激不尽。</p>
+  <div class="events"><span class="ev">怪鸟袭击</span><span class="ev">卢平教授救援</span><span class="ev">魔法对抗</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:41–00:51</span>
+    <h3>禁林后续辅导</h3>
+  </div>
+  <p>卢平教授在霍格沃茨小礼堂为哈利、罗恩和赫敏三人进行黑魔法防御术辅导，教授他们如何识别和防御摄魂怪。哈利展现出对魔法的天赋，卢平教授对此印象深刻。三人练习防御术时，赫敏意外地发现了摄魂怪的存在，并成功地用魔杖抵挡住了它的攻击。罗恩则因紧张而失误，但最终在赫敏的鼓励下，他也能自信地挥舞魔杖。</p>
+  <div class="events"><span class="ev">卢平教授辅导防御术</span><span class="ev">哈利展现魔法天赋</span><span class="ev">赫敏发现摄魂怪</span><span class="ev">罗恩克服紧张</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:51–01:01</span>
+    <h3>密室之谜揭晓</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在图书馆发现一本关于霍格沃茨秘密的旧书，书中提到了密室的存在。三人根据书中的线索，找到了密室的入口。在密室内，他们遭遇了一只巨大的斯芬克斯，通过回答斯芬克斯的问题，他们得以解开谜题，找到了密室中的宝物。</p>
+  <div class="events"><span class="ev">发现旧书</span><span class="ev">找到密室入口</span><span class="ev">遭遇斯芬克斯</span><span class="ev">解开谜题</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:01–01:11</span>
+    <h3>密室真相大白</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在密室中与斯芬克斯对话，通过回答谜题解开密室之谜。斯芬克斯透露密室守护者是一条巨蛇，并警告他们不要触碰密室中的物品。三人逃离密室，意识到魔法石与密室守护者有关。</p>
+  <div class="events"><span class="ev">解开密室之谜</span><span class="ev">斯芬克斯警告</span><span class="ev">意识到魔法石关联</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:11–01:21</span>
+    <h3>密室真相大白</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在密室中与斯芬克斯对话，通过回答谜题解开密室之谜。斯芬克斯透露密室守护者是一条巨蛇，并警告他们不要触碰密室中的物品。三人逃离密室，意识到魔法石与伏地魔的阴谋有关。哈利在密室中意外获得了一瓶复方汤剂，这是解开密室之谜的关键。他们决定将此事告知邓布利多校长。</p>
+  <div class="events"><span class="ev">斯芬克斯揭露密室守护者</span><span class="ev">哈利获得复方汤剂</span><span class="ev">三人决定告知邓布利多</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:21–01:31</span>
+    <h3>密室之后</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在密室外休息，讨论着斯芬克斯的话。他们决定将密室之事告知邓布利多，三人前往校长办公室。途中，他们在走廊遇到斯内普教授，斯内普警告他们不要打扰邓布利多。到达办公室后，邓布利多听取他们的报告，并告知他们魔法石的秘密。他警告哈利，伏地魔正在寻找魔法石，因为魔法石能赋予拥有者永生。</p>
+  <div class="events"><span class="ev">三人讨论密室之谜</span><span class="ev">告知邓布利多密室真相</span><span class="ev">邓布利多解释魔法石秘密</span><span class="ev">警告哈利伏地魔的威胁</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:31–01:41</span>
+    <h3>密室真相揭露</h3>
+  </div>
+  <p>哈利、罗恩和赫敏向邓布利多报告密室事件，斯内普教授出现，警告他们不要打扰邓布利多。邓布利多听取报告后，表示将调查密室事件，并指示三人继续寻找魔法石。斯内普教授离开后，哈利、罗恩和赫敏讨论魔法石可能与密室事件有关，决定继续寻找线索。</p>
+  <div class="events"><span class="ev">哈利报告密室事件</span><span class="ev">邓布利多指示调查</span><span class="ev">斯内普教授警告</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:41–01:51</span>
+    <h3>密室之谜续探</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在邓布利多办公室外讨论密室之事，决定寻找线索。他们在图书馆查阅书籍，试图找到关于密室守护者的更多信息。赫敏发现一本关于古代魔法仪式的书籍，三人意识到可能需要更多关于魔法石的知识。他们回到宿舍，罗恩无意间发现了一本关于魔法石的旧书，书中提到了一个与魔法石相关的仪式。哈利和赫敏决定将这本书带回图书馆继续研究。</p>
+  <div class="events"><span class="ev">哈利等人讨论密室之事</span><span class="ev">赫敏发现关于古代魔法仪式的书籍</span><span class="ev">罗恩发现关于魔法石的旧书</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:51–02:02</span>
+    <h3>密室真相大白</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在邓布利多办公室外讨论密室之事，决定寻找线索。他们在图书馆查阅书籍，试图找到关于密室守护者的更多信息。赫敏发现一本关于古代魔法仪式的书籍，三人意图从中寻找线索。图书馆管理员卢平教授提醒他们注意安全，并暗示他们可能需要更多时间来解开谜团。三人离开图书馆，赫敏提出一个假设，认为密室守护者可能与魔法石有关。他们决定继续调查，寻找更多证据。</p>
+  <div class="events"><span class="ev">赫敏发现关键书籍</span><span class="ev">卢平教授提醒注意安全</span><span class="ev">赫敏提出假设，认为密室守护者与魔法石有关</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">02:02–02:12</span>
+    <h3>密室真相大白</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在邓布利多办公室外讨论密室之事，决定寻找线索。他们在图书馆查阅书籍，试图找到关于密室守护者的更多信息。赫敏发现一本关于古代魔法仪式的书籍，三人意有所得，但并未找到直接线索。斯内普教授突然出现，警告他们不要打扰邓布利多，并匆匆离开。三人继续寻找，却因图书馆闭馆而未能深入。</p>
+  <div class="events"><span class="ev">三人讨论密室事件</span><span class="ev">查阅书籍寻找线索</span><span class="ev">赫敏发现古代魔法仪式书籍</span><span class="ev">斯内普教授警告离开</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">02:12–02:22</span>
+    <h3>密室守护者真相</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在图书馆找到一本关于古代魔法仪式的书籍，书中提到密室守护者曾是霍格沃茨的创始人之一，他们决定寻找与密室守护者有关的线索。赫敏发现一个隐藏的密室入口，三人小心翼翼地进入，发现密室守护者的雕像和一封神秘的信。信中提到密室守护者需要保护魔法石，哈利意识到密室与魔法石的秘密紧密相连。他们决定将信交给邓布利多。</p>
+  <div class="events"><span class="ev">发现古代魔法仪式书籍</span><span class="ev">找到密室入口</span><span class="ev">发现密室守护者雕像和信</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">02:22–02:32</span>
+    <h3>密室真相大白</h3>
+  </div>
+  <p>哈利、罗恩和赫敏在图书馆找到一本关于古代魔法仪式的书籍，书中提到密室守护者曾是霍格沃茨的创始人之一。他们决定寻找与密室守护者有关的线索。赫敏发现一个隐藏的密室入口，三人小心翼翼地进入密室，发现守护者是一头凶猛的蛇。哈利勇敢地面对蛇，最终成功逃脱。他们意识到密室守护者与魔法石的秘密有关，决定继续寻找线索。</p>
+  <div class="events"><span class="ev">哈利发现密室入口</span><span class="ev">三人进入密室</span><span class="ev">发现密室守护者是一条蛇</span><span class="ev">哈利勇敢面对蛇并逃脱</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>哈利进入霍格沃茨</td></tr><tr><td>约第45分钟</td><td>哈利和朋友们发现魔法石</td></tr><tr><td>约第65分钟</td><td>哈利首次与伏地魔面对面</td></tr><tr><td>约第90分钟</td><td>魔法石被盗，哈利受伤</td></tr><tr><td>约第120分钟</td><td>哈利揭露魔法石的真相</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">成长与勇气</span><span class="theme">友谊与信任</span><span class="theme">善与恶的对立</span><span class="theme">身份与命运</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">哈利保护了魔法石，挫败了伏地魔的计划，但与伏地魔的命运仍未了结。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-11-29 17:47 · 模型 glm-4-air,glm-4-flash · 共 15 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

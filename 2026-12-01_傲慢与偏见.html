@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>傲慢与偏见 · 分段故事梗概 · 2026-12-01</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>傲慢与偏见<span class="year">2005</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-01</span><span class="chip">电影</span><span class="chip">英国</span><span class="chip">爱情/古典</span><span class="chip">2005</span><span class="chip">电影片长约 109 分钟，按每 10 分钟一段切分，共 11 段</span><span class="chip">19世纪初英国乡村</span></div>
+    <div class="logline">伊丽莎白与达西在误解与偏见中相爱，阶级差异成为最大阻碍。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 11 段</h2>
+      <ol><li><a href="#seg1">初次相遇</a></li>
+<li><a href="#seg2">舞会冲突升级</a></li>
+<li><a href="#seg3">舞会后续风波</a></li>
+<li><a href="#seg4">舞会冲突</a></li>
+<li><a href="#seg5">达西求助柯林斯</a></li>
+<li><a href="#seg6">达西的道歉信</a></li>
+<li><a href="#seg7">达西坦白心迹</a></li>
+<li><a href="#seg8">和解曙光</a></li>
+<li><a href="#seg9">舞会重逢</a></li>
+<li><a href="#seg10">舞会再遇</a></li>
+<li><a href="#seg11">达西揭露真相</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">伊丽莎白·班纳特</span><span class="r">主角</span></div><div class="d">机智反叛，对达西心生情愫</div></div>
+<div class="person"><div><span class="n">菲茨威廉·达西</span><span class="r">主角</span></div><div class="d">富有贵族，傲慢却对伊丽莎白着迷</div></div>
+<div class="person"><div><span class="n">简·班纳特</span><span class="r">关键配角</span></div><div class="d">温柔善良，与达西有婚约</div></div>
+<div class="person"><div><span class="n">莉迪亚·班纳特</span><span class="r">关键配角</span></div><div class="d">轻率冲动，引发家庭丑闻</div></div>
+<div class="person"><div><span class="n">柯林斯先生</span><span class="r">对手</span></div><div class="d">势利，追求伊丽莎白</div></div>
+<div class="person"><div><span class="n">班纳特先生</span><span class="r">关键配角</span></div><div class="d">古板，对女儿们严格</div></div>
+<div class="person"><div><span class="n">班纳特太太</span><span class="r">关键配角</span></div><div class="d">势利，喜欢攀比</div></div>
+<div class="person"><div><span class="n">乔治·韦瑟比</span><span class="r">关键配角</span></div><div class="d">达西的朋友，对伊丽莎白有好感</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">相识与误解</span><span class="ds">伊丽莎白与达西初次相遇，因误会而产生偏见</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">冲突与冲突</span><span class="ds">伊丽莎白与达西的冲突升级，双方关系紧张</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">真相与转变</span><span class="ds">真相大白，两人开始理解对方</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">和解与婚姻</span><span class="ds">伊丽莎白与达西最终和解，步入婚姻殿堂</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初次相遇</h3>
+  </div>
+  <p>伊丽莎白与达西在舞会上初次相遇，达西的傲慢态度让伊丽莎白心生反感，而伊丽莎白机智的言辞也让达西印象深刻。随后，伊丽莎白与达西在舞会上发生争执，两人的关系因此变得紧张。舞会结束后，伊丽莎白与姐妹们讨论达西，表达了对他的不满。</p>
+  <div class="events"><span class="ev">伊丽莎白与达西初次相遇</span><span class="ev">达西的傲慢态度引起伊丽莎白反感</span><span class="ev">伊丽莎白与达西在舞会上发生争执</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>舞会冲突升级</h3>
+  </div>
+  <p>伊丽莎白在舞会上拒绝达西的邀请，两人言语冲突，达西显得更加傲慢，伊丽莎白对达西的偏见加深。舞会结束后，伊丽莎白与姐妹们讨论达西，表达了对他的不满。与此同时，达西在舞会上对伊丽莎白的美丽和机智印象深刻，但他的傲慢态度也引起了其他宾客的不满。</p>
+  <div class="events"><span class="ev">伊丽莎白拒绝达西邀请</span><span class="ev">两人言语冲突</span><span class="ev">达西更显傲慢</span><span class="ev">伊丽莎白表达不满</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>舞会后续风波</h3>
+  </div>
+  <p>伊丽莎白在舞会上拒绝达西的邀请后，与姐妹们讨论达西，表达不满。达西在舞会上对伊丽莎白的好感未减，但伊丽莎白对他的偏见加深。舞会结束后，达西试图与伊丽莎白和解，但伊丽莎白拒绝了他的道歉。与此同时，柯林斯先生向伊丽莎白求婚，但伊丽莎白拒绝了他。伊丽莎白在舞会上与达西的冲突升级，两人的关系变得更加紧张。</p>
+  <div class="events"><span class="ev">伊丽莎白拒绝达西邀请</span><span class="ev">达西试图和解被拒</span><span class="ev">柯林斯先生求婚被拒</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>舞会冲突</h3>
+  </div>
+  <p>伊丽莎白在舞会上与达西发生冲突，达西指责伊丽莎白傲慢，伊丽莎白反驳达西的偏见。舞会结束后，伊丽莎白与姐妹们离开，达西独自留下。伊丽莎白在回家的路上与达西的助手乔治·韦瑟比相遇，乔治向伊丽莎白解释达西的过去，伊丽莎白开始反思自己的偏见。</p>
+  <div class="events"><span class="ev">伊丽莎白与达西舞会冲突</span><span class="ev">达西指责伊丽莎白傲慢</span><span class="ev">伊丽莎白反驳达西偏见</span><span class="ev">伊丽莎白与乔治相遇反思偏见</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>达西求助柯林斯</h3>
+  </div>
+  <p>伊丽莎白在柯林斯先生家中，达西向柯林斯求助，希望他劝说伊丽莎白。柯林斯先生答应帮忙，但要求达西先放弃追求伊丽莎白。达西犹豫不决，最终决定向伊丽莎白坦白自己的感情。伊丽莎白对达西的转变感到困惑，但仍决定保持冷静。</p>
+  <div class="events"><span class="ev">达西求助柯林斯</span><span class="ev">柯林斯要求放弃追求</span><span class="ev">达西决定坦白</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–00:59</span>
+    <h3>达西的道歉信</h3>
+  </div>
+  <p>伊丽莎白收到达西的信，信中表达了他的歉意和对她的感情，伊丽莎白虽然有所动摇，但仍对达西的傲慢心存芥蒂。班纳特太太在旁偷听，得知信的内容后，对伊丽莎白表示不满，认为她应该接受达西的道歉。伊丽莎白则坚持自己的立场，不愿轻易改变。柯林斯先生前来拜访，试图说服伊丽莎白接受达西，但伊丽莎白不为所动。</p>
+  <div class="events"><span class="ev">伊丽莎白收到达西的道歉信</span><span class="ev">班纳特太太偷听信的内容</span><span class="ev">柯林斯先生试图说服伊丽莎白</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">00:59–01:09</span>
+    <h3>达西坦白心迹</h3>
+  </div>
+  <p>伊丽莎白收到达西的道歉信，信中坦白了自己的感情，但伊丽莎白对达西的傲慢仍心存芥蒂。班纳特太太偷听信的内容后，对伊丽莎白表示不满，认为她不应该对达西抱有幻想。伊丽莎白在思考中，决定与姐妹们一同前往柯林斯先生家参加聚会，试图从与他人的交流中找到安慰。聚会中，伊丽莎白与达西再次相遇，但两人之间的尴尬气氛并未缓解。伊丽莎白在舞会上拒绝与达西共舞，达西则独自离开。</p>
+  <div class="events"><span class="ev">伊丽莎白收到达西道歉信</span><span class="ev">班纳特太太偷听信内容</span><span class="ev">伊丽莎白参加聚会</span><span class="ev">伊丽莎白拒绝与达西共舞</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:09–01:19</span>
+    <h3>和解曙光</h3>
+  </div>
+  <p>伊丽莎白在姐姐简的婚礼上再次遇到达西，两人经过一番交流，误解逐渐消除。伊丽莎白开始欣赏达西的优点，达西也意识到自己对伊丽莎白的感情。两人约定在未来某个时候再次见面，这为他们的最终和解埋下了伏笔。</p>
+  <div class="events"><span class="ev">误解消除</span><span class="ev">伊丽莎白欣赏达西</span><span class="ev">达西意识到感情</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:19–01:29</span>
+    <h3>舞会重逢</h3>
+  </div>
+  <p>伊丽莎白在姐姐简的婚礼上再次遇到达西，两人经过一番交流，误解逐渐消除。伊丽莎白开始欣赏达西的优点，达西也意识到自己对伊丽莎白的感情。两人约定在未来某个时候再次见面，达西邀请伊丽莎白参加他家的舞会，伊丽莎白欣然接受。在舞会上，两人共舞，气氛融洽，彼此间的距离进一步拉近。伊丽莎白对达西的偏见逐渐消融，而达西也因伊丽莎白的机智和独立而更加倾心。</p>
+  <div class="events"><span class="ev">伊丽莎白与达西重逢</span><span class="ev">误解逐渐消除</span><span class="ev">达西邀请伊丽莎白参加舞会</span><span class="ev">两人共舞气氛融洽</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:29–01:39</span>
+    <h3>舞会再遇</h3>
+  </div>
+  <p>伊丽莎白与达西在舞会上重逢，两人共舞，达西向伊丽莎白表达了对她的欣赏，伊丽莎白也意识到达西的真诚，两人关系有所缓和。达西邀请伊丽莎白共进晚餐，伊丽莎白接受邀请，两人关系进一步拉近。简的婚礼上，伊丽莎白与达西的互动更加频繁，两人的误解逐渐消除。伊丽莎白开始欣赏达西的优点，达西也意识到自己对伊丽莎白的感情。两人约定在未来某个时候再次见面。</p>
+  <div class="events"><span class="ev">达西邀请伊丽莎白共舞</span><span class="ev">达西表达对伊丽莎白的欣赏</span><span class="ev">伊丽莎白接受晚餐邀请</span><span class="ev">两人关系缓和</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:39–01:49</span>
+    <h3>达西揭露真相</h3>
+  </div>
+  <p>达西向伊丽莎白坦白自己的过去，包括他与莉迪亚的婚约以及他曾经对伊丽莎白的误解。伊丽莎白听后感到震惊，但她开始理解达西的内心。达西承诺改变自己的态度，并请求伊丽莎白给他一个机会。伊丽莎白被达西的真诚所打动，两人关系有了新的进展。</p>
+  <div class="events"><span class="ev">达西坦白过去</span><span class="ev">伊丽莎白理解达西</span><span class="ev">达西请求机会</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>伊丽莎白拒绝达西的求婚</td></tr><tr><td>约第45分钟</td><td>达西揭露自己爱意，伊丽莎白得知真相</td></tr><tr><td>约第75分钟</td><td>伊丽莎白与达西在舞会上重逢，误会解除</td></tr><tr><td>约第95分钟</td><td>伊丽莎白与达西重归于好，决定结婚</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">爱情与阶级</span><span class="theme">误解与理解</span><span class="theme">自我反省</span><span class="theme">婚姻与家庭</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">伊丽莎白与达西克服重重阻碍，最终走到一起，婚姻幸福美满。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-01 17:21 · 模型 glm-4-air,glm-4-flash · 共 11 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
