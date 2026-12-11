@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>触不可及 · 分段故事梗概 · 2026-12-04</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>触不可及<span class="year">2011</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-04</span><span class="chip">电影</span><span class="chip">法国</span><span class="chip">剧情/喜剧</span><span class="chip">2011</span><span class="chip">电影片长约 112 分钟，按每 10 分钟一段切分，共 11 段</span><span class="chip">法国当代，城市与乡村</span></div>
+    <div class="logline">瘫痪富翁菲利普与底层护工德里斯建立友谊，挑战社会偏见。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 11 段</h2>
+      <ol><li><a href="#seg1">初次邂逅</a></li>
+<li><a href="#seg2">初次合作</a></li>
+<li><a href="#seg3">冲突升级</a></li>
+<li><a href="#seg4">冲突再起</a></li>
+<li><a href="#seg5">意外惊喜</a></li>
+<li><a href="#seg6">冲突后的和解</a></li>
+<li><a href="#seg7">矛盾化解</a></li>
+<li><a href="#seg8">生日惊喜</a></li>
+<li><a href="#seg9">音乐会之夜</a></li>
+<li><a href="#seg10">音乐会感动时刻</a></li>
+<li><a href="#seg11">音乐会后的晚餐</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">菲利普</span><span class="r">主角</span></div><div class="d">瘫痪富翁，寻求人生意义</div></div>
+<div class="person"><div><span class="n">德里斯</span><span class="r">主角</span></div><div class="d">底层护工，渴望改变生活</div></div>
+<div class="person"><div><span class="n">马蒂尔德</span><span class="r">关键配角</span></div><div class="d">菲利普的前女友，影响菲利普的感情生活</div></div>
+<div class="person"><div><span class="n">艾米莉</span><span class="r">关键配角</span></div><div class="d">德里斯的妹妹，德里斯生活的一部分</div></div>
+<div class="person"><div><span class="n">奥黛丽</span><span class="r">关键配角</span></div><div class="d">菲利普的律师，见证两人的关系</div></div>
+<div class="person"><div><span class="n">托马斯</span><span class="r">关键配角</span></div><div class="d">菲利普的司机，忠诚的助手</div></div>
+<div class="person"><div><span class="n">玛德琳</span><span class="r">关键配角</span></div><div class="d">德里斯的邻居，关心德里斯</div></div>
+<div class="person"><div><span class="n">米歇尔</span><span class="r">关键配角</span></div><div class="d">菲利普的家庭医生，了解菲利普的健康状况</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">相遇与冲突</span><span class="ds">菲利普雇佣德里斯，两人初识，冲突不断</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">相互理解</span><span class="ds">菲利普和德里斯逐渐理解对方，关系改善</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">共同成长</span><span class="ds">两人共同面对生活挑战，情感深化</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">社会偏见</span><span class="ds">两人的关系受到社会偏见和误解的考验</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">和解与接受</span><span class="ds">菲利普和德里斯最终接受彼此，友谊升华</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初次邂逅</h3>
+  </div>
+  <p>菲利普在豪华别墅中，与前来应聘的德里斯初次见面。德里斯因家庭困境急需工作，菲利普因瘫痪寻求陪伴。两人初次交流略显尴尬，但德里斯的真诚打动了菲利普。</p>
+  <div class="events"><span class="ev">菲利普面试德里斯</span><span class="ev">德里斯表达求职原因</span><span class="ev">菲利普被德里斯打动</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>初次合作</h3>
+  </div>
+  <p>德里斯开始为菲利普提供护理服务，两人在日常互动中逐渐熟悉，菲利普对德里斯的直率感到新奇，而德里斯则被菲利普的宽容所感动。他们在讨论菲利普的人生目标时产生了分歧，但菲利普的鼓励使德里斯重新思考自己的生活。</p>
+  <div class="events"><span class="ev">德里斯开始护理菲利普</span><span class="ev">两人在互动中逐渐熟悉</span><span class="ev">讨论人生目标产生分歧</span><span class="ev">菲利普鼓励德里斯思考生活</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:31</span>
+    <h3>冲突升级</h3>
+  </div>
+  <p>德里斯在照顾菲利普时因操作不当导致菲利普受伤，菲利普对德里斯的愤怒与失望溢于言表。德里斯感到自责，但菲利普在冷静后意识到自己的情绪，两人开始沟通，最终达成和解。</p>
+  <div class="events"><span class="ev">德里斯操作失误，菲利普受伤</span><span class="ev">菲利普对德里斯愤怒与失望</span><span class="ev">德里斯自责，两人沟通</span><span class="ev">达成和解</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:41</span>
+    <h3>冲突再起</h3>
+  </div>
+  <p>德里斯在照顾菲利普时因操作不当导致菲利普受伤，菲利普情绪激动，德里斯自责不已。经过冷静沟通，两人最终和解，菲利普意识到自己的情绪，并表达了对德里斯的信任。</p>
+  <div class="events"><span class="ev">菲利普受伤</span><span class="ev">情绪激动</span><span class="ev">冷静沟通</span><span class="ev">和解达成</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:41–00:51</span>
+    <h3>意外惊喜</h3>
+  </div>
+  <p>菲利普在家中举办派对，德里斯被邀请参加。派对上，德里斯意外地展现了自己的音乐才华，弹奏了一曲钢琴曲，赢得了菲利普和客人们的赞赏。菲利普对德里斯的才能感到惊喜，两人之间的关系因此更加亲近。同时，德里斯在派对上与菲利普的前女友马蒂尔德重逢，三人之间的互动微妙而复杂。</p>
+  <div class="events"><span class="ev">德里斯弹奏钢琴曲</span><span class="ev">派对上重逢马蒂尔德</span><span class="ev">菲利普对德里斯才华感到惊喜</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:51–01:01</span>
+    <h3>冲突后的和解</h3>
+  </div>
+  <p>德里斯因操作失误导致菲利普受伤，两人再次发生争吵。菲利普冷静后，意识到德里斯的努力和紧张，最终两人达成和解。德里斯向菲利普道歉，表示愿意承担错误，菲利普也表达了理解，两人的关系得到缓和。同时，玛德琳来看望菲利普，与德里斯进行了友好的交流，也为两人关系的改善起到了促进作用。</p>
+  <div class="events"><span class="ev">德里斯操作失误导致菲利普受伤</span><span class="ev">两人发生争吵并和解</span><span class="ev">德里斯向菲利普道歉</span><span class="ev">玛德琳看望菲利普与德里斯交流</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:01–01:11</span>
+    <h3>矛盾化解</h3>
+  </div>
+  <p>菲利普和德里斯在冲突后达成和解，菲利普表达了对德里斯的谅解，德里斯表示愿意承担错误，两人关系得到改善。菲利普邀请德里斯参加自己的生日派对，德里斯感到荣幸。派对上，菲利普向德里斯展示了自己的艺术收藏，两人共同欣赏音乐和美食。德里斯向菲利普讲述了自己的梦想，菲利普给予鼓励。</p>
+  <div class="events"><span class="ev">菲利普和德里斯和解</span><span class="ev">德里斯参加菲利普生日派对</span><span class="ev">菲利普展示艺术收藏</span><span class="ev">德里斯分享梦想</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:11–01:21</span>
+    <h3>生日惊喜</h3>
+  </div>
+  <p>菲利普的生日派对上，德里斯意外收到一份特别的礼物，原来是菲利普为他准备的音乐会门票。德里斯感动落泪，表示要更加努力工作。同时，菲利普也向德里斯的母亲表达了对她的感激之情，希望她能理解德里斯的努力。派对上，两人的友谊得到了更多人的见证。</p>
+  <div class="events"><span class="ev">德里斯收到菲利普礼物</span><span class="ev">德里斯感动落泪</span><span class="ev">菲利普感激德里斯母亲</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:21–01:32</span>
+    <h3>音乐会之夜</h3>
+  </div>
+  <p>菲利普为德里斯准备的音乐会门票成为派对上的惊喜，德里斯感动落泪，承诺更加努力工作。同时，菲利普向德里斯的母亲表达感激之情，德里斯的母亲感动落泪，表示对菲利普的感激。派对结束后，德里斯与菲利普分享自己的音乐梦想，菲利普鼓励他追求梦想。</p>
+  <div class="events"><span class="ev">德里斯收到音乐会门票</span><span class="ev">德里斯感动落泪</span><span class="ev">菲利普向德里斯母亲表达感激</span><span class="ev">德里斯母亲感动落泪</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:32–01:42</span>
+    <h3>音乐会感动时刻</h3>
+  </div>
+  <p>菲利普为德里斯准备的音乐会门票成为派对上的惊喜，德里斯感动落泪，承诺更加努力工作。同时，菲利普向德里斯的母亲表达感激之情，德里斯的母亲感动落泪，表示对菲利普的感激。音乐会结束后，德里斯向菲利普展示了自己制作的礼物，菲利普同样感动。两人关系更加紧密，共同期待未来的美好时光。</p>
+  <div class="events"><span class="ev">德里斯收到音乐会门票感动落泪</span><span class="ev">菲利普向德里斯母亲表达感激</span><span class="ev">德里斯展示自制礼物感动菲利普</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:42–01:52</span>
+    <h3>音乐会后的晚餐</h3>
+  </div>
+  <p>菲利普和德里斯在音乐会后一同回到菲利普的住所，他们一起享用晚餐，气氛融洽。德里斯讲述了自己童年的趣事，菲利普听得津津有味。晚餐间，两人交流着彼此的生活经历，逐渐拉近了心距。菲利普对德里斯的过去表示了同情和理解，而德里斯也对菲利普的开放态度感到惊讶。</p>
+  <div class="events"><span class="ev">德里斯讲述童年趣事</span><span class="ev">菲利普表示同情和理解</span><span class="ev">两人交流生活经历</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>菲利普决定雇佣德里斯</td></tr><tr><td>约第40分钟</td><td>德里斯首次与菲利普发生争执</td></tr><tr><td>约第60分钟</td><td>菲利普和德里斯开始共同参与活动</td></tr><tr><td>约第80分钟</td><td>德里斯的家庭遭遇困难，菲利普伸出援手</td></tr><tr><td>约第100分钟</td><td>两人关系受到社会偏见的影响，但最终选择接受对方</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">友谊</span><span class="theme">社会偏见</span><span class="theme">自我发现</span><span class="theme">人性</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">菲利普和德里斯的友谊超越社会偏见，两人共同面对生活的挑战，最终找到生命的意义。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-04 02:00 · 模型 glm-4-air,glm-4-flash · 共 11 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

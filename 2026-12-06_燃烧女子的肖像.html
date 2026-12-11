@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>燃烧女子的肖像 · 分段故事梗概 · 2026-12-06</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>燃烧女子的肖像<span class="year">2019</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-06</span><span class="chip">电影</span><span class="chip">法国</span><span class="chip">爱情/剧情</span><span class="chip">2019</span><span class="chip">电影片长约 90 分钟，按每 10 分钟一段切分，共 9 段</span><span class="chip">19世纪法国</span></div>
+    <div class="logline">女画家为贵族少女画像，两人在观察中相爱，面临时间与记忆的考验。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 9 段</h2>
+      <ol><li><a href="#seg1">初次相遇</a></li>
+<li><a href="#seg2">画像初显轮廓</a></li>
+<li><a href="#seg3">情感深化</a></li>
+<li><a href="#seg4">秘密泄露</a></li>
+<li><a href="#seg5">情感爆发</a></li>
+<li><a href="#seg6">抉择之夜</a></li>
+<li><a href="#seg7">抉择之夜续集</a></li>
+<li><a href="#seg8">晨光中的决断</a></li>
+<li><a href="#seg9">夜幕低垂的告别</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">艾米莉</span><span class="r">主角</span></div><div class="d">女画家，渴望自由与爱情</div></div>
+<div class="person"><div><span class="n">奥黛丽</span><span class="r">主角</span></div><div class="d">贵族少女，即将出嫁</div></div>
+<div class="person"><div><span class="n">奥黛丽的父亲</span><span class="r">关键配角</span></div><div class="d">贵族，希望女儿嫁入名门</div></div>
+<div class="person"><div><span class="n">艾米莉的恋人</span><span class="r">关键配角</span></div><div class="d">艾米莉的旧情人，影响她的选择</div></div>
+<div class="person"><div><span class="n">奥黛丽的侍女</span><span class="r">关键配角</span></div><div class="d">忠诚于奥黛丽，见证她的变化</div></div>
+<div class="person"><div><span class="n">奥黛丽的未婚夫</span><span class="r">对手</span></div><div class="d">有权有势的贵族，阻碍奥黛丽的爱情</div></div>
+<div class="person"><div><span class="n">画家朋友</span><span class="r">关键配角</span></div><div class="d">支持艾米莉，提供艺术见解</div></div>
+<div class="person"><div><span class="n">神父</span><span class="r">关键配角</span></div><div class="d">奥黛丽的信仰导师，影响她的决定</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">相遇与画像</span><span class="ds">女画家受托为贵族少女画像，两人相识</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">情感萌芽</span><span class="ds">在观察与被观察中，两人逐渐产生感情</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">冲突与挣扎</span><span class="ds">面临时间限制和身份地位的阻碍，两人陷入情感挣扎</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">决定与牺牲</span><span class="ds">主角做出选择，为爱情牺牲一切</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局</span><span class="ds">爱情与现实的最终对决，留下深刻回忆</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初次相遇</h3>
+  </div>
+  <p>艾米莉受托为奥黛丽画像，初次见面时，两人目光交汇，艾米莉被奥黛丽的气质吸引。奥黛丽对绘画充满好奇，艾米莉细心描绘，两人交谈甚欢。奥黛丽的父亲在一旁观察，对这幅画作和女儿的态度感到疑惑。</p>
+  <div class="events"><span class="ev">艾米莉受托画像</span><span class="ev">两人初次交谈</span><span class="ev">奥黛丽的父亲观察</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>画像初显轮廓</h3>
+  </div>
+  <p>艾米莉继续为奥黛丽画像，两人沉浸在艺术创作中。奥黛丽的父亲询问画作的进展，艾米莉透露画作即将展现出奥黛丽内心深处的情感。奥黛丽在画作中感受到了被理解，她与艾米莉的对话更加深入，彼此间的感情逐渐升温。奥黛丽的侍女在一旁静静观察，心中暗自为她的主人感到高兴。</p>
+  <div class="events"><span class="ev">艾米莉描绘奥黛丽画像</span><span class="ev">奥黛丽父亲询问画作进展</span><span class="ev">艾米莉透露画作情感</span><span class="ev">奥黛丽与艾米莉对话深入</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>情感深化</h3>
+  </div>
+  <p>艾米莉在为奥黛丽画像时，两人情感逐渐深化。奥黛丽在画中找到了自我表达，艾米莉则从奥黛丽身上看到了自己的影子。奥黛丽的父亲对这幅画产生了兴趣，他试图从中解读女儿的内心。同时，艾米莉的旧情人来访，两人的关系变得紧张。奥黛丽的侍女在旁默默观察，心中有所感触。</p>
+  <div class="events"><span class="ev">艾米莉与奥黛丽情感深化</span><span class="ev">奥黛丽的父亲对画作感兴趣</span><span class="ev">艾米莉旧情人来访</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>秘密泄露</h3>
+  </div>
+  <p>艾米莉在绘画中透露出对奥黛丽的感情，奥黛丽的父亲察觉到异样，询问画作背后的情感。奥黛丽试图掩饰，但艾米莉的坦诚让她感到困惑。神父来访，奥黛丽的父亲希望神父劝导奥黛丽，但神父并未直接介入。艾米莉在神父面前坚定自己的选择，不顾奥黛丽的未婚夫的威胁。</p>
+  <div class="events"><span class="ev">艾米莉透露情感</span><span class="ev">奥黛丽父亲察觉</span><span class="ev">神父来访劝导</span><span class="ev">艾米莉坚定选择</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>情感爆发</h3>
+  </div>
+  <p>艾米莉在画作中透露出对奥黛丽的感情，奥黛丽的父亲察觉到异样，询问画作背后的情感。奥黛丽试图掩饰，但艾米莉的坦诚让她感到困惑。神父来访，奥黛丽的父亲希望神父劝导奥黛丽放弃这段感情。艾米莉在神父面前坚持自己的选择，两人发生激烈争论。奥黛丽的侍女在旁默默流泪，见证这一刻的变化。</p>
+  <div class="events"><span class="ev">艾米莉坦诚表达感情</span><span class="ev">奥黛丽父亲察觉异样</span><span class="ev">神父劝导奥黛丽</span><span class="ev">艾米莉坚持选择</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>抉择之夜</h3>
+  </div>
+  <p>奥黛丽的父亲决定安排与未婚夫的见面，希望借此机会让奥黛丽看清现实。奥黛丽在艾米莉的画室中与父亲进行了一次深夜对话，她表达了对自由的渴望和对爱情的坚持。艾米莉在旁聆听，心中矛盾重重。奥黛丽的父亲离开后，艾米莉试图说服奥黛丽放弃这段感情，但奥黛丽决心已定。夜晚，艾米莉在画布上勾勒出奥黛丽坚定的眼神，仿佛在记录她的抉择。</p>
+  <div class="events"><span class="ev">奥黛丽父亲安排见面</span><span class="ev">奥黛丽表达渴望自由和爱情</span><span class="ev">艾米莉说服奥黛丽放弃</span><span class="ev">奥黛丽坚持自己的选择</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>抉择之夜续集</h3>
+  </div>
+  <p>奥黛丽的父亲在画室中与艾米莉进行了一次深入的交谈，他试图说服艾米莉放弃奥黛丽，但艾米莉坚持自己的感情。奥黛丽在旁听后，决定向父亲坦白自己的感情，但父亲坚决反对。奥黛丽在绝望中，向神父寻求帮助，神父建议她慎重考虑自己的未来。艾米莉在画室中继续创作，她的画作更加深情，但她的内心却愈发挣扎。</p>
+  <div class="events"><span class="ev">奥黛丽父亲与艾米莉交谈</span><span class="ev">奥黛丽决定坦白感情</span><span class="ev">神父建议奥黛丽慎重考虑</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>晨光中的决断</h3>
+  </div>
+  <p>奥黛丽的父亲发现两人独处，严厉要求奥黛丽离开艾米莉。艾米莉收拾画具，决定离开，两人在窗前告别，奥黛丽泪眼婆娑，艾米莉坚定地走向远方。奥黛丽的父亲愤怒地离去，奥黛丽独自在窗前凝视着艾米莉的背影。</p>
+  <div class="events"><span class="ev">奥黛丽父亲发现两人独处</span><span class="ev">艾米莉决定离开</span><span class="ev">奥黛丽泪眼婆娑</span><span class="ev">艾米莉坚定离去</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>夜幕低垂的告别</h3>
+  </div>
+  <p>艾米莉在奥黛丽家中度过一夜，晨光透过窗帘洒在两人身上。奥黛丽的父亲突然造访，发现两人独处，严厉地要求奥黛丽离开艾米莉。艾米莉收拾画具，决定离开，两人在窗前告别，奥黛丽泪眼婆娑，艾米莉坚定地走向远方。奥黛丽的父亲愤怒地离去，奥黛丽的侍女默默跟随。艾米莉在街道上与恋人相遇，两人在目光交汇中交换了不舍的告别。</p>
+  <div class="events"><span class="ev">奥黛丽父亲造访”，“艾米莉决定离开”，“两人在窗前告别”，“</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>艾米莉开始对奥黛丽产生感情</td></tr><tr><td>约第45分钟</td><td>奥黛丽的父亲发现女儿的秘密</td></tr><tr><td>约第60分钟</td><td>艾米莉决定离开奥黛丽</td></tr><tr><td>约第75分钟</td><td>奥黛丽未婚夫的威胁加剧</td></tr><tr><td>约第85分钟</td><td>艾米莉和奥黛丽做出最终选择</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">爱情与自由</span><span class="theme">身份与阶级</span><span class="theme">记忆与时间</span><span class="theme">牺牲与选择</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">艾米莉和奥黛丽为爱情牺牲，留下永恒的肖像和回忆。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-06 17:51 · 模型 glm-4-air,glm-4-flash · 共 9 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
