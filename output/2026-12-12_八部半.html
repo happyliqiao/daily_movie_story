@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八部半 · 分段故事梗概 · 2026-12-12</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>八部半<span class="year">1963</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-12</span><span class="chip">电影</span><span class="chip">意大利</span><span class="chip">剧情/艺术</span><span class="chip">1963</span><span class="chip">电影片长约 94 分钟，按每 10 分钟一段切分，共 9 段</span><span class="chip">20世纪60年代，意大利</span></div>
+    <div class="logline">导演圭多创作困境中，现实与幻想交织，寻求艺术救赎。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 9 段</h2>
+      <ol><li><a href="#seg1">导演的早晨</a></li>
+<li><a href="#seg2">灵感初现</a></li>
+<li><a href="#seg3">灵感冲突</a></li>
+<li><a href="#seg4">灵感冲突升级</a></li>
+<li><a href="#seg5">灵感受阻</a></li>
+<li><a href="#seg6">修女点拨</a></li>
+<li><a href="#seg7">修女引导思考</a></li>
+<li><a href="#seg8">教堂内觉醒</a></li>
+<li><a href="#seg9">精神崩溃边缘</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">圭多</span><span class="r">主角</span></div><div class="d">著名导演，创作陷入瓶颈</div></div>
+<div class="person"><div><span class="n">玛利亚</span><span class="r">关键配角</span></div><div class="d">圭多的妻子，支持他度过困境</div></div>
+<div class="person"><div><span class="n">卡洛</span><span class="r">关键配角</span></div><div class="d">圭多的助手，见证他的挣扎</div></div>
+<div class="person"><div><span class="n">艾达</span><span class="r">关键配角</span></div><div class="d">圭多的灵感来源，充满神秘色彩</div></div>
+<div class="person"><div><span class="n">玛丽亚娜</span><span class="r">关键配角</span></div><div class="d">圭多的情妇，影响他的情感世界</div></div>
+<div class="person"><div><span class="n">阿方索</span><span class="r">关键配角</span></div><div class="d">圭多的朋友，艺术评论家，提供观点</div></div>
+<div class="person"><div><span class="n">修女</span><span class="r">关键配角</span></div><div class="d">神秘修女，引导圭多思考</div></div>
+<div class="person"><div><span class="n">小男孩</span><span class="r">关键配角</span></div><div class="d">圭多创作的电影中的角色，象征圭多内心</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">创作危机</span><span class="ds">圭多陷入创作瓶颈，开始自我怀疑</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">现实与幻想交错</span><span class="ds">圭多在现实与幻想中挣扎，寻求灵感</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">艺术救赎</span><span class="ds">圭多通过创作寻找艺术救赎，最终达到自我超越</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>导演的早晨</h3>
+  </div>
+  <p>圭多在晨光中醒来，面对着空荡荡的房间，他感到孤独和迷茫。他开始整理自己的电影剧本，试图寻找新的灵感。然而，他的思绪却不断被现实中的困境所打断，他开始怀疑自己的创作能力。在早餐时，他与妻子玛利亚发生争执，两人关系紧张。圭多在卡洛的陪伴下，试图平复心情，但内心依然充满了挣扎。</p>
+  <div class="events"><span class="ev">圭多整理剧本</span><span class="ev">与玛利亚争执</span><span class="ev">与卡洛平复心情</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:21</span>
+    <h3>灵感初现</h3>
+  </div>
+  <p>圭多在书房中翻阅剧本，突然灵感迸发，决定将电影主题定为‘追寻自我’。他开始构思剧情，并与助手卡洛讨论细节。玛利亚走进书房，看到圭多兴奋的样子，也加入了讨论。三人围绕电影的主题和情节展开了激烈的争论，最终圭多确定了电影的大纲。</p>
+  <div class="events"><span class="ev">圭多灵感迸发，确定电影主题</span><span class="ev">圭多与卡洛讨论剧情</span><span class="ev">玛利亚加入讨论，三人争论</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:21–00:31</span>
+    <h3>灵感冲突</h3>
+  </div>
+  <p>圭多在书房与玛利亚、卡洛讨论新电影主题，灵感初现。但玛利亚对主题表示怀疑，认为过于沉重，两人发生争执。卡洛试图调解，最终圭多决定以&#x27;追寻自我&#x27;为主题，三人达成共识。圭多重新投入创作，情绪高涨。</p>
+  <div class="events"><span class="ev">圭多决定主题</span><span class="ev">玛利亚质疑主题</span><span class="ev">卡洛调解争执</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:42</span>
+    <h3>灵感冲突升级</h3>
+  </div>
+  <p>圭多在书房与玛利亚、卡洛激烈讨论新电影主题，玛利亚担心主题过于沉重，两人争执不下。卡洛试图调解，但未能平息争吵。圭多情绪激动，决定独自思考，离开书房。玛利亚和卡洛面面相觑，气氛紧张。</p>
+  <div class="events"><span class="ev">玛利亚质疑主题”，“圭多情绪激动”，“卡洛调解未果</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:42–00:52</span>
+    <h3>灵感受阻</h3>
+  </div>
+  <p>圭多在书房陷入创作困境，无法继续构思新电影。玛利亚和卡洛试图安慰他，但圭多情绪低落，决定暂时放下创作，独自外出散心。在公园中，圭多偶遇一位神秘修女，修女的话语让他陷入沉思，但未能找到解决创作瓶颈的方法。圭多回到书房，继续独自面对创作的难题。</p>
+  <div class="events"><span class="ev">圭多创作受阻</span><span class="ev">偶遇神秘修女</span><span class="ev">未能找到解决方法</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:52–01:03</span>
+    <h3>修女点拨</h3>
+  </div>
+  <p>圭多在公园偶遇神秘修女，修女建议他寻找内心深处的真实情感。圭多陷入沉思，修女的话语让他对创作有了新的认识。在回家的路上，圭多与玛利亚相遇，两人短暂交谈后，圭多情绪有所缓和。</p>
+  <div class="events"><span class="ev">修女建议寻找真实情感</span><span class="ev">圭多沉思新认识</span><span class="ev">与玛利亚相遇交谈</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:03–01:13</span>
+    <h3>修女引导思考</h3>
+  </div>
+  <p>圭多在公园与修女对话后，回到家中，与玛利亚发生争执。玛利亚担心圭多过度投入创作，圭多则坚持自己的艺术追求。争执中，圭多情绪失控，摔碎茶杯，两人关系紧张。卡洛试图平息争吵，但无果。圭多独自回到书房，继续陷入创作困境。</p>
+  <div class="events"><span class="ev">圭多与玛利亚争执</span><span class="ev">圭多摔碎茶杯</span><span class="ev">卡洛尝试调解</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:13–01:24</span>
+    <h3>教堂内觉醒</h3>
+  </div>
+  <p>圭多在教堂内与修女深入交谈，修女引导他思考生命的意义。圭多在精神上获得启示，决定将新电影的剧情聚焦于人性的探索。他开始构思电影中的人物关系和故事线，内心充满了创作的激情。</p>
+  <div class="events"><span class="ev">圭多与修女教堂对话</span><span class="ev">思考生命意义</span><span class="ev">构思电影剧情</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:24–01:34</span>
+    <h3>精神崩溃边缘</h3>
+  </div>
+  <p>圭多在创作中精神崩溃，与玛利亚争吵，关系恶化。他开始怀疑自己的才华，甚至对自己的存在产生怀疑。在一次激烈的争吵后，他与玛利亚的关系变得紧张。圭多在工作室中焦虑踱步，试图寻找灵感，但精神状态日益不稳定。玛利亚担心地询问他的状况，但圭多拒绝沟通，继续沉浸在自己的世界中。卡洛和阿方索试图安慰他，但无济于事。圭多的创作陷入僵局，他开始怀疑自己的才华，甚至对自己的存在产生怀疑。在一次激烈的争吵后，他与玛利亚的关系变得紧张。圭多在工作室中焦虑踱步，试图寻找灵感，但精神状态日益不稳定。玛利亚担心地询问他的状况，但圭多拒绝沟通，继续沉浸在自己的世界中。卡洛和阿方索试图安慰他，但无济于事。</p>
+  <div class="events"><span class="ev">圭多精神崩溃</span><span class="ev">与玛利亚争吵</span><span class="ev">创作陷入僵局</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>圭多决定创作新电影</td></tr><tr><td>约第45分钟</td><td>圭多与玛利亚发生争执，关系紧张</td></tr><tr><td>约第60分钟</td><td>圭多在梦中与修女对话，获得灵感</td></tr><tr><td>约第75分钟</td><td>圭多完成新电影，但发现剧情荒诞</td></tr><tr><td>约第90分钟</td><td>圭多在教堂内达到精神觉醒</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">创作危机</span><span class="theme">现实与幻想</span><span class="theme">艺术救赎</span><span class="theme">人性探索</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">圭多在精神觉醒中完成电影，但最终选择离开人间，寻求真正的艺术自由。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-12 15:35 · 模型 glm-4-air,glm-4-flash · 共 9 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
