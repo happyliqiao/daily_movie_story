@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天使爱美丽 · 分段故事梗概 · 2026-12-02</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>天使爱美丽<span class="year">2001</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-02</span><span class="chip">电影</span><span class="chip">法国</span><span class="chip">爱情/奇幻</span><span class="chip">2001</span><span class="chip">电影片长约 95 分钟，按每 10 分钟一段切分，共 10 段</span><span class="chip">21世纪初巴黎</span></div>
+    <div class="logline">巴黎女孩艾米丽以独特方式帮助他人，寻找爱情。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 10 段</h2>
+      <ol><li><a href="#seg1">艾米丽的日常生活</a></li>
+<li><a href="#seg2">街头偶遇</a></li>
+<li><a href="#seg3">归还钱包</a></li>
+<li><a href="#seg4">归还钱包续篇</a></li>
+<li><a href="#seg5">街头偶遇小丑</a></li>
+<li><a href="#seg6">误会解开心结</a></li>
+<li><a href="#seg7">重拾信心</a></li>
+<li><a href="#seg8">音乐会上的启示</a></li>
+<li><a href="#seg9">寻找罗曼的线索</a></li>
+<li><a href="#seg10">马克的跟踪与冲突</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">艾米丽</span><span class="r">主角</span></div><div class="d">善良的巴黎女孩，乐于助人</div></div>
+<div class="person"><div><span class="n">诺瓦</span><span class="r">关键配角</span></div><div class="d">艾米丽的邻居，音乐家，对艾米丽产生感情</div></div>
+<div class="person"><div><span class="n">马克</span><span class="r">关键配角</span></div><div class="d">艾米丽的青梅竹马，对艾米丽一往情深</div></div>
+<div class="person"><div><span class="n">克里斯蒂安</span><span class="r">关键配角</span></div><div class="d">艾米丽的同事，自私自利，被艾米丽帮助</div></div>
+<div class="person"><div><span class="n">罗曼</span><span class="r">关键配角</span></div><div class="d">艾米丽的客户，对艾米丽产生好感</div></div>
+<div class="person"><div><span class="n">阿丽安娜</span><span class="r">关键配角</span></div><div class="d">艾米丽的姐姐，对艾米丽的生活产生影响</div></div>
+<div class="person"><div><span class="n">米歇尔</span><span class="r">关键配角</span></div><div class="d">艾米丽的父亲，对艾米丽的行为感到困惑</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">遇见与帮助</span><span class="ds">艾米丽开始帮助周围的人，逐渐成为社区的秘密英雄</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">情感纠葛</span><span class="ds">艾米丽在帮助他人的过程中，遇到了自己的爱情</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">冲突与成长</span><span class="ds">艾米丽面临情感和职业的挑战，逐渐成长</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">救赎与和解</span><span class="ds">艾米丽帮助他人和自己的过程中，实现了内心的救赎</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>艾米丽的日常生活</h3>
+  </div>
+  <p>艾米丽在巴黎的家中醒来，开始新的一天。她精心打扮自己，然后去咖啡馆，与朋友们分享日常趣事。她观察到周围人的小困扰，决定开始帮助他人，改善他们的生活。艾米丽在咖啡馆外帮助一位迷路的老妇人找到回家的路，这是她助人为乐的开端。</p>
+  <div class="events"><span class="ev">艾米丽开始新的一天</span><span class="ev">艾米丽帮助迷路老妇人</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:19</span>
+    <h3>街头偶遇</h3>
+  </div>
+  <p>艾米丽在街头巧遇一位老人，他不小心丢失了钱包。艾米丽机智地通过跟踪老人的朋友，找到了钱包，并归还给老人，老人感激不已。随后，艾米丽又帮助一位迷路的小女孩找到了回家的路，她的善举在人群中引起了小小的轰动。</p>
+  <div class="events"><span class="ev">艾米丽归还钱包</span><span class="ev">帮助迷路小女孩</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:19–00:28</span>
+    <h3>归还钱包</h3>
+  </div>
+  <p>艾米丽帮助丢失钱包的老人，通过跟踪老人的朋友找到钱包，并归还给老人，老人感激不已。随后，艾米丽又帮助一位迷路的小女孩找到了回家的路，小女孩的母亲感动落泪。艾米丽在帮助他人的过程中，收获了满足感。</p>
+  <div class="events"><span class="ev">艾米丽归还老人钱包</span><span class="ev">艾米丽帮助迷路小女孩</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:28–00:38</span>
+    <h3>归还钱包续篇</h3>
+  </div>
+  <p>艾米丽在归还钱包后，继续她的日常。她在街头偶遇一位年轻女子，女子因失恋而伤心。艾米丽用她的方式，通过一个小小的误会，让女子意识到失恋并非世界末日，女子破涕为笑。随后，艾米丽帮助一位老人推车，却意外发现车上的贵重物品。艾米丽选择将物品归还给老人，老人对她的善良感激不已。</p>
+  <div class="events"><span class="ev">艾米丽偶遇失恋女子</span><span class="ev">艾米丽帮助女子重拾信心</span><span class="ev">艾米丽帮助老人推车</span><span class="ev">艾米丽归还贵重物品</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:38–00:48</span>
+    <h3>街头偶遇小丑</h3>
+  </div>
+  <p>艾米丽在街头偶遇一位表演小丑，小丑因道具丢失而沮丧。艾米丽巧妙地帮助小丑找回道具，小丑重拾笑容，感激地向艾米丽展示他的魔术技巧。随后，艾米丽离开，继续她的日常帮助他人。</p>
+  <div class="events"><span class="ev">艾米丽帮助小丑找回道具</span><span class="ev">小丑展示魔术技巧</span><span class="ev">艾米丽继续帮助他人</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:48–00:57</span>
+    <h3>误会解开心结</h3>
+  </div>
+  <p>艾米丽在咖啡店遇到失恋的女子，通过制造误会，让女子意识到失恋并非世界末日，女子情绪好转。随后，艾米丽帮助街头小丑找回丢失的道具，小丑重拾笑容，感激地向艾米丽展示他的魔术技巧。艾米丽继续她的日常帮助，离开前留下微笑。</p>
+  <div class="events"><span class="ev">女子情绪好转</span><span class="ev">小丑找回道具</span><span class="ev">艾米丽离开</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">00:57–01:06</span>
+    <h3>重拾信心</h3>
+  </div>
+  <p>艾米丽在街头遇到一位因工作失意而沮丧的男子，她通过送上一张音乐会门票，鼓励男子重新振作。男子在音乐会上找到了新的激情，感激地向艾米丽道谢。艾米丽微笑着目送他离去，继续她的助人之旅。</p>
+  <div class="events"><span class="ev">男子工作失意</span><span class="ev">艾米丽送门票鼓励</span><span class="ev">男子重拾激情</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:06–01:16</span>
+    <h3>音乐会上的启示</h3>
+  </div>
+  <p>艾米丽在音乐会后帮助男子找回自信，男子在音乐会上重拾激情，感激地向艾米丽道谢。艾米丽微笑着目送他离去，心中充满了满足感。随后，她回到家中，翻阅着关于心理学的书籍，试图从中找到帮助更多人的方法。她决定，下一次她将尝试用心理学知识帮助一位困扰她的邻居。</p>
+  <div class="events"><span class="ev">音乐会男子重拾激情</span><span class="ev">艾米丽翻阅心理学书籍</span><span class="ev">决定帮助困扰的邻居</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:16–01:26</span>
+    <h3>寻找罗曼的线索</h3>
+  </div>
+  <p>艾米丽在翻阅书籍时，意外发现罗曼的地址，她决定去寻找罗曼，希望能帮助他找到真爱。艾米丽在罗曼的住处外等待，罗曼下班后回家，艾米丽鼓起勇气向他表白，罗曼被艾米丽的真诚所打动，两人开始交往。艾米丽在帮助罗曼的过程中，也找到了自己的真爱。</p>
+  <div class="events"><span class="ev">艾米丽发现罗曼地址</span><span class="ev">艾米丽向罗曼表白</span><span class="ev">罗曼被艾米丽打动</span><span class="ev">两人开始交往</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:26–01:35</span>
+    <h3>马克的跟踪与冲突</h3>
+  </div>
+  <p>马克跟踪艾米丽到她家，目睹艾米丽与姐姐阿丽安娜的亲密互动，心生误会，情绪失控，与阿丽安娜发生争执。艾米丽回家后，发现马克在门外，试图解释，但马克不听，两人发生冲突。马克在愤怒中离开了艾米丽家。</p>
+  <div class="events"><span class="ev">马克跟踪艾米丽到家</span><span class="ev">目睹亲密互动，心生误会</span><span class="ev">与阿丽安娜争执</span><span class="ev">艾米丽试图解释，马克不听</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>艾米丽决定帮助邻居诺瓦</td></tr><tr><td>约第45分钟</td><td>艾米丽开始意识到自己对马克的感情</td></tr><tr><td>约第60分钟</td><td>艾米丽帮助克里斯蒂安，让他意识到自己的自私</td></tr><tr><td>约第75分钟</td><td>艾米丽在帮助罗曼的过程中，发现了自己的真爱</td></tr><tr><td>约第90分钟</td><td>艾米丽和马克最终和解，找到了自己的幸福</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">爱情</span><span class="theme">善良</span><span class="theme">成长</span><span class="theme">救赎</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">艾米丽找到了真爱，同时也帮助了周围的人，实现了自己的价值</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-02 22:41 · 模型 glm-4-air,glm-4-flash · 共 10 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

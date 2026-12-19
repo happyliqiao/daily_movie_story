@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>放牛班的春天 · 分段故事梗概 · 2026-12-05</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>放牛班的春天<span class="year">2004</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-05</span><span class="chip">电影</span><span class="chip">法国</span><span class="chip">音乐/剧情</span><span class="chip">2004</span><span class="chip">电影片长约 95 分钟，按每 10 分钟一段切分，共 10 段</span><span class="chip">20世纪法国寄宿学校</span></div>
+    <div class="logline">音乐教师马修用合唱团改变问题少年，挑战校园黑暗。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 10 段</h2>
+      <ol><li><a href="#seg1">初入校园</a></li>
+<li><a href="#seg2">初识皮埃尔</a></li>
+<li><a href="#seg3">发现合唱团秘密</a></li>
+<li><a href="#seg4">合唱团首次排练</a></li>
+<li><a href="#seg5">合唱团排练升级</a></li>
+<li><a href="#seg6">情感共鸣</a></li>
+<li><a href="#seg7">情感深化</a></li>
+<li><a href="#seg8">情感共鸣升华</a></li>
+<li><a href="#seg9">合唱团排练</a></li>
+<li><a href="#seg10">合唱团准备演出</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">马修</span><span class="r">主角</span></div><div class="d">音乐教师，用音乐唤醒孩子内心</div></div>
+<div class="person"><div><span class="n">皮埃尔</span><span class="r">关键配角</span></div><div class="d">问题少年，合唱团领袖</div></div>
+<div class="person"><div><span class="n">莫安</span><span class="r">对手</span></div><div class="d">严厉校长，反对马修的改革</div></div>
+<div class="person"><div><span class="n">克莱门特</span><span class="r">关键配角</span></div><div class="d">马修好友，学校音乐教师</div></div>
+<div class="person"><div><span class="n">勒鲁瓦</span><span class="r">关键配角</span></div><div class="d">问题少年，渴望被认可</div></div>
+<div class="person"><div><span class="n">加百列</span><span class="r">关键配角</span></div><div class="d">问题少年，马修的得力助手</div></div>
+<div class="person"><div><span class="n">贝当古</span><span class="r">关键配角</span></div><div class="d">问题少年，合唱团成员</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">遇见问题少年</span><span class="ds">马修初到学校，接触问题少年</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">组建合唱团</span><span class="ds">马修用音乐组建合唱团，培养孩子</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">对抗校园黑暗</span><span class="ds">马修与校长对抗，保护学生</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">合唱团演出</span><span class="ds">合唱团首次演出，获得成功</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初入校园</h3>
+  </div>
+  <p>马修抵达寄宿学校，与严厉的校长莫安会面，被分配到问题少年集中的班，开始了解校园环境和学生的日常。他观察着学生的行为，试图找到与他们沟通的方式。</p>
+  <div class="events"><span class="ev">马修到达学校</span><span class="ev">与校长莫安会面</span><span class="ev">分配到问题少年班</span><span class="ev">观察学生行为</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:19</span>
+    <h3>初识皮埃尔</h3>
+  </div>
+  <p>马修开始与学生皮埃尔交流，发现他的音乐天赋，皮埃尔在合唱团中担任领袖，两人关系逐渐建立。马修在课堂上尝试用音乐吸引学生的注意，皮埃尔在合唱团中表现出色，两人在音乐中找到了共鸣。马修对皮埃尔的音乐才华印象深刻，决定在合唱团中给予他更多机会。</p>
+  <div class="events"><span class="ev">马修发现皮埃尔的音乐天赋</span><span class="ev">皮埃尔成为合唱团领袖</span><span class="ev">马修与皮埃尔建立关系</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:19–00:28</span>
+    <h3>发现合唱团秘密</h3>
+  </div>
+  <p>马修在教室里偶然发现学生们在课余时间偷偷练习合唱，他决定加入其中，与学生们一起练习。皮埃尔带领合唱团成员们展示他们的歌声，马修被他们的纯真所打动，决定利用这个机会改变学生们的生活。合唱团的秘密被发现，校长莫安对此表示不满，但马修坚持自己的教育理念，继续与学生们一起努力。</p>
+  <div class="events"><span class="ev">马修加入合唱团练习</span><span class="ev">皮埃尔展示合唱团歌声</span><span class="ev">校长莫安表示不满</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:28–00:38</span>
+    <h3>合唱团首次排练</h3>
+  </div>
+  <p>马修与学生们在教室里进行合唱团首次排练，皮埃尔带领大家练习《小毛驴》，学生们虽然基础薄弱，但热情高涨。勒鲁瓦和加百列在排练中表现出色，贝当古也渐渐融入团队。马修耐心指导，鼓励每个学生发挥自己的长处。排练过程中，皮埃尔与马修分享自己的音乐梦想，马修表示支持。</p>
+  <div class="events"><span class="ev">合唱团首次排练</span><span class="ev">皮埃尔分享音乐梦想</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:38–00:48</span>
+    <h3>合唱团排练升级</h3>
+  </div>
+  <p>马修在合唱团排练中引入新的音乐元素，提高合唱水平。学生们在勒鲁瓦和加百列的带领下，练习更加复杂的曲目。皮埃尔在排练中展示出色的音乐才华，但贝当古因家庭问题而情绪低落，马修耐心引导，最终贝当古重拾信心，合唱团整体表现显著提升。勒鲁瓦和加百列在排练中表现出色，皮埃尔展示出色的音乐才华，贝当古情绪低落，马修耐心引导，整体表现提升。</p>
+  <div class="events"><span class="ev">引入新音乐元素</span><span class="ev">练习复杂曲目</span><span class="ev">皮埃尔展示才华</span><span class="ev">贝当古重拾信心</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:48–00:57</span>
+    <h3>情感共鸣</h3>
+  </div>
+  <p>马修在排练间隙与学生交流，了解他们的内心世界，勒鲁瓦和加百列分享自己的故事，贝当古逐渐打开心扉，合唱团成员们之间的情感纽带更加紧密。皮埃尔在合唱中表现出强烈的情感，马修鼓励他勇敢面对自己的过去。</p>
+  <div class="events"><span class="ev">马修与学生交流</span><span class="ev">勒鲁瓦分享故事</span><span class="ev">贝当古打开心扉</span><span class="ev">皮埃尔表现情感</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">00:57–01:06</span>
+    <h3>情感深化</h3>
+  </div>
+  <p>马修在排练后与学生深入交流，关注勒鲁瓦和加百列的家庭背景，贝当古在马修的鼓励下开始尝试独唱，皮埃尔在合唱中展现领导力，合唱团成员们之间的情感纽带更加紧密。马修发现勒鲁瓦的钢琴天赋，鼓励他加入合唱团。</p>
+  <div class="events"><span class="ev">马修与学生深入交流</span><span class="ev">贝当古尝试独唱</span><span class="ev">皮埃尔展现领导力</span><span class="ev">马修发现勒鲁瓦钢琴天赋</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:06–01:16</span>
+    <h3>情感共鸣升华</h3>
+  </div>
+  <p>马修在排练后与学生深入交流，关注勒鲁瓦和加百列的家庭背景，贝当古在马修的鼓励下开始尝试独唱，皮埃尔在合唱中展现领导力，合唱团成员们之间的情感纽带更加紧密。马修发现贝当古的独唱潜力，鼓励他参加学校音乐会。勒鲁瓦和加百列在合唱中表现出对音乐的热爱，贝当古的独唱赢得同学们的掌声。皮埃尔因家庭问题情绪低落，马修耐心倾听，给予安慰。合唱团成员们在马修的引导下，逐渐克服内心的恐惧和自卑，展现出对音乐的热爱和自信。</p>
+  <div class="events"><span class="ev">马修关注学生家庭背景</span><span class="ev">贝当古尝试独唱</span><span class="ev">皮埃尔展现领导力</span><span class="ev">贝当古独唱赢得掌声</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:16–01:26</span>
+    <h3>合唱团排练</h3>
+  </div>
+  <p>马修继续指导合唱团排练，勒鲁瓦和加百列在合唱中表现出更加自信，贝当古在马修的鼓励下尝试独唱，皮埃尔在合唱中展现领导力。合唱团成员们的情感纽带更加紧密，他们共同为即将到来的演出努力。马修在排练间隙与学生交流，了解他们的内心世界，鼓励他们克服困难。勒鲁瓦和加百列分享自己的故事，贝当古逐渐打开心扉。合唱团成员们之间的情感纽带更加紧密，马修对他们的成长感到欣慰。</p>
+  <div class="events"><span class="ev">合唱团排练继续</span><span class="ev">勒鲁瓦和加百列自信表现</span><span class="ev">贝当古尝试独唱</span><span class="ev">皮埃尔展现领导力</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:26–01:35</span>
+    <h3>合唱团准备演出</h3>
+  </div>
+  <p>马修指导合唱团进行最后的排练，勒鲁瓦和加百列在合唱中表现出更加自信，贝当古在马修的鼓励下尝试独唱，皮埃尔在合唱中展现领导力。合唱团成员们的情感纽带更加紧密，他们共同为即将到来的演出紧张地准备着。马修在排练间隙与学生交流，鼓励他们克服紧张情绪，展现出最好的自己。合唱团成员们互相鼓励，共同期待着演出成功。</p>
+  <div class="events"><span class="ev">合唱团紧张排练</span><span class="ev">贝当古尝试独唱</span><span class="ev">马修鼓励学生</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第10分钟</td><td>马修发现皮埃尔的天赋</td></tr><tr><td>约第30分钟</td><td>校长发现合唱团的存在</td></tr><tr><td>约第50分钟</td><td>合唱团首次演出</td></tr><tr><td>约第70分钟</td><td>皮埃尔被校长赶出学校</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">音乐的力量</span><span class="theme">人性的救赎</span><span class="theme">教育改革</span><span class="theme">师生情谊</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">马修离开学校，但他的音乐和教育理念影响了更多人</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-05 17:57 · 模型 glm-4-air,glm-4-flash · 共 10 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

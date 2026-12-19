@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>坠落的审判 · 分段故事梗概 · 2026-12-06</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>坠落的审判<span class="year">2023</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-06</span><span class="chip">电影</span><span class="chip">法国</span><span class="chip">剧情/悬疑</span><span class="chip">2023</span><span class="chip">电影片长约 120 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">现代法国家庭</span></div>
+    <div class="logline">作家桑德拉因丈夫坠楼身亡成为嫌疑人，法庭揭露夫妻关系与家庭真相。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">意外坠楼</a></li>
+<li><a href="#seg2">警方的调查</a></li>
+<li><a href="#seg3">马克日记发现</a></li>
+<li><a href="#seg4">日记揭示真相</a></li>
+<li><a href="#seg5">日记揭示真相</a></li>
+<li><a href="#seg6">疑云重重</a></li>
+<li><a href="#seg7">新证据浮现</a></li>
+<li><a href="#seg8">新证据浮现</a></li>
+<li><a href="#seg9">新证据追踪</a></li>
+<li><a href="#seg10">神秘人身份揭晓</a></li>
+<li><a href="#seg11">心理的考验</a></li>
+<li><a href="#seg12">真相揭晓</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">桑德拉</span><span class="r">主角</span></div><div class="d">作家，丈夫坠楼身亡，成为主要嫌疑人</div></div>
+<div class="person"><div><span class="n">马克</span><span class="r">对手</span></div><div class="d">桑德拉的丈夫，坠楼身亡，疑点重重</div></div>
+<div class="person"><div><span class="n">法官</span><span class="r">关键配角</span></div><div class="d">审理案件的法官，揭开真相的关键人物</div></div>
+<div class="person"><div><span class="n">孩子</span><span class="r">关键配角</span></div><div class="d">桑德拉与马克的孩子，被迫面对父母裂痕</div></div>
+<div class="person"><div><span class="n">编辑</span><span class="r">关键配角</span></div><div class="d">桑德拉的编辑，了解她的创作压力</div></div>
+<div class="person"><div><span class="n">邻居</span><span class="r">关键配角</span></div><div class="d">见证坠楼事件的邻居，提供关键证词</div></div>
+<div class="person"><div><span class="n">律师</span><span class="r">关键配角</span></div><div class="d">为桑德拉辩护的律师，努力寻找真相</div></div>
+<div class="person"><div><span class="n">心理医生</span><span class="r">关键配角</span></div><div class="d">为桑德拉提供心理支持，揭示内心世界</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">坠楼事件</span><span class="ds">桑德拉的丈夫马克坠楼身亡，桑德拉成为嫌疑人</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">法庭审理</span><span class="ds">法庭审理揭开夫妻关系、创作压力和家庭真相</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">真相大白</span><span class="ds">逐步揭示马克坠楼真相，桑德拉的清白得以证明</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">心理重建</span><span class="ds">桑德拉和孩子在心理医生的帮助下重建生活</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局</span><span class="ds">桑德拉回归写作，家庭逐渐恢复平静</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>意外坠楼</h3>
+  </div>
+  <p>作家桑德拉在书房内发现丈夫马克的尸体，马克从书房的窗户坠楼身亡，现场没有明显他杀痕迹，桑德拉成为首要嫌疑人。桑德拉惊慌失措，拨打报警电话，同时通知马克的家人。警察到达现场，开始调查此案。桑德拉回忆起与马克的争吵，但她坚称自己没有杀人动机。</p>
+  <div class="events"><span class="ev">马克坠楼身亡</span><span class="ev">桑德拉报警</span><span class="ev">警察到场调查</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>警方的调查</h3>
+  </div>
+  <p>警方抵达现场，初步调查无果，桑德拉情绪崩溃。警方询问桑德拉，她回忆起马克曾因工作压力与同事发生过争执。桑德拉的编辑前来安慰，表示愿意提供帮助。警方提取马克电脑中的数据，开始分析其最后行为。</p>
+  <div class="events"><span class="ev">警方调查现场</span><span class="ev">桑德拉回忆争执</span><span class="ev">编辑前来安慰</span><span class="ev">警方分析电脑数据</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>马克日记发现</h3>
+  </div>
+  <p>警方在马克的电脑中发现未完成的日记，内容揭示夫妻间的矛盾与压力，桑德拉情绪受到冲击。编辑前来安慰，表示愿意协助。警方询问桑德拉关于马克工作压力的情况。桑德拉回忆起马克与同事的争执。</p>
+  <div class="events"><span class="ev">马克日记被发现</span><span class="ev">编辑前来安慰</span><span class="ev">警方询问桑德拉</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>日记揭示真相</h3>
+  </div>
+  <p>桑德拉在马克的日记中找到关键线索，发现马克曾与同事有过节，编辑和邻居被召回法庭提供更多信息。律师提出新的辩护策略，桑德拉情绪逐渐稳定。</p>
+  <div class="events"><span class="ev">马克日记揭示关键线索</span><span class="ev">编辑和邻居被召回法庭</span><span class="ev">律师提出新辩护策略</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>日记揭示真相</h3>
+  </div>
+  <p>桑德拉在马克的日记中发现关键线索，揭示马克曾与同事有过节。编辑和邻居被召回法庭提供更多信息。律师提出新的辩护策略，桑德拉情绪逐渐稳定。桑德拉在律师的指导下开始回忆与马克的交往细节，试图找到可能的动机。律师与邻居深入交流，邻居回忆起马克曾表示过对工作的不满。桑德拉在心理医生的支持下，开始面对内心的恐惧和痛苦。</p>
+  <div class="events"><span class="ev">桑德拉发现马克日记线索</span><span class="ev">编辑和邻居被召回法庭</span><span class="ev">律师提出新辩护策略</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>疑云重重</h3>
+  </div>
+  <p>桑德拉在律师的指导下开始回忆与马克的过往，邻居被再次传唤，法官提出新的证据质疑；桑德拉情绪波动，心理医生提供支持，律师发现马克生前与某人的通话记录，指向新嫌疑人。</p>
+  <div class="events"><span class="ev">桑德拉回忆与马克的过往</span><span class="ev">邻居被再次传唤</span><span class="ev">法官提出新证据质疑</span><span class="ev">心理医生提供支持</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>新证据浮现</h3>
+  </div>
+  <p>律师发现马克生前与某神秘人的通话记录，指向新嫌疑人；桑德拉情绪波动，心理医生提供支持；法官提出新证据质疑，桑德拉回忆与马克的过往。律师提出新辩护策略，邻居被再次传唤，法官提出新证据质疑。桑德拉情绪波动，心理医生提供支持。律师发现马克生前与某神秘人的通话记录，指向新嫌疑人。</p>
+  <div class="events"><span class="ev">律师发现新通话记录</span><span class="ev">心理医生提供支持</span><span class="ev">法官提出新证据质疑</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>新证据浮现</h3>
+  </div>
+  <p>律师发现马克与神秘人的通话记录，邻居再次被传唤，法官提出质疑。桑德拉在心理医生的支持下情绪稳定，开始回忆与马克的过往，律师提出新的辩护策略。</p>
+  <div class="events"><span class="ev">通话记录揭示新线索</span><span class="ev">邻居再次出庭作证</span><span class="ev">法官提出质疑</span><span class="ev">桑德拉情绪稳定</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>新证据追踪</h3>
+  </div>
+  <p>律师深入调查马克通话记录，发现关键线索；心理医生协助桑德拉应对压力；法官审阅新证据，案件出现转折。律师提出新的辩护策略，邻居被再次传唤。桑德拉在心理医生的支持下情绪稳定，开始回忆与马克的过往，律师提出新的辩护策略。法官审阅新证据，案件出现转折。桑德拉在心理医生的支持下情绪稳定，开始回忆与马克的过往，律师提出新的辩护策略。</p>
+  <div class="events"><span class="ev">律师发现关键通话记录</span><span class="ev">心理医生提供支持</span><span class="ev">法官审阅新证据</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:30–01:40</span>
+    <h3>神秘人身份揭晓</h3>
+  </div>
+  <p>律师深入调查通话记录，发现神秘人为马克的商业竞争对手，邻居因恐惧未敢作证，桑德拉情绪崩溃，心理医生紧急介入。法官审阅新证据，案件出现转折。律师提出新的辩护策略，邻居被再次传唤。桑德拉在心理医生的支持下情绪稳定，开始回忆与马克的过往。</p>
+  <div class="events"><span class="ev">神秘人身份揭露</span><span class="ev">邻居未敢作证</span><span class="ev">桑德拉情绪崩溃</span><span class="ev">心理医生紧急介入</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:40–01:50</span>
+    <h3>心理的考验</h3>
+  </div>
+  <p>心理医生揭示桑德拉在马克去世后的心理压力，她开始意识到自己对丈夫的依赖；律师在法庭上提出新的辩护策略，试图证明桑德拉的无辜；桑德拉与孩子进行深入的交流，试图修复关系。</p>
+  <div class="events"><span class="ev">心理压力揭示</span><span class="ev">辩护策略提出</span><span class="ev">桑德拉与孩子交流</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:50–02:00</span>
+    <h3>真相揭晓</h3>
+  </div>
+  <p>律师在法庭上展示神秘人通话记录，揭示其为马克的商业竞争对手；法官宣布重新审理案件；桑德拉情绪崩溃，心理医生紧急介入，协助她稳定情绪。</p>
+  <div class="events"><span class="ev">律师展示神秘人通话记录</span><span class="ev">法官宣布重新审理</span><span class="ev">桑德拉情绪崩溃</span><span class="ev">心理医生介入</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>法庭审理开始，桑德拉的清白受到质疑</td></tr><tr><td>约第45分钟</td><td>马克的日记被发现，揭示夫妻关系复杂</td></tr><tr><td>约第75分钟</td><td>邻居的证词成为关键，指向第三方嫌疑人</td></tr><tr><td>约第105分钟</td><td>律师找到新证据，证明桑德拉的清白</td></tr><tr><td>约第120分钟</td><td>真相大白，桑德拉回归正常生活</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">家庭真相</span><span class="theme">悬疑推理</span><span class="theme">心理挣扎</span><span class="theme">法律正义</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">桑德拉在经历重重磨难后，最终证明清白，家庭逐渐恢复平静，她重新拾起笔，继续创作。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-06 08:49 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

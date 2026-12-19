@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1917 · 分段故事梗概 · 2026-12-01</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>1917<span class="year">2019</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-01</span><span class="chip">电影</span><span class="chip">英国/美国</span><span class="chip">战争</span><span class="chip">2019</span><span class="chip">电影片长约 121 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">一战前线战场</span></div>
+    <div class="logline">两名士兵穿越战场传递撤退命令，时间紧迫，生死攸关。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">紧急集结</a></li>
+<li><a href="#seg2">危机四伏的行进</a></li>
+<li><a href="#seg3">穿越火线</a></li>
+<li><a href="#seg4">敌军伏击</a></li>
+<li><a href="#seg5">危机四伏</a></li>
+<li><a href="#seg6">生死竞速</a></li>
+<li><a href="#seg7">重燃希望</a></li>
+<li><a href="#seg8">夜幕掩护</a></li>
+<li><a href="#seg9">夜幕降临，继续前行</a></li>
+<li><a href="#seg10">夜袭敌营</a></li>
+<li><a href="#seg11">夜袭指挥官帐篷</a></li>
+<li><a href="#seg12">使命完成</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">汤姆·肖</span><span class="r">主角</span></div><div class="d">普通士兵，肩负重任</div></div>
+<div class="person"><div><span class="n">阿尔伯特·托马斯</span><span class="r">主角</span></div><div class="d">战友，勇敢坚定</div></div>
+<div class="person"><div><span class="n">将军</span><span class="r">对手</span></div><div class="d">指挥官，决策者</div></div>
+<div class="person"><div><span class="n">敌军</span><span class="r">对手</span></div><div class="d">敌对势力，威胁重重</div></div>
+<div class="person"><div><span class="n">战友们</span><span class="r">关键配角</span></div><div class="d">并肩作战，生死与共</div></div>
+<div class="person"><div><span class="n">后方士兵</span><span class="r">关键配角</span></div><div class="d">等待撤退命令，命运未卜</div></div>
+<div class="person"><div><span class="n">医生</span><span class="r">关键配角</span></div><div class="d">救治伤员，见证生死</div></div>
+<div class="person"><div><span class="n">通信兵</span><span class="r">关键配角</span></div><div class="d">传递信息，连接前线与后方</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">接受任务</span><span class="ds">两名士兵接到紧急撤退命令</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">穿越战场</span><span class="ds">面对敌军和险阻，两人奋力前行</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">生死考验</span><span class="ds">战友受伤，时间紧迫，任务艰巨</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">抵达目的地</span><span class="ds">成功传递命令，但代价惨重</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">反思与告别</span><span class="ds">士兵们反思战争，告别战友</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>紧急集结</h3>
+  </div>
+  <p>汤姆·肖和阿尔伯特·托马斯被紧急召集，被告知必须在一小时内将撤退命令送达前线，否则数千名战友将面临被包围的命运。两人迅速整理装备，背上沉重的信件，踏上了生死之旅。</p>
+  <div class="events"><span class="ev">紧急召集任务</span><span class="ev">准备出发</span><span class="ev">背上信件</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>危机四伏的行进</h3>
+  </div>
+  <p>汤姆和阿尔伯特穿越战场，敌军炮火不断，两人小心翼翼地躲避弹片。途中，他们遭遇敌军巡逻兵，阿尔伯特挺身而出，与敌军展开激战，汤姆趁机将信件藏匿。在一片混乱中，两人成功甩掉敌人，继续前行。然而，汤姆腿部受伤，行动不便，阿尔伯特背着他艰难地向前移动。途中，他们目睹战友们惨烈的战斗，心中愈发坚定完成任务的决心。</p>
+  <div class="events"><span class="ev">敌军巡逻兵遭遇</span><span class="ev">阿尔伯特激战敌军</span><span class="ev">汤姆受伤藏匿信件</span><span class="ev">战友们惨烈战斗</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>穿越火线</h3>
+  </div>
+  <p>两人踏上战场，面对敌军炮火和险阻，艰难前行，途中遭遇敌军伏击。</p>
+  <div class="events"><span class="ev">踏上战场</span><span class="ev">遭遇伏击</span><span class="ev">艰难前行</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>敌军伏击</h3>
+  </div>
+  <p>汤姆和阿尔伯特在战火中艰难前行，突然遭遇敌军伏击。阿尔伯特机智应对，吸引敌军火力，汤姆趁机调整方向，避开敌军。在混战中，两人分散行动，阿尔伯特被敌军围困，生死未卜。</p>
+  <div class="events"><span class="ev">遭遇敌军伏击</span><span class="ev">阿尔伯特吸引火力</span><span class="ev">汤姆调整方向</span><span class="ev">阿尔伯特被围困</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>危机四伏</h3>
+  </div>
+  <p>汤姆在森林中迷失方向，阿尔伯特的伤势恶化，两人面临生死考验。汤姆在慌乱中误入敌军阵地，险些被捕。在阿尔伯特的坚持下，汤姆找到了返回的路线，两人艰难地继续前行。</p>
+  <div class="events"><span class="ev">汤姆迷失方向</span><span class="ev">阿尔伯特伤势恶化</span><span class="ev">误入敌军阵地</span><span class="ev">找到返回路线</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>生死竞速</h3>
+  </div>
+  <p>汤姆和阿尔伯特在森林中与时间赛跑，汤姆因伤势过重晕倒，阿尔伯特艰难地背着他前行。途中，他们遭遇敌军巡逻队，阿尔伯特用身体掩护汤姆，自己被击中。汤姆在最后时刻醒来，两人合力击退敌军。他们继续前行，但阿尔伯特伤势加重，最终在一片开阔地倒下。</p>
+  <div class="events"><span class="ev">汤姆晕倒，阿尔伯特背行</span><span class="ev">遭遇敌军巡逻队，阿尔伯特受伤</span><span class="ev">汤姆醒来，合力击退敌军</span><span class="ev">阿尔伯特力竭倒下</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:11</span>
+    <h3>重燃希望</h3>
+  </div>
+  <p>汤姆和阿尔伯特在战壕中稍作休息，阿尔伯特的伤势虽然恶化，但汤姆鼓励他不要放弃。他们决定在夜幕降临时继续前进。在穿越一片开阔地时，他们巧妙地利用夜色掩护，避开了巡逻的敌军。途中，他们意外地发现了敌军的防御工事，汤姆利用这一发现，调整了行进路线，减少了被发现的风险。他们小心翼翼地穿过废墟，终于接近了目的地。</p>
+  <div class="events"><span class="ev">阿尔伯特伤势恶化</span><span class="ev">两人决定夜间前进</span><span class="ev">避开敌军巡逻队</span><span class="ev">发现敌军防御工事</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:11–01:21</span>
+    <h3>夜幕掩护</h3>
+  </div>
+  <p>汤姆和阿尔伯特在夜幕下继续前行，他们小心翼翼地避开了敌军的巡逻队。在一片开阔地，他们利用月光下的阴影和地形，成功躲过了敌军的视线。途中，阿尔伯特的伤势再次恶化，汤姆不得不停下来为他处理伤口。尽管如此，两人依然保持着坚定的信念，决心完成任务。</p>
+  <div class="events"><span class="ev">避开敌军巡逻队</span><span class="ev">阿尔伯特伤势恶化</span><span class="ev">处理伤口</span><span class="ev">保持信念</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:21–01:31</span>
+    <h3>夜幕降临，继续前行</h3>
+  </div>
+  <p>汤姆和阿尔伯特在夜幕的掩护下，继续向目的地前进。他们小心翼翼地穿过开阔地，避开敌军的巡逻。途中，阿尔伯特的伤势再次恶化，汤姆不断鼓励他，两人相互扶持。在一片树林中，他们发现了一处废弃的民房，决定暂时休息。在休息期间，汤姆发现了一处隐藏的地下室，他们决定在那里过夜，为第二天的任务养精蓄锐。</p>
+  <div class="events"><span class="ev">夜幕掩护下前行</span><span class="ev">阿尔伯特伤势恶化</span><span class="ev">发现废弃民房</span><span class="ev">休息并过夜</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:31–01:41</span>
+    <h3>夜袭敌营</h3>
+  </div>
+  <p>汤姆和阿尔伯特在夜色掩护下接近敌军营地，他们小心翼翼地绕过巡逻士兵，潜入营地。阿尔伯特的伤势越来越重，汤姆一边鼓励他，一边寻找机会进入指挥官的帐篷。在帐篷外，他们听到了将军与敌军将领的谈话，得知撤退命令已被延误。他们决定冒险进入帐篷，试图改变局势。</p>
+  <div class="events"><span class="ev">潜入敌营</span><span class="ev">发现延误命令</span><span class="ev">试图改变局势</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:41–01:51</span>
+    <h3>夜袭指挥官帐篷</h3>
+  </div>
+  <p>汤姆和阿尔伯特在夜色掩护下接近敌军指挥官帐篷，他们小心翼翼地绕过巡逻士兵。在帐篷外，汤姆听到将军正在下达撤退命令，意识到任务的紧迫性。他迅速进入帐篷，将命令传达给将军，但就在这时，敌军巡逻队发现了他们的踪迹。阿尔伯特在混乱中受伤，汤姆扶着他逃离现场，两人决定继续前行。</p>
+  <div class="events"><span class="ev">汤姆进入指挥官帐篷</span><span class="ev">将军下达撤退命令</span><span class="ev">巡逻队发现汤姆和阿尔伯特</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:51–02:01</span>
+    <h3>使命完成</h3>
+  </div>
+  <p>汤姆在一片废墟中找到了撤退的路线，他迅速带领通信兵穿越战场，但通信兵在途中再次受伤。在汤姆的坚持下，他们终于抵达了安全区，完成了撤退命令的传递。汤姆和通信兵受到了后方的热烈欢迎，但他们的心中充满了对战争的反思和对战友的怀念。</p>
+  <div class="events"><span class="ev">找到撤退路线</span><span class="ev">通信兵再次受伤</span><span class="ev">抵达安全区</span><span class="ev">完成撤退命令</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>两人开始执行任务</td></tr><tr><td>约第45分钟</td><td>战友受伤，任务更加艰难</td></tr><tr><td>约第75分钟</td><td>成功抵达目的地，任务完成</td></tr><tr><td>约第105分钟</td><td>士兵们反思战争，情感爆发</td></tr><tr><td>约第120分钟</td><td>战争结束，士兵们告别战场</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">勇气与牺牲</span><span class="theme">友情与责任</span><span class="theme">战争的残酷</span><span class="theme">生命的价值</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">两名士兵完成任务，但战争仍在继续，他们带着对生命的敬畏告别战场。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-01 00:03 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>这个杀手不太冷 · 分段故事梗概 · 2026-12-05</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>这个杀手不太冷<span class="year">1994</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-05</span><span class="chip">电影</span><span class="chip">法国</span><span class="chip">犯罪/剧情</span><span class="chip">1994</span><span class="chip">电影片长约 100 分钟，按每 10 分钟一段切分，共 10 段</span><span class="chip">90年代巴黎</span></div>
+    <div class="logline">杀手莱昂收留女孩玛蒂尔达，共同面对复仇与保护。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 10 段</h2>
+      <ol><li><a href="#seg1">初遇玛蒂尔达</a></li>
+<li><a href="#seg2">糖果交易</a></li>
+<li><a href="#seg3">糖果交易</a></li>
+<li><a href="#seg4">史丹勒的威胁</a></li>
+<li><a href="#seg5">杀手藏身</a></li>
+<li><a href="#seg6">史丹勒杀手追踪</a></li>
+<li><a href="#seg7">史丹勒杀手潜入</a></li>
+<li><a href="#seg8">反击与逃脱</a></li>
+<li><a href="#seg9">史丹勒杀手再袭</a></li>
+<li><a href="#seg10">波隆的真相</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">莱昂</span><span class="r">主角</span></div><div class="d">孤独杀手，收留玛蒂尔达</div></div>
+<div class="person"><div><span class="n">玛蒂尔达</span><span class="r">主角</span></div><div class="d">失去家人的女孩，寻求复仇</div></div>
+<div class="person"><div><span class="n">史丹勒</span><span class="r">对手</span></div><div class="d">黑帮老大，追杀玛蒂尔达</div></div>
+<div class="person"><div><span class="n">警察</span><span class="r">关键配角</span></div><div class="d">调查莱昂的过去</div></div>
+<div class="person"><div><span class="n">波隆</span><span class="r">关键配角</span></div><div class="d">菜鸟警察，与玛蒂尔达成为朋友</div></div>
+<div class="person"><div><span class="n">史丹勒的女儿</span><span class="r">关键配角</span></div><div class="d">史丹勒的女儿，玛蒂尔达的对手</div></div>
+<div class="person"><div><span class="n">邻居</span><span class="r">关键配角</span></div><div class="d">关心玛蒂尔达的邻居</div></div>
+<div class="person"><div><span class="n">波隆的妻子</span><span class="r">关键配角</span></div><div class="d">波隆的妻子，对玛蒂尔达产生好感</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">相遇与收留</span><span class="ds">莱昂收留玛蒂尔达，两人建立关系</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">复仇计划</span><span class="ds">玛蒂尔达开始复仇计划，莱昂提供帮助</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">冲突升级</span><span class="ds">史丹勒追杀玛蒂尔达，莱昂陷入危险</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">情感与牺牲</span><span class="ds">莱昂与玛蒂尔达的情感加深，面临牺牲</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局</span><span class="ds">莱昂与玛蒂尔达的悲剧结局</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初遇玛蒂尔达</h3>
+  </div>
+  <p>莱昂在公寓中独自生活，一天，他回家发现门被撬，玛蒂尔达带着一盒糖果闯入。她误以为莱昂是警察，试图逃跑。莱昂追出公寓，在屋顶上与玛蒂尔达对峙，最终决定收留她。玛蒂尔达透露自己的身世，并请求莱昂帮她复仇。莱昂在犹豫后同意，两人的关系由此开始。</p>
+  <div class="events"><span class="ev">莱昂发现门被撬</span><span class="ev">玛蒂尔达闯入公寓</span><span class="ev">莱昂追出公寓</span><span class="ev">玛蒂尔达请求复仇</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>糖果交易</h3>
+  </div>
+  <p>玛蒂尔达用糖果交换莱昂的掩护，她离开公寓去执行任务，莱昂则在公寓中整理武器，准备应对可能发生的危险。玛蒂尔达回来时，莱昂发现她身上有血迹，询问后得知她曾与史丹勒的女儿发生冲突。莱昂教玛蒂尔达如何使用枪械，两人关系因此更加紧密。</p>
+  <div class="events"><span class="ev">玛蒂尔达用糖果交换掩护</span><span class="ev">莱昂发现玛蒂尔达身上有血迹</span><span class="ev">莱昂教玛蒂尔达使用枪械</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>糖果交易</h3>
+  </div>
+  <p>玛蒂尔达用糖果交换莱昂的掩护，离开公寓执行任务。莱昂发现她身上有血迹，得知她曾与史丹勒的女儿发生冲突。莱昂整理武器，准备应对可能发生的危险。玛蒂尔达回来时，莱昂询问详情，并决定帮助她复仇。</p>
+  <div class="events"><span class="ev">玛蒂尔达离开执行任务</span><span class="ev">莱昂发现血迹询问详情</span><span class="ev">莱昂决定帮助玛蒂尔达复仇</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>史丹勒的威胁</h3>
+  </div>
+  <p>史丹勒的杀手找到莱昂，要求他交出玛蒂尔达，莱昂拒绝后杀手开枪，莱昂用身体挡下子弹，玛蒂尔达惊慌失措，莱昂让她躲藏。杀手离开后，莱昂躺在地上，玛蒂尔达为他包扎伤口，两人陷入沉默。</p>
+  <div class="events"><span class="ev">杀手要求交出玛蒂尔达</span><span class="ev">莱昂用身体挡下子弹</span><span class="ev">玛蒂尔达为莱昂包扎</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>杀手藏身</h3>
+  </div>
+  <p>莱昂在史丹勒杀手离开后，迅速回到公寓，躲藏于窗帘后，密切监视着史丹勒的杀手离开。他小心翼翼地清理了枪上的血迹，并检查了自己的伤口，确认子弹只是擦伤。玛蒂尔达在客厅里紧张地等待着，莱昂示意她保持安静。不久，史丹勒的杀手返回，发现莱昂并未交出玛蒂尔达，愤怒地离开。莱昂和玛蒂尔达松了一口气，但意识到史丹勒的追杀行动并未结束。</p>
+  <div class="events"><span class="ev">莱昂躲避杀手</span><span class="ev">清理枪支血迹</span><span class="ev">检查伤口</span><span class="ev">杀手离开</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>史丹勒杀手追踪</h3>
+  </div>
+  <p>莱昂在公寓内整理武器，准备应对史丹勒杀手的追踪。史丹勒杀手在门外窥视，试图潜入。莱昂发现异常，迅速躲藏，并利用窗帘和墙壁进行反击。玛蒂尔达在另一房间，紧张地观察着情况。杀手最终被莱昂击退，但莱昂也受了轻伤。</p>
+  <div class="events"><span class="ev">莱昂整理武器”，“史丹勒杀手窥视”，“莱昂反击”，“杀手被击</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>史丹勒杀手潜入</h3>
+  </div>
+  <p>莱昂在公寓内整理武器，史丹勒杀手试图潜入。莱昂发现后，利用窗帘和墙壁进行反击，玛蒂尔达在另一房间紧张观察。杀手在楼道与莱昂展开枪战，莱昂躲避子弹，同时击退杀手。玛蒂尔达趁机逃离公寓，前往邻居家寻求帮助。杀手被击退，莱昂清理现场，确认玛蒂尔达安全后，独自面对杀手。</p>
+  <div class="events"><span class="ev">莱昂反击杀手</span><span class="ev">玛蒂尔达逃离公寓</span><span class="ev">杀手被击退</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>反击与逃脱</h3>
+  </div>
+  <p>莱昂在公寓内躲避史丹勒杀手的追击，利用窗帘和墙壁进行反击。杀手在楼道中展开枪战，莱昂巧妙躲避子弹，同时击退杀手。玛蒂尔达在另一房间紧张观察，两人均未受伤。莱昂清理枪支，检查伤口，确认子弹只是擦伤。杀手被击退后，莱昂紧闭门窗，确保安全。</p>
+  <div class="events"><span class="ev">莱昂反击杀手</span><span class="ev">莱昂躲避子弹</span><span class="ev">杀手被击退</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>史丹勒杀手再袭</h3>
+  </div>
+  <p>莱昂在公寓内整理武器，史丹勒杀手再次潜入。莱昂发现后，迅速反击，利用窗帘和墙壁进行防御。杀手在楼道中展开枪战，莱昂巧妙躲避子弹，同时击退杀手。玛蒂尔达在另一房间紧张观察，两人均未受伤。莱昂清理战场，检查武器，准备迎接下一轮挑战。</p>
+  <div class="events"><span class="ev">史丹勒杀手再次潜入</span><span class="ev">莱昂反击并击退杀手</span><span class="ev">玛蒂尔达紧张观察</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:30–01:40</span>
+    <h3>波隆的真相</h3>
+  </div>
+  <p>波隆在调查莱昂的过程中发现了莱昂的真实身份，莱昂意识到自己已被警察盯上，决定离开玛蒂尔达独自面对警察，但玛蒂尔达不愿让他离开，两人在告别时情感爆发，莱昂离开后，玛蒂尔达在雨中哭泣。</p>
+  <div class="events"><span class="ev">波隆发现莱昂身份</span><span class="ev">莱昂决定独自面对警察</span><span class="ev">玛蒂尔达不愿莱昂离开</span><span class="ev">告别时情感爆发</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>玛蒂尔达开始复仇行动</td></tr><tr><td>约第45分钟</td><td>莱昂与史丹勒的第一次正面冲突</td></tr><tr><td>约第60分钟</td><td>波隆发现莱昂的真实身份</td></tr><tr><td>约第75分钟</td><td>玛蒂尔达与史丹勒的女儿的对抗</td></tr><tr><td>约第90分钟</td><td>莱昂牺牲自己保护玛蒂尔达</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">复仇与保护</span><span class="theme">孤独与成长</span><span class="theme">爱情与牺牲</span><span class="theme">暴力与救赎</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">莱昂为保护玛蒂尔达牺牲自己，玛蒂尔达在悲痛中继续生活。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-05 09:00 · 模型 glm-4-air,glm-4-flash · 共 10 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

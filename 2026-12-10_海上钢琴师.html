@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海上钢琴师 · 分段故事梗概 · 2026-12-10</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>海上钢琴师<span class="year">1998</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-10</span><span class="chip">电影</span><span class="chip">意大利</span><span class="chip">剧情/音乐</span><span class="chip">1998</span><span class="chip">电影片长约 125 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">20世纪海上客轮</span></div>
+    <div class="logline">1900，海上钢琴奇才，面对陆地恐惧与自由选择。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">初遇钢琴</a></li>
+<li><a href="#seg2">琴声初响</a></li>
+<li><a href="#seg3">琴声共鸣</a></li>
+<li><a href="#seg4">音乐共鸣</a></li>
+<li><a href="#seg5">琴艺对决</a></li>
+<li><a href="#seg6">琴音对决</a></li>
+<li><a href="#seg7">琴声共鸣</a></li>
+<li><a href="#seg8">琴声共鸣</a></li>
+<li><a href="#seg9">琴声中的抉择</a></li>
+<li><a href="#seg10">琴声中的抉择</a></li>
+<li><a href="#seg11">1900与船长的对话</a></li>
+<li><a href="#seg12">1900的选择</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">1900</span><span class="r">主角</span></div><div class="d">海上钢琴奇才，拒绝下船</div></div>
+<div class="person"><div><span class="n">丹尼</span><span class="r">关键配角</span></div><div class="d">1900的养父，引导1900成长</div></div>
+<div class="person"><div><span class="n">艾达</span><span class="r">关键配角</span></div><div class="d">1900的初恋，影响1900对陆地的看法</div></div>
+<div class="person"><div><span class="n">马克</span><span class="r">关键配角</span></div><div class="d">1900的好友，共同面对大海的挑战</div></div>
+<div class="person"><div><span class="n">爵士乐手</span><span class="r">对手</span></div><div class="d">与1900竞争钢琴技艺的对手</div></div>
+<div class="person"><div><span class="n">船长</span><span class="r">关键配角</span></div><div class="d">1900的精神导师，引导1900面对命运</div></div>
+<div class="person"><div><span class="n">1900的养母</span><span class="r">关键配角</span></div><div class="d">1900的抚养者，关爱1900</div></div>
+<div class="person"><div><span class="n">1900的妹妹</span><span class="r">关键配角</span></div><div class="d">1900的亲人，陪伴1900成长</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">少年学琴</span><span class="ds">1900在船上学习钢琴，展现天赋</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">初恋与抉择</span><span class="ds">1900遇见艾达，面临是否下船的选择</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">海上冒险</span><span class="ds">1900与马克等好友在海上冒险，面对挑战</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">音乐与命运</span><span class="ds">1900的音乐才华与对陆地的恐惧冲突</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">告别与传承</span><span class="ds">1900最终选择留在船上，音乐成为永恒</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初遇钢琴</h3>
+  </div>
+  <p>1900在船上出生，被丹尼和1900的养母抚养长大。一天，丹尼在船上发现了一个被遗弃的钢琴，1900对钢琴产生了浓厚的兴趣，开始自学钢琴演奏，展现出惊人的天赋。丹尼鼓励他继续练习，1900的钢琴才华逐渐显露。</p>
+  <div class="events"><span class="ev">1900出生在船上</span><span class="ev">发现钢琴并产生兴趣</span><span class="ev">自学钢琴演奏</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:21</span>
+    <h3>琴声初响</h3>
+  </div>
+  <p>1900在丹尼的鼓励下，开始在甲板上弹奏钢琴，他的琴声吸引了众多乘客，引起轰动。爵士乐手马克对1900的才华表示赞赏，两人开始交流音乐。1900的养母在一旁观看，眼中充满骄傲。</p>
+  <div class="events"><span class="ev">1900甲板上弹琴</span><span class="ev">吸引乘客注意</span><span class="ev">马克赞赏1900才华</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:21–00:31</span>
+    <h3>琴声共鸣</h3>
+  </div>
+  <p>1900在甲板上继续弹奏，琴声与海浪交响，吸引更多乘客围观。马克被1900的琴艺深深吸引，两人交流音乐心得。1900的养母在一旁微笑着，眼中充满骄傲。爵士乐手们围在1900周围，纷纷要求与他合奏。1900与马克即兴创作，琴声激昂，将气氛推向高潮。</p>
+  <div class="events"><span class="ev">1900琴艺吸引乘客围观</span><span class="ev">马克赞赏1900才华</span><span class="ev">1900与马克即兴合奏</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:42</span>
+    <h3>音乐共鸣</h3>
+  </div>
+  <p>1900在甲板上继续弹奏钢琴，琴声激昂，与海浪交响，引得更多乘客驻足聆听。马克被1900的琴艺深深吸引，两人交流音乐心得。1900的养母在一旁微笑着，眼中充满骄傲。爵士乐手们纷纷前来挑战，但无人能胜过1900。1900的琴声在甲板上回荡，成为海上客轮的独特风景线。</p>
+  <div class="events"><span class="ev">1900琴声激昂</span><span class="ev">马克被吸引</span><span class="ev">爵士乐手挑战</span><span class="ev">琴声成风景</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:42–00:52</span>
+    <h3>琴艺对决</h3>
+  </div>
+  <p>1900在甲板上与爵士乐手进行钢琴对决，两人技艺相当，现场观众被他们的音乐深深吸引。1900的琴声激昂，爵士乐手则节奏感强烈，最终1900凭借一首即兴曲赢得了比赛，赢得了更多尊重。丹尼和马克在一旁为1900鼓掌，1900的养母也露出了欣慰的笑容。</p>
+  <div class="events"><span class="ev">1900与爵士乐手对决</span><span class="ev">1900赢得比赛</span><span class="ev">观众被音乐吸引</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:52–01:02</span>
+    <h3>琴音对决</h3>
+  </div>
+  <p>1900与爵士乐手在甲板上展开激烈钢琴对决，琴声激昂，观众为之倾倒。1900凭借即兴演奏的才华，最终赢得比赛，赢得了船长的赞赏。同时，艾达在人群中注视着1900，眼中流露出复杂的情感。马克兴奋地与1900拥抱，为他的胜利欢呼。</p>
+  <div class="events"><span class="ev">1900与爵士乐手对决</span><span class="ev">1900赢得比赛</span><span class="ev">艾达注视1900</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:02–01:13</span>
+    <h3>琴声共鸣</h3>
+  </div>
+  <p>1900在甲板上继续弹奏钢琴，琴声激昂，与海浪交响，吸引更多乘客驻足聆听。马克被1900的琴艺深深吸引，两人交流音乐心得。1900的养母在一旁微笑着，眼中充满骄傲。1900与爵士乐手展开钢琴对决，两人技艺相当，现场观众被他们的音乐深深吸引。1900的琴声激昂，爵士乐手则节奏感强烈，最终1900凭借一首即兴曲赢得了比赛，赢得了船长的赞赏。同时，艾达在人群中注视着1900。</p>
+  <div class="events"><span class="ev">1900弹奏钢琴引乘客驻足</span><span class="ev">马克被1900琴艺吸引</span><span class="ev">1900与爵士乐手对决</span><span class="ev">1900赢得比赛赢得船长赞赏</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:13–01:23</span>
+    <h3>琴声共鸣</h3>
+  </div>
+  <p>1900在船上的钢琴演奏吸引了众多乘客，他的琴声与海浪声交织，营造出独特的音乐氛围。马克在一旁聆听，对1900的才华赞叹不已。船长也被吸引过来，站在1900身后，默默欣赏。1900在琴声中找到了与大海的共鸣，仿佛在诉说着他与大海的不解之缘。</p>
+  <div class="events"><span class="ev">1900演奏钢琴</span><span class="ev">马克聆听赞叹</span><span class="ev">船长欣赏</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:23–01:34</span>
+    <h3>琴声中的抉择</h3>
+  </div>
+  <p>1900在船上钢琴演奏，马克在一旁聆听，对1900的才华赞叹不已。船长被吸引过来，站在1900身后。1900演奏完毕，船长上前与他交谈，询问他是否愿意下船。1900沉默片刻，表示自己更喜欢海上生活。丹尼在一旁提醒1900注意安全，1900表示自己能照顾自己。艾达在人群中观看1900的表现，脸上露出欣慰的笑容。</p>
+  <div class="events"><span class="ev">1900演奏钢琴获赞赏</span><span class="ev">船长询问1900是否下船</span><span class="ev">1900表达对海上生活的喜爱</span><span class="ev">丹尼提醒1900注意安全</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:34–01:44</span>
+    <h3>琴声中的抉择</h3>
+  </div>
+  <p>1900在船上的钢琴演奏吸引了众多乘客，他的琴声与海浪声交织，营造出独特的音乐氛围。马克在一旁聆听，对1900的才华赞叹不已。船长被吸引过来，站在1900身后。1900演奏完毕，船长上前与他交谈，询问他是否愿意下船。1900沉默片刻，表示自己与大海共生，不愿离开。船长理解地点头，鼓励他继续追求音乐。</p>
+  <div class="events"><span class="ev">1900演奏钢琴</span><span class="ev">船长询问下船意愿</span><span class="ev">1900表达留船决心</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:44–01:55</span>
+    <h3>1900与船长的对话</h3>
+  </div>
+  <p>船长与1900进行深入交谈，询问他对陆地的看法。1900表示自己从未踏足陆地，对陆地生活充满好奇，但内心恐惧。船长鼓励他勇敢面对自己的内心恐惧，但1900依然选择留在船上。</p>
+  <div class="events"><span class="ev">船长询问1900对陆地的看法</span><span class="ev">1900表达对陆地的恐惧和好奇</span><span class="ev">船长鼓励1900面对内心恐惧</span><span class="ev">1900选择留在船上</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:55–02:05</span>
+    <h3>1900的选择</h3>
+  </div>
+  <p>1900在船长的鼓励下，面对是否下船的问题，内心挣扎。最终，他选择留在船上，继续与大海共存亡。船长表示理解，两人相互拥抱。1900回到钢琴前，继续弹奏，琴声悠扬。马克和艾达在一旁默默注视，1900的音乐才华和坚定选择让他们深受感动。</p>
+  <div class="events"><span class="ev">1900面对下船抉择</span><span class="ev">1900选择留在船上</span><span class="ev">船长理解1900的选择</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>1900首次在船上公开演奏</td></tr><tr><td>约第45分钟</td><td>1900与艾达相遇，产生情感纠葛</td></tr><tr><td>约第70分钟</td><td>1900面临是否下船的决定</td></tr><tr><td>约第90分钟</td><td>1900与爵士乐手比赛，技艺得到认可</td></tr><tr><td>约第110分钟</td><td>1900最终选择留在船上，与大海共存亡</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">音乐与命运</span><span class="theme">自由与束缚</span><span class="theme">亲情与爱情</span><span class="theme">选择与命运</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">1900在船上孤独终老，音乐成为他永恒的陪伴</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-10 15:22 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
