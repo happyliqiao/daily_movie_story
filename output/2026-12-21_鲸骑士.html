@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鲸骑士 · 分段故事梗概 · 2026-12-21</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>鲸骑士<span class="year">2002</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-21</span><span class="chip">电影</span><span class="chip">新西兰</span><span class="chip">成长/家庭</span><span class="chip">2002</span><span class="chip">电影片长约 93 分钟，按每 10 分钟一段切分，共 9 段</span><span class="chip">新西兰毛利部族</span></div>
+    <div class="logline">毛利女孩派为证明自己，挑战祖父，寻求文化传承的新可能。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 9 段</h2>
+      <ol><li><a href="#seg1">初见祖父</a></li>
+<li><a href="#seg2">友谊的力量</a></li>
+<li><a href="#seg3">鲸鱼之约</a></li>
+<li><a href="#seg4">寻找鲸鱼踪迹</a></li>
+<li><a href="#seg5">部族会议决定</a></li>
+<li><a href="#seg6">部族会议决策</a></li>
+<li><a href="#seg7">探索鲸鱼传说</a></li>
+<li><a href="#seg8">证据寻找</a></li>
+<li><a href="#seg9">仪式准备</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">派</span><span class="r">主角</span></div><div class="d">渴望继承部族传统</div></div>
+<div class="person"><div><span class="n">库帕</span><span class="r">对手</span></div><div class="d">祖父，坚持传统观念</div></div>
+<div class="person"><div><span class="n">派的朋友</span><span class="r">关键配角</span></div><div class="d">支持派的朋友</div></div>
+<div class="person"><div><span class="n">派的朋友</span><span class="r">关键配角</span></div><div class="d">支持派的朋友</div></div>
+<div class="person"><div><span class="n">派的朋友</span><span class="r">关键配角</span></div><div class="d">支持派的朋友</div></div>
+<div class="person"><div><span class="n">派的朋友</span><span class="r">关键配角</span></div><div class="d">支持派的朋友</div></div>
+<div class="person"><div><span class="n">派的朋友</span><span class="r">关键配角</span></div><div class="d">支持派的朋友</div></div>
+<div class="person"><div><span class="n">派的朋友</span><span class="r">关键配角</span></div><div class="d">支持派的朋友</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">派寻找机会</span><span class="ds">派试图找到证明自己的机会</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">挑战祖父</span><span class="ds">派向祖父发起挑战</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">部族考验</span><span class="ds">派接受部族考验</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">文化传承</span><span class="ds">派探索文化传承的新方式</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">最终证明</span><span class="ds">派证明自己能成为部族继承者</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初见祖父</h3>
+  </div>
+  <p>派跟随祖父库帕前往海边，两人沿着海岸线行走，库帕向派传授部族的历史和文化，派对传统充满好奇，但也表现出对自由的渴望。在途中，派遇到了一群朋友，他们一起分享了对未来的梦想。派向祖父表达了自己想要继承部族传统的愿望，但库帕对此表示怀疑。</p>
+  <div class="events"><span class="ev">派跟随祖父前往海边</span><span class="ev">库帕传授部族历史和文化</span><span class="ev">派表达继承传统的愿望</span><span class="ev">库帕表示怀疑</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:21</span>
+    <h3>友谊的力量</h3>
+  </div>
+  <p>派和朋友们在海滩上玩耍，他们发现了一具鲸鱼的尸体。派的朋友们决定将鲸鱼带回部族，但派担心祖父的反对。在派犹豫不决时，朋友们鼓励她勇敢面对，最终派决定跟随他们，一同将鲸鱼带回部族，展示了她的勇气和决心。</p>
+  <div class="events"><span class="ev">发现鲸鱼尸体</span><span class="ev">朋友们决定带回鲸鱼</span><span class="ev">派犹豫不决</span><span class="ev">朋友们鼓励派</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:21–00:31</span>
+    <h3>鲸鱼之约</h3>
+  </div>
+  <p>派和朋友们在海滩上发现鲸鱼尸体，决定带回部族，派犹豫不决，但最终被朋友鼓励，决定勇敢面对。他们将鲸鱼埋葬在海边，派与朋友们约定，如果鲸鱼真的存在，它会回来接他们。派感到一丝希望，对未来充满期待。</p>
+  <div class="events"><span class="ev">发现鲸鱼尸体</span><span class="ev">决定带回部族</span><span class="ev">派犹豫不决</span><span class="ev">被朋友鼓励</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:41</span>
+    <h3>寻找鲸鱼踪迹</h3>
+  </div>
+  <p>派和朋友们在海边寻找鲸鱼的踪迹，他们沿着海岸线寻找，希望能找到鲸鱼的踪迹。在寻找过程中，派的朋友们提出了一种新的想法，他们决定在鲸鱼埋葬的地方建造一个纪念碑，以纪念这只鲸鱼。派虽然有些犹豫，但最终还是同意了。他们开始动手挖掘，希望能找到鲸鱼的骨头，但最终一无所获。派的朋友们感到失望，但派鼓励他们，认为即使没有找到鲸鱼的骨头，他们的努力也是值得的。</p>
+  <div class="events"><span class="ev">寻找鲸鱼踪迹</span><span class="ev">建造纪念碑</span><span class="ev">挖掘无果</span><span class="ev">派鼓励朋友</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:41–00:52</span>
+    <h3>部族会议决定</h3>
+  </div>
+  <p>派在部族会议上，向祖父和其他族人阐述自己的计划，希望部族能接受鲸鱼作为图腾的新观念，祖父对此表示怀疑，但派坚持己见，部族会议最终决定暂时搁置争议，让派去寻找证据证明鲸鱼的存在。会议结束后，派的朋友们为她欢呼，鼓励她继续努力。</p>
+  <div class="events"><span class="ev">派阐述计划</span><span class="ev">祖父表示怀疑</span><span class="ev">部族会议决定搁置争议</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:52–01:02</span>
+    <h3>部族会议决策</h3>
+  </div>
+  <p>派在部族会议上，向祖父和其他族人阐述自己的计划，希望部族能接受鲸鱼作为图腾的新观念，祖父对此表示怀疑，但派坚持己见，部族会议最终决定暂时搁置争议，让派去寻找证据。派在朋友的帮助下，开始在海边寻找鲸鱼的踪迹，希望能找到证明鲸鱼存在的证据。他们沿着海岸线寻找，同时也在鲸鱼埋葬的地方建造了一个纪念碑，表达对鲸鱼的敬意。派的朋友们纷纷提出建议，希望能够得到部族的支持。</p>
+  <div class="events"><span class="ev">派阐述计划</span><span class="ev">部族会议搁置争议</span><span class="ev">派寻找鲸鱼踪迹</span><span class="ev">建造纪念碑</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:02–01:12</span>
+    <h3>探索鲸鱼传说</h3>
+  </div>
+  <p>派在部族长者带领下，前往传说中鲸鱼出现的地方。他们在海滩上挖掘，希望找到鲸鱼的遗骸。派发现了一块鲸鱼牙齿化石，证明鲸鱼确实曾在此地出现。长者们对这一发现感到震惊，开始重新考虑派提出的鲸鱼图腾观念。派的朋友们在旁边帮助挖掘，气氛紧张而充满期待。</p>
+  <div class="events"><span class="ev">发现鲸鱼牙齿化石</span><span class="ev">长者们震惊</span><span class="ev">考虑鲸鱼图腾观念</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:12–01:23</span>
+    <h3>证据寻找</h3>
+  </div>
+  <p>派和朋友们继续在海滩上寻找证据，他们翻遍了每一寸沙土。派发现了一块鲸鱼的牙齿化石，证明鲸鱼曾在此地出现。长者们对这一发现感到震惊，部族成员开始对鲸鱼图腾的新观念产生兴趣。派的朋友中有人兴奋地提议，或许可以通过这个发现来改变部族对鲸鱼的态度。派心中充满希望，知道自己的努力正在逐步取得成效。</p>
+  <div class="events"><span class="ev">派发现鲸鱼牙齿化石</span><span class="ev">长者们对发现震惊</span><span class="ev">部族成员对鲸鱼图腾感兴趣</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:23–01:33</span>
+    <h3>仪式准备</h3>
+  </div>
+  <p>派在朋友们的帮助下，完成了最后的仪式准备，她穿上传统的毛利服装，学习传统舞蹈，并接受了族人的祝福。派的朋友们为她加油打气，库帕在一旁默默观察，眼中透露出复杂的情绪。派在仪式中展现出了坚定的决心和出色的领导能力，族人们为之动容。</p>
+  <div class="events"><span class="ev">派完成仪式准备</span><span class="ev">学习传统舞蹈</span><span class="ev">接受族人祝福</span><span class="ev">展现领导能力</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>派发现祖父生病，决定推迟挑战</td></tr><tr><td>约第30分钟</td><td>派在朋友的帮助下，找到证明自己的方法</td></tr><tr><td>约第45分钟</td><td>派通过部族考验，展现自己的能力</td></tr><tr><td>约第60分钟</td><td>派与祖父和解，部族接受新传承方式</td></tr><tr><td>约第75分钟</td><td>派成功成为部族继承者</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">成长</span><span class="theme">家庭</span><span class="theme">文化传承</span><span class="theme">传统与现代</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">派最终成为部族继承者，同时保留了文化传承的新方式。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-21 07:12 · 模型 glm-4-air,glm-4-flash · 共 9 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
