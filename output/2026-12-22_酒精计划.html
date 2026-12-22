@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>酒精计划 · 分段故事梗概 · 2026-12-22</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>酒精计划<span class="year">2020</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-22</span><span class="chip">电影</span><span class="chip">丹麦</span><span class="chip">剧情/喜剧</span><span class="chip">2020</span><span class="chip">电影片长约 90 分钟，按每 10 分钟一段切分，共 9 段</span><span class="chip">现代丹麦小镇</span></div>
+    <div class="logline">几位中年教师尝试通过饮酒量改善生活，却陷入失控与责任困境。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 9 段</h2>
+      <ol><li><a href="#seg1">实验启动</a></li>
+<li><a href="#seg2">实验初现波折</a></li>
+<li><a href="#seg3">实验波折加剧</a></li>
+<li><a href="#seg4">争议升级</a></li>
+<li><a href="#seg5">争议升级</a></li>
+<li><a href="#seg6">争议升级</a></li>
+<li><a href="#seg7">争议激化</a></li>
+<li><a href="#seg8">个人反思开始</a></li>
+<li><a href="#seg9">实验影响显现</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">汉斯</span><span class="r">主角</span></div><div class="d">酗酒教师，寻求改变</div></div>
+<div class="person"><div><span class="n">丽娜</span><span class="r">关键配角</span></div><div class="d">汉斯妻子，支持丈夫尝试</div></div>
+<div class="person"><div><span class="n">皮特</span><span class="r">关键配角</span></div><div class="d">汉斯好友，共同参与实验</div></div>
+<div class="person"><div><span class="n">校长</span><span class="r">对手</span></div><div class="d">反对实验，坚持原则</div></div>
+<div class="person"><div><span class="n">苏菲</span><span class="r">关键配角</span></div><div class="d">汉斯学生，观察者</div></div>
+<div class="person"><div><span class="n">医生</span><span class="r">关键配角</span></div><div class="d">评估实验影响</div></div>
+<div class="person"><div><span class="n">酒厂老板</span><span class="r">关键配角</span></div><div class="d">提供特殊酒精</div></div>
+<div class="person"><div><span class="n">社区领袖</span><span class="r">对手</span></div><div class="d">质疑实验的社会影响</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">实验开始</span><span class="ds">几位教师开始固定饮酒量实验</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">效果显现</span><span class="ds">实验初期，教师们感觉生活有所改善</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">失控与反思</span><span class="ds">实验失控，教师们面临逃避与责任问题</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">社会影响</span><span class="ds">实验引起社区关注和争议</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局</span><span class="ds">教师们反思实验，面对人生空虚</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>实验启动</h3>
+  </div>
+  <p>汉斯、皮特与丽娜在小镇酒厂老板的见证下，正式开始他们的饮酒量实验，每人每日限定饮酒量，以期改善生活状态。丽娜担心丈夫的身体健康，但汉斯坚信实验能带来改变。皮特则充满好奇，期待看到实验的效果。实验的第一天，三人按照规定饮酒，感觉身体略有不适，但汉斯对未来的改变充满期待。</p>
+  <div class="events"><span class="ev">实验启动</span><span class="ev">三人开始饮酒</span><span class="ev">汉斯充满期待</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>实验初现波折</h3>
+  </div>
+  <p>实验进行到第十分钟，汉斯和皮特开始感到头晕目眩，丽娜担忧地看着他们。皮特提议休息一下，但汉斯坚持继续。校长突然造访，对实验表示质疑，指出饮酒量实验可能对健康造成严重后果。丽娜试图缓和气氛，但校长坚持离开，留下汉斯和皮特面面相觑。实验初现波折，三人心情沉重。</p>
+  <div class="events"><span class="ev">汉斯和皮特感到头晕目眩</span><span class="ev">校长质疑实验正当性</span><span class="ev">丽娜试图缓和气氛</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>实验波折加剧</h3>
+  </div>
+  <p>实验进行至二十分钟，汉斯和皮特头晕加剧，丽娜担忧不已。皮特提议暂停实验，但汉斯坚持继续。此时，校长再次造访，严厉批评实验，指出可能对健康造成严重后果。丽娜情绪激动，指责校长不理解他们的初衷。医生被紧急召唤，对两位教师进行初步检查。皮特在检查过程中突然呕吐，实验的副作用开始显现。</p>
+  <div class="events"><span class="ev">汉斯和皮特头晕加剧</span><span class="ev">校长再次批评实验</span><span class="ev">丽娜情绪激动指责校长</span><span class="ev">医生紧急检查皮特</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>争议升级</h3>
+  </div>
+  <p>实验进行至半小时，社区领袖与校长对实验表示强烈反对，他们认为实验可能对社区造成负面影响。丽娜在旁担忧地看着汉斯，汉斯则试图安抚妻子。皮特感到身体不适，但坚持不放弃实验。医生被紧急叫来检查皮特的健康状况，实验的正当性受到质疑。</p>
+  <div class="events"><span class="ev">社区领袖反对实验</span><span class="ev">校长质疑实验正当性</span><span class="ev">医生检查皮特身体状况</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>争议升级</h3>
+  </div>
+  <p>实验进行至四十分钟，社区领袖与校长对实验表示强烈反对，他们认为实验可能对社区造成负面影响。丽娜在旁担忧地看着汉斯，汉斯则试图安抚妻子。皮特感到身体不适，但坚持不放。医生前来检查皮特，发现其酒精摄入量已超过安全标准。汉斯意识到实验的严重性，决定暂停实验。</p>
+  <div class="events"><span class="ev">社区领袖反对实验</span><span class="ev">医生检查皮特酒精摄入量</span><span class="ev">汉斯决定暂停实验</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>争议升级</h3>
+  </div>
+  <p>汉斯在社区活动中因饮酒过量引发不适，校长和社区领袖在场目睹，质疑实验的正当性，汉斯试图解释但难以平息争议。皮特和丽娜担忧地看着汉斯，医生被紧急叫来评估情况。医生检查后表示汉斯身体可承受，但需减少饮酒量。社区领袖坚持要求实验停止，校长表示支持。汉斯感到压力倍增，丽娜安慰他，皮特则表示要继续支持实验。</p>
+  <div class="events"><span class="ev">汉斯饮酒过量不适</span><span class="ev">校长和社区领袖质疑实验</span><span class="ev">医生评估汉斯身体</span><span class="ev">社区领袖要求停止实验</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>争议激化</h3>
+  </div>
+  <p>汉斯在社区活动中因饮酒过量引发不适，校长和社区领袖在场目睹，质疑实验的正当性。汉斯试图解释但难以平息争议。皮特和丽娜担忧地看着汉斯，医生被紧急叫来评估情况。医生对汉斯的身体状况进行了检查，并建议减少饮酒量。社区领袖要求汉斯立即停止实验，但汉斯坚持认为实验有其积极意义。丽娜在旁默默支持汉斯，皮特则显得焦虑不安。</p>
+  <div class="events"><span class="ev">汉斯饮酒过量引发不适</span><span class="ev">校长和社区领袖质疑实验</span><span class="ev">医生评估汉斯身体状况</span><span class="ev">社区领袖要求停止实验</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>个人反思开始</h3>
+  </div>
+  <p>汉斯在深夜独自反思，苏菲记录下她的观察。汉斯在深夜独自反思饮酒实验的意义，他开始怀疑酒精是否真的能带来改变。苏菲在日记中记录下她对汉斯的观察，她的内心也开始对实验产生疑问。医生对实验的影响进行评估，但并未提出明确建议。</p>
+  <div class="events"><span class="ev">汉斯深夜反思</span><span class="ev">苏菲记录观察</span><span class="ev">医生评估实验影响</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>实验影响显现</h3>
+  </div>
+  <p>实验继续进行，汉斯在课堂上情绪失控，学生们的注意力被分散，皮特试图安抚课堂，但无济于事。医生对汉斯的饮酒量表示担忧，并警告其可能的长期后果。校长在会议中提出对实验的担忧，认为它可能对学生的心理健康造成负面影响。社区领袖在镇中心发起抗议活动，要求立即停止实验。</p>
+  <div class="events"><span class="ev">汉斯课堂失控</span><span class="ev">医生警告汉斯后果</span><span class="ev">校长会议表达担忧</span><span class="ev">社区领袖发起抗议</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>实验开始，教师们开始饮酒</td></tr><tr><td>约第45分钟</td><td>实验失控，教师开始出现不良反应</td></tr><tr><td>约第60分钟</td><td>校长介入，质疑实验的正当性</td></tr><tr><td>约第75分钟</td><td>社区领袖反对，实验引发争议</td></tr><tr><td>约第90分钟</td><td>教师们反思实验，面对人生空虚</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">酒精依赖</span><span class="theme">自我救赎</span><span class="theme">社会影响</span><span class="theme">责任与逃避</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">教师们意识到酒精不能解决问题，开始寻求真正的改变和人生意义。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-22 07:31 · 模型 glm-4-air,glm-4-flash · 共 9 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
