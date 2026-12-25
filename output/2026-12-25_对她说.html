@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对她说 · 分段故事梗概 · 2026-12-25</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>对她说<span class="year">2002</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-25</span><span class="chip">电影</span><span class="chip">西班牙</span><span class="chip">剧情/爱情</span><span class="chip">2002</span><span class="chip">电影片长约 99 分钟，按每 10 分钟一段切分，共 10 段</span><span class="chip">现代，西班牙</span></div>
+    <div class="logline">两个男人因照顾昏迷女性而相识，情感交织，探讨沟通与爱的真谛。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 10 段</h2>
+      <ol><li><a href="#seg1">初遇昏迷</a></li>
+<li><a href="#seg2">情感初现</a></li>
+<li><a href="#seg3">病房中的守候</a></li>
+<li><a href="#seg4">深夜探望</a></li>
+<li><a href="#seg5">深夜谈话</a></li>
+<li><a href="#seg6">深夜祈祷</a></li>
+<li><a href="#seg7">深夜祈祷后的反思</a></li>
+<li><a href="#seg8">情感反思</a></li>
+<li><a href="#seg9">抉择时刻</a></li>
+<li><a href="#seg10">抉择与行动</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">佩德罗</span><span class="r">主角</span></div><div class="d">摄影师，因照顾昏迷女友而陷入情感困境</div></div>
+<div class="person"><div><span class="n">哈维尔</span><span class="r">关键配角</span></div><div class="d">音乐家，与佩德罗共同照顾女友，情感复杂</div></div>
+<div class="person"><div><span class="n">玛丽亚</span><span class="r">主角</span></div><div class="d">佩德罗的女友，昏迷不醒，成为两人情感纽带</div></div>
+<div class="person"><div><span class="n">贝伦</span><span class="r">关键配角</span></div><div class="d">哈维尔的女儿，见证父母情感变化</div></div>
+<div class="person"><div><span class="n">医生</span><span class="r">关键配角</span></div><div class="d">为玛丽亚治疗，见证病情变化</div></div>
+<div class="person"><div><span class="n">佩德罗的母亲</span><span class="r">关键配角</span></div><div class="d">支持佩德罗，情感深厚</div></div>
+<div class="person"><div><span class="n">哈维尔的妻子</span><span class="r">关键配角</span></div><div class="d">哈维尔的过去，影响哈维尔情感</div></div>
+<div class="person"><div><span class="n">心理医生</span><span class="r">关键配角</span></div><div class="d">帮助佩德罗处理情感问题</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">相识与照顾</span><span class="ds">佩德罗和哈维尔因照顾玛丽亚相识，情感关系逐渐发展</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">情感交织</span><span class="ds">佩德罗和哈维尔的情感纠葛加深，各自的爱与孤独显露</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">沟通与冲突</span><span class="ds">两人尝试沟通，但误解和冲突不断出现</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">真相与抉择</span><span class="ds">真相揭露，两人面临情感抉择</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">爱与释怀</span><span class="ds">经历一系列事件后，两人最终释怀</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初遇昏迷</h3>
+  </div>
+  <p>佩德罗因女友玛丽亚昏迷而焦虑，寻求医生帮助。哈维尔因工作关系首次接触佩德罗，两人因玛丽亚相识，开始共同面对困境。医生诊断玛丽亚状况严重，建议保守治疗。佩德罗的母亲贝伦陪伴佩德罗，表达担忧。哈维尔与妻子讨论玛丽亚的病情，情绪复杂。心理医生初次为佩德罗提供心理支持。</p>
+  <div class="events"><span class="ev">佩德罗女友玛丽亚昏迷</span><span class="ev">医生诊断玛丽亚病情</span><span class="ev">佩德罗与哈维尔相识</span><span class="ev">心理医生提供支持</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>情感初现</h3>
+  </div>
+  <p>佩德罗在玛丽亚病房外焦急等待，哈维尔陪伴他。两人谈论玛丽亚的病情，佩德罗表达了对玛丽亚的担忧。哈维尔透露自己对音乐的热爱，佩德罗对哈维尔的才华表示赞赏。两人共同为玛丽亚祈祷，情感在共同的目标中初现。</p>
+  <div class="events"><span class="ev">佩德罗表达担忧</span><span class="ev">哈维尔谈论音乐</span><span class="ev">两人共同祈祷</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>病房中的守候</h3>
+  </div>
+  <p>佩德罗在玛丽亚的病房中守候，心情沉重。哈维尔在旁陪伴，两人默默无言。玛丽亚的病情似乎没有好转，医生进入病房进行新一轮的检查。佩德罗的母亲带着食物和药品前来探望，鼓励佩德罗要有信心。哈维尔向佩德罗透露，玛丽亚是他生命中最重要的女人，他愿意为玛丽亚做任何事情。佩德罗感到一丝安慰，但也更加担忧。</p>
+  <div class="events"><span class="ev">佩德罗守候玛丽亚病房</span><span class="ev">医生进行检查</span><span class="ev">佩德罗母亲探望</span><span class="ev">哈维尔表达对玛丽亚的爱</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>深夜探望</h3>
+  </div>
+  <p>玛丽亚的病情稳定，但佩德罗和哈维尔仍担忧。深夜，两人轮流在病房外守候，贝伦悄悄进入病房，看着熟睡的玛丽亚，心中感慨。医生再次进入病房，与佩德罗和哈维尔讨论治疗方案，建议尝试新的医疗手段。佩德罗的母亲和哈维尔的妻子也来到病房，为两人提供支持和安慰。</p>
+  <div class="events"><span class="ev">贝伦深夜探望玛丽亚</span><span class="ev">医生讨论治疗方案</span><span class="ev">佩德罗的母亲和哈维尔的妻子探望</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>深夜谈话</h3>
+  </div>
+  <p>佩德罗和哈维尔深夜在玛丽亚病房外交谈，讨论着对未来的担忧。哈维尔透露自己曾因音乐而逃避现实，佩德罗则表达了对玛丽亚康复的信心。两人虽情感复杂，但均表示愿意共同面对。医生突然出现，告知玛丽亚病情出现新变化，两人紧张地等待进一步的消息。</p>
+  <div class="events"><span class="ev">哈维尔透露逃避现实的过去</span><span class="ev">佩德罗表达对玛丽亚康复的信心</span><span class="ev">医生告知玛丽亚病情新变化</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–00:59</span>
+    <h3>深夜祈祷</h3>
+  </div>
+  <p>佩德罗和哈维尔在病房外祈祷，希望玛丽亚早日康复。哈维尔向佩德罗透露自己曾因音乐逃避现实，佩德罗则坚定地表示会陪伴玛丽亚直到最后。贝伦悄悄加入祈祷行列，三人共同为玛丽亚的未来祈祷。医生在此时进入病房，向三人透露了玛丽亚的最新病情，尽管希望渺茫，但佩德罗和哈维尔决定继续努力。</p>
+  <div class="events"><span class="ev">佩德罗和哈维尔祈祷</span><span class="ev">哈维尔透露逃避现实</span><span class="ev">贝伦加入祈祷</span><span class="ev">医生透露病情</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">00:59–01:09</span>
+    <h3>深夜祈祷后的反思</h3>
+  </div>
+  <p>玛丽亚的病情稳定，但佩德罗和哈维尔在深夜的祈祷后开始反思自己的情感。哈维尔向佩德罗透露自己曾因音乐逃避现实，而佩德罗则坚定地表示会陪伴玛丽亚直到最后。贝伦悄悄加入祈祷行列，三人共同祈祷后，哈维尔决定面对自己的过去，而佩德罗则更加坚定了照顾玛丽亚的决心。医生进入病房，对玛丽亚的病情进行了观察，并与佩德罗和哈维尔讨论了治疗方案的可能变化。</p>
+  <div class="events"><span class="ev">哈维尔反思音乐逃避现实</span><span class="ev">佩德罗坚定陪伴玛丽亚的决心</span><span class="ev">贝伦加入祈祷行列</span><span class="ev">医生讨论治疗方案</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:09–01:19</span>
+    <h3>情感反思</h3>
+  </div>
+  <p>佩德罗和哈维尔在玛丽亚病房外，面对玛丽亚的病情稳定，内心进行着深刻的情感反思。哈维尔承认自己过去用音乐逃避现实，而佩德罗则坚定表示会陪伴玛丽亚到最后。贝伦加入他们的反思，三人共同为玛丽亚祈祷。哈维尔妻子出现，与哈维尔交谈，透露哈维尔过去的情感创伤，哈维尔情绪波动。佩德罗的母亲前来探望，安慰佩德罗，并提醒他珍惜眼前的感情。心理医生在旁观察，记录下这一刻的情感变化。</p>
+  <div class="events"><span class="ev">哈维尔承认逃避现实</span><span class="ev">哈维尔妻子透露情感创伤</span><span class="ev">佩德罗母亲安慰佩德罗</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:19–01:29</span>
+    <h3>抉择时刻</h3>
+  </div>
+  <p>佩德罗和哈维尔在哈维尔家中，面对玛丽亚病情的恶化，决定共同寻找新的治疗方法。医生提出了新的治疗方案，两人决定不再犹豫，全力以赴。同时，他们也开始探讨如何面对未来的不确定性，情感上的压力逐渐显现。贝伦在一旁默默观察，感受到父母的焦虑。</p>
+  <div class="events"><span class="ev">医生提出新治疗方案</span><span class="ev">两人决定全力以赴</span><span class="ev">探讨面对未来的不确定性</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:29–01:39</span>
+    <h3>抉择与行动</h3>
+  </div>
+  <p>佩德罗和哈维尔在哈维尔家中，面对玛丽亚病情的恶化，决定共同寻找新的治疗方法。医生提出了新的治疗方案，两人决定不再犹豫，全力以赴。他们开始探讨如何面对未来，哈维尔向佩德罗透露自己与妻子的婚姻问题，佩德罗表达了对玛丽亚的担忧。医生建议尝试新的治疗方法，他们决定共同面对。佩德罗的母亲和哈维尔的妻子在旁默默聆听，贝伦在一旁安静地玩耍。</p>
+  <div class="events"><span class="ev">医生提出新方案</span><span class="ev">两人决定全力以赴</span><span class="ev">哈维尔透露婚姻问题</span><span class="ev">佩德罗表达担忧</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>佩德罗和哈维尔开始共同照顾玛丽亚</td></tr><tr><td>约第45分钟</td><td>玛丽亚病情恶化，两人关系紧张</td></tr><tr><td>约第60分钟</td><td>真相揭露，哈维尔的过去影响两人关系</td></tr><tr><td>约第75分钟</td><td>佩德罗和哈维尔面临情感抉择</td></tr><tr><td>约第90分钟</td><td>两人最终释怀，情感得到解脱</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">沟通与理解</span><span class="theme">爱情与孤独</span><span class="theme">真相与救赎</span><span class="theme">无法回应的爱</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">佩德罗和哈维尔在经历一系列事件后，最终释怀，找到内心的平静。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-25 16:33 · 模型 glm-4-air,glm-4-flash · 共 10 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
