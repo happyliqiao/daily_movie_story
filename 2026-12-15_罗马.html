@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>罗马 · 分段故事梗概 · 2026-12-15</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>罗马<span class="year">2018</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-15</span><span class="chip">电影</span><span class="chip">墨西哥</span><span class="chip">剧情/家庭</span><span class="chip">2018</span><span class="chip">电影片长约 119 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">1970年代墨西哥城</span></div>
+    <div class="logline">女佣克莱奥在墨西哥城的中产家庭中，面对个人情感困境与时代动荡。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">初入玛利亚家</a></li>
+<li><a href="#seg2">初识革命</a></li>
+<li><a href="#seg3">重逢与冲突</a></li>
+<li><a href="#seg4">旧情再续</a></li>
+<li><a href="#seg5">政治风波中的抉择</a></li>
+<li><a href="#seg6">革命思想冲击</a></li>
+<li><a href="#seg7">革命风暴中的抉择</a></li>
+<li><a href="#seg8">玛利亚娜被捕释放</a></li>
+<li><a href="#seg9">探望与冲突</a></li>
+<li><a href="#seg10">玛利亚娜的担忧</a></li>
+<li><a href="#seg11">政治风波波及家庭</a></li>
+<li><a href="#seg12">抉择时刻</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">克莱奥</span><span class="r">主角</span></div><div class="d">忠诚女佣，寻求情感与个人价值</div></div>
+<div class="person"><div><span class="n">玛利亚</span><span class="r">关键配角</span></div><div class="d">克莱奥雇主，中产阶级母亲</div></div>
+<div class="person"><div><span class="n">何塞</span><span class="r">关键配角</span></div><div class="d">玛利亚丈夫，家庭支柱，政治参与者</div></div>
+<div class="person"><div><span class="n">米格尔</span><span class="r">关键配角</span></div><div class="d">玛利亚与何塞的儿子，克莱奥的养子</div></div>
+<div class="person"><div><span class="n">阿图罗</span><span class="r">关键配角</span></div><div class="d">克莱奥的前男友，革命者</div></div>
+<div class="person"><div><span class="n">玛丽亚娜</span><span class="r">关键配角</span></div><div class="d">克莱奥的同事，生活伴侣</div></div>
+<div class="person"><div><span class="n">弗洛伦蒂诺</span><span class="r">关键配角</span></div><div class="d">克莱奥的邻居，小混混</div></div>
+<div class="person"><div><span class="n">玛利亚娜的哥哥</span><span class="r">关键配角</span></div><div class="d">革命分子，玛丽亚娜的恋人</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">早期生活</span><span class="ds">克莱奥在玛利亚家工作，经历家庭生活</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">情感困境</span><span class="ds">克莱奥与前男友阿图罗的旧情复燃，面临情感抉择</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">社会动荡</span><span class="ds">墨西哥政治动荡，影响克莱奥的生活和选择</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">家庭危机</span><span class="ds">玛利亚家发生变故，克莱奥面临家庭责任与个人梦想的冲突</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">最终抉择</span><span class="ds">克莱奥在情感与责任之间做出选择，面对未来的不确定性</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初入玛利亚家</h3>
+  </div>
+  <p>克莱奥初次来到玛利亚家中，开始了她的女佣生涯。她迅速融入这个中产家庭，照顾玛利亚的儿子米格尔，与玛利亚和何塞建立了良好的关系。克莱奥在新的环境中努力工作，同时也在寻找自己的情感寄托。她与邻居弗洛伦蒂诺有过短暂交往，但很快意识到他们之间的差距。这段日子里，克莱奥在家庭与个人情感之间寻找平衡。</p>
+  <div class="events"><span class="ev">克莱奥开始工作在玛利亚家</span><span class="ev">克莱奥照顾米格尔</span><span class="ev">克莱奥与玛利亚和何塞建立关系</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>初识革命</h3>
+  </div>
+  <p>克莱奥在街头偶遇阿图罗，两人旧情复燃。阿图罗向克莱奥透露自己的革命思想，克莱奥深受触动。同时，玛利亚和何塞在家中讨论政治，米格尔对父亲的立场表示疑惑。</p>
+  <div class="events"><span class="ev">克莱奥与阿图罗重逢</span><span class="ev">阿图罗讲述革命思想</span><span class="ev">玛利亚和何塞讨论政治</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>重逢与冲突</h3>
+  </div>
+  <p>克莱奥在街头偶遇阿图罗，两人旧情复燃。阿图罗向克莱奥透露自己的革命思想，克莱奥深受触动。玛利亚和何塞在家中讨论政治，米格尔对父亲的立场表示疑惑。阿图罗与克莱奥的相遇引发克莱奥内心的挣扎，她开始思考自己的未来。</p>
+  <div class="events"><span class="ev">克莱奥与阿图罗重逢</span><span class="ev">阿图罗透露革命思想</span><span class="ev">玛利亚和何塞讨论政治</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>旧情再续</h3>
+  </div>
+  <p>克莱奥与阿图罗在街头重逢，旧情复燃。阿图罗向克莱奥透露自己的革命思想，克莱奥深受触动。玛利亚和何塞在家中讨论政治，米格尔对父亲的立场表示疑惑。阿图罗与克莱奥的关系变得复杂，克莱奥在家庭与个人情感之间感到矛盾。</p>
+  <div class="events"><span class="ev">克莱奥与阿图罗重逢</span><span class="ev">阿图罗透露革命思想</span><span class="ev">玛利亚和何塞讨论政治</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>政治风波中的抉择</h3>
+  </div>
+  <p>墨西哥城的政治动荡愈发严重，克莱奥在玛利亚家担忧孩子的安全，同时思考个人未来。她决定暂时放下与弗洛伦蒂诺的关系，专注于家庭和工作。玛利亚询问克莱奥的过去，克莱奥选择沉默。政治动荡导致玛利亚家的生活受到影响，克莱奥在家庭责任与个人梦想之间挣扎。</p>
+  <div class="events"><span class="ev">克莱奥担忧孩子安全</span><span class="ev">克莱奥决定专注于家庭和工作</span><span class="ev">玛利亚询问克莱奥的过去</span><span class="ev">政治动荡影响玛利亚家生活</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>革命思想冲击</h3>
+  </div>
+  <p>克莱奥在玛利亚家担忧政治动荡对孩子的影响，决定暂时放下与弗洛伦蒂诺的关系。玛利亚询问克莱奥的过去，克莱奥犹豫后透露自己的身世。阿图罗的革命思想让克莱奥陷入矛盾，她开始思考个人未来与家庭责任。米格尔在学校受到同学嘲笑，克莱奥安慰他，两人关系更加亲近。</p>
+  <div class="events"><span class="ev">克莱奥担忧政治影响孩子安全</span><span class="ev">克莱奥透露身世</span><span class="ev">克莱奥思考个人未来与家庭责任</span><span class="ev">米格尔在学校受嘲笑，克莱奥安慰他</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:09</span>
+    <h3>革命风暴中的抉择</h3>
+  </div>
+  <p>克莱奥在玛利亚家担忧政治动荡对孩子的影响，决定暂时放下与弗洛伦蒂诺的关系。玛利亚询问克莱奥的过去，克莱奥犹豫后透露自己的身世。阿图罗的革命思想让克莱奥陷入矛盾，她开始思考个人未来。同时，墨西哥城的政治动荡愈发严重，克莱奥在玛利亚家担忧孩子的安全，同时思考个人未来。她决定暂时放下与弗洛伦蒂诺的关系，专注于家庭和工作。玛利亚询问克莱奥的过去，克莱奥犹豫后透露自己的身世。阿图罗的革命思想让克莱奥陷入矛盾，她开始思考个人未来。</p>
+  <div class="events"><span class="ev">克莱奥担忧政治动荡影响孩子安全</span><span class="ev">克莱奥决定专注于家庭和工作</span><span class="ev">玛利亚询问克莱奥的过去</span><span class="ev">克莱奥透露自己的身世</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:09–01:19</span>
+    <h3>玛利亚娜被捕释放</h3>
+  </div>
+  <p>玛利亚娜的哥哥被捕后，克莱奥和玛丽亚娜前往探望。在探望过程中，两人目睹了革命分子的坚定与牺牲。克莱奥在家庭责任与个人生活之间感到压力，她决定暂时放下与弗洛伦蒂诺的关系。不久后，玛利亚娜的哥哥被释放，克莱奥和玛丽亚娜感到欣慰，但也意识到革命斗争的残酷。玛利亚娜的哥哥承诺会继续参与革命，而克莱奥则更加坚定了留在玛利亚家的决心。</p>
+  <div class="events"><span class="ev">玛利亚娜的哥哥被捕</span><span class="ev">克莱奥决定放下与弗洛伦蒂诺的关系</span><span class="ev">玛利亚娜的哥哥被释放</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:19–01:29</span>
+    <h3>探望与冲突</h3>
+  </div>
+  <p>克莱奥与玛丽亚娜探望玛利亚娜的哥哥，目睹革命分子的坚定与牺牲。克莱奥在家庭责任与个人生活之间感到压力，决定暂时放下与弗洛伦蒂诺的感情。何塞因政治参与遭遇困境，玛利亚担心孩子的安全。玛丽亚娜被捕后释放，克莱奥在探望过程中与玛丽亚娜讨论了各自的生活困境。</p>
+  <div class="events"><span class="ev">克莱奥与玛丽亚娜探望玛利亚娜的哥哥</span><span class="ev">何塞政治参与遭遇困境</span><span class="ev">玛丽亚担心孩子安全</span><span class="ev">玛丽亚娜被捕后释放</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:29–01:39</span>
+    <h3>玛利亚娜的担忧</h3>
+  </div>
+  <p>克莱奥在玛利亚家照顾米格尔，玛利亚娜对玛利亚娜的哥哥的担忧溢于言表。玛利亚娜的哥哥被释放，但他的身体状况令人担忧。克莱奥在照顾米格尔的同时，也关心着玛利亚娜的哥哥，两人的关系更加紧密。玛利亚娜的哥哥的身体状况引起了玛利亚娜的担忧，她不断询问克莱奥哥哥的情况。克莱奥在照顾米格尔的同时，也关心着玛利亚娜的哥哥，两人的关系更加紧密。玛利亚娜的哥哥被释放，但他的身体状况令人担忧，玛利亚娜和克莱奥都感到忧虑。</p>
+  <div class="events"><span class="ev">玛利亚娜担忧哥哥健康</span><span class="ev">玛利亚娜哥哥被释放</span><span class="ev">克莱奥关心玛利亚娜哥哥</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:39–01:49</span>
+    <h3>政治风波波及家庭</h3>
+  </div>
+  <p>玛利亚家受到政治风波影响，何塞因参与政治活动而陷入困境。克莱奥在照顾米格尔的同时，担忧何塞的安全。玛丽亚对何塞的担忧日益加剧，她与何塞的对话中透露出对未来的不安。克莱奥在家庭责任与个人梦想之间挣扎，她决定暂时放下与弗洛伦蒂诺的感情，专注于家庭。</p>
+  <div class="events"><span class="ev">何塞因政治活动受困</span><span class="ev">玛丽亚担忧何塞安全</span><span class="ev">克莱奥决定放下个人感情</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:49–01:59</span>
+    <h3>抉择时刻</h3>
+  </div>
+  <p>克莱奥在玛利亚家，面对何塞的政治困境，内心挣扎。她决定帮助何塞，同时与玛丽亚娜讨论个人情感问题。玛丽亚娜的哥哥被释放，但身体状况不佳。克莱奥在家庭责任与个人梦想之间做出艰难抉择。</p>
+  <div class="events"><span class="ev">克莱奥帮助何塞</span><span class="ev">玛丽亚娜哥哥被释放</span><span class="ev">克莱奥面临抉择</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>克莱奥与前男友阿图罗重逢</td></tr><tr><td>约第45分钟</td><td>墨西哥发生政治事件，影响克莱奥的生活</td></tr><tr><td>约第65分钟</td><td>玛利亚家发生变故，克莱奥面临重大选择</td></tr><tr><td>约第90分钟</td><td>克莱奥决定离开玛利亚家，追求个人生活</td></tr><tr><td>约第110分钟</td><td>克莱奥与阿图罗的关系发生变化，她面临新的情感困境</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">家庭与个人价值</span><span class="theme">政治动荡与社会变迁</span><span class="theme">忠诚与背叛</span><span class="theme">爱与责任</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">克莱奥在个人与家庭之间做出选择，尽管未来充满不确定性，但她勇敢地迈向新生活</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-15 20:21 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

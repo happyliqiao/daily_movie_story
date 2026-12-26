@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美丽人生 · 分段故事梗概 · 2026-12-09</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>美丽人生<span class="year">1997</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-09</span><span class="chip">电影</span><span class="chip">意大利</span><span class="chip">剧情/战争</span><span class="chip">1997</span><span class="chip">电影片长约 116 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">二战时期集中营</span></div>
+    <div class="logline">父亲圭多在集中营用游戏保护儿子，对抗战争残酷。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">初入集中营</a></li>
+<li><a href="#seg2">游戏开始</a></li>
+<li><a href="#seg3">游戏升级</a></li>
+<li><a href="#seg4">游戏中的惊喜</a></li>
+<li><a href="#seg5">父子游戏时刻</a></li>
+<li><a href="#seg6">集中营中的日常</a></li>
+<li><a href="#seg7">真相初现</a></li>
+<li><a href="#seg8">父子分离的预兆</a></li>
+<li><a href="#seg9">真相揭露</a></li>
+<li><a href="#seg10">真相重燃</a></li>
+<li><a href="#seg11">外星人故事掩盖真相</a></li>
+<li><a href="#seg12">外星人故事的延续</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">圭多</span><span class="r">主角</span></div><div class="d">乐观的父亲，保护儿子</div></div>
+<div class="person"><div><span class="n">多拉</span><span class="r">关键配角</span></div><div class="d">圭多的妻子，坚强支持家庭</div></div>
+<div class="person"><div><span class="n">吉奥达诺</span><span class="r">关键配角</span></div><div class="d">圭多的朋友，集中营囚犯</div></div>
+<div class="person"><div><span class="n">小舒拉</span><span class="r">主角</span></div><div class="d">圭多的儿子，天真无邪</div></div>
+<div class="person"><div><span class="n">集中营指挥官</span><span class="r">对手</span></div><div class="d">集中营的统治者，残酷无情</div></div>
+<div class="person"><div><span class="n">意大利士兵</span><span class="r">关键配角</span></div><div class="d">圭多的同事，对圭多表示同情</div></div>
+<div class="person"><div><span class="n">德国士兵</span><span class="r">对手</span></div><div class="d">执行集中营的命令</div></div>
+<div class="person"><div><span class="n">犹太人</span><span class="r">关键配角</span></div><div class="d">集中营的囚犯，圭多的朋友</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">集中营生活</span><span class="ds">圭多开始伪装现实为游戏，保护儿子</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">揭露真相</span><span class="ds">儿子发现真相，圭多面临抉择</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">父子分离</span><span class="ds">儿子被带走，圭多独自面对现实</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">圭多的牺牲</span><span class="ds">圭多为了儿子牺牲自己，留下希望</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局</span><span class="ds">儿子在战后得知真相，继承父亲的爱</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初入集中营</h3>
+  </div>
+  <p>圭多带着儿子小舒拉抵达集中营，圭多乐观地与儿子讲述即将开始的冒险游戏。小舒拉被分配到一个犹太家庭，圭多与集中营指挥官交谈，试图为儿子争取更好的待遇。圭多向儿子展示集中营的日常生活，同时鼓励他保持乐观。</p>
+  <div class="events"><span class="ev">圭多带儿子到集中营</span><span class="ev">圭多与指挥官交谈</span><span class="ev">圭多向儿子展示集中营生活</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:19</span>
+    <h3>游戏开始</h3>
+  </div>
+  <p>圭多在集中营内为小舒拉创造了一个游戏世界，他带领儿子在集中营的各个角落探险，同时躲避德国士兵的巡逻。圭多用幽默和想象力掩盖了现实的残酷，小舒拉对此深信不疑。在一场集中营的点名中，圭多巧妙地用游戏规则帮助小舒拉躲避了集中营指挥官的注意。</p>
+  <div class="events"><span class="ev">圭多创造游戏世界</span><span class="ev">小舒拉参与游戏探险</span><span class="ev">圭多帮助小舒拉躲避点名</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:19–00:29</span>
+    <h3>游戏升级</h3>
+  </div>
+  <p>圭多在集中营内为小舒拉创造了一个更复杂的游戏世界，他们模拟买卖商品，圭多教导儿子如何用假币交易。小舒拉在游戏中逐渐学会应对集中营的生存法则。同时，圭多在集中营内结识了吉奥达诺，三人成为朋友。德国士兵突然出现，圭多机智地用游戏中的规则掩盖了真相，成功避免了冲突。</p>
+  <div class="events"><span class="ev">圭多创造复杂游戏</span><span class="ev">吉奥达诺加入游戏</span><span class="ev">德国士兵突然出现</span><span class="ev">圭多机智应对</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:29–00:39</span>
+    <h3>游戏中的惊喜</h3>
+  </div>
+  <p>圭多在集中营内为小舒拉创造了一个游戏世界，他们模拟买卖商品，圭多教导儿子如何用假币交易。小舒拉在游戏中逐渐学会应对集中营的生存法则。同时，圭多在集中营内与意大利士兵交谈，试图为儿子争取更好的待遇。意大利士兵对圭多的乐观态度表示同情，并答应帮助他。在游戏过程中，圭多发现集中营指挥官在远处观察，他机智地引导儿子躲藏起来，避免了可能的危险。</p>
+  <div class="events"><span class="ev">圭多教导儿子交易技巧</span><span class="ev">意大利士兵表示同情并答应帮助</span><span class="ev">圭多机智地引导儿子躲藏</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:39–00:48</span>
+    <h3>父子游戏时刻</h3>
+  </div>
+  <p>圭多带着小舒拉在集中营的空地上玩起捉迷藏，他们躲在破旧的帐篷和铁丝网后面，欢声笑语充满整个区域。小舒拉完全沉浸在这个虚构的世界中，而圭多则趁机教导他集中营的生存技巧。突然，德国士兵巡逻至附近，圭多迅速将游戏转变为现实，教导儿子保持安静，避免引起注意。士兵走后，他们继续游戏，但小舒拉似乎察觉到了危险的临近。圭多安慰儿子，告诉他这只是游戏的一部分。</p>
+  <div class="events"><span class="ev">圭多教儿子生存技巧</span><span class="ev">德国士兵巡逻，圭多应对危机</span><span class="ev">父子继续游戏，小舒拉察觉危险</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:48–00:58</span>
+    <h3>集中营中的日常</h3>
+  </div>
+  <p>圭多在集中营的空地上与小舒拉玩起捉迷藏，他们躲在破旧的帐篷和铁丝网后面，笑声不断。圭多趁机教导儿子集中营的生存法则，同时向意大利士兵询问集中营的最新消息。意大利士兵透露，集中营的局势愈发紧张，但圭多依然保持乐观。小舒拉在游戏中逐渐学会应对集中营的生存法则，而圭多则利用这个游戏时刻，巧妙地保护着儿子。</p>
+  <div class="events"><span class="ev">圭多与小舒拉玩捉迷藏</span><span class="ev">圭多向意大利士兵询问集中营消息</span><span class="ev">小舒拉学会应对集中营生存法则</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">00:58–01:08</span>
+    <h3>真相初现</h3>
+  </div>
+  <p>圭多在集中营内为小舒拉讲述一个关于英雄的故事，试图掩盖现实。然而，小舒拉无意中听到集中营的广播，得知了父亲的真实身份和集中营的残酷。圭多发现真相后，决定继续扮演游戏，保护儿子免受恐惧的侵害。同时，集中营指挥官对圭多的行为产生了怀疑，开始对他进行监视。</p>
+  <div class="events"><span class="ev">小舒拉无意中听到真相</span><span class="ev">圭多继续扮演游戏</span><span class="ev">指挥官对圭多产生怀疑</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:08–01:17</span>
+    <h3>父子分离的预兆</h3>
+  </div>
+  <p>随着集中营形势的恶化，圭多意识到小舒拉的安全越来越难以保证。在一次偶然的机会中，他发现了一个可以暂时藏匿小舒拉的地方。然而，这个决定意味着他将暂时与儿子分离。在分别的那一刻，小舒拉虽然不舍，但他相信父亲会回来找他。圭多则坚定地告诉儿子，他一定会回来，并给他留下了一个充满希望的礼物。</p>
+  <div class="events"><span class="ev">圭多发现藏匿小舒拉的地方</span><span class="ev">父子分离的决定</span><span class="ev">小舒拉相信父亲会回来</span><span class="ev">圭多给儿子留下希望礼物</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:17–01:27</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>圭多在集中营内为小舒拉讲述英雄故事，试图掩盖现实。小舒拉无意中听到集中营广播，得知父亲身份和集中营残酷。圭多发现真相后，决定继续扮演游戏，保护儿子。集中营指挥官巡视，圭多巧妙地引导儿子躲避，同时向意大利士兵求助。意大利士兵表示同情，但无法提供帮助。圭多独自面对现实，内心充满挣扎。</p>
+  <div class="events"><span class="ev">小舒拉发现真相</span><span class="ev">圭多继续扮演游戏</span><span class="ev">指挥官巡视集中营</span><span class="ev">意大利士兵同情圭多</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:27–01:37</span>
+    <h3>真相重燃</h3>
+  </div>
+  <p>圭多在集中营中与小舒拉嬉戏，突然，集中营指挥官的出现打破了平静。圭多迅速将儿子拉到一旁，低声讲述了一个关于外星人的故事，试图转移小舒拉的注意力。小舒拉虽然暂时被故事吸引，但他的眼神中仍透露出对现实的担忧。与此同时，圭多与集中营指挥官的对话中，巧妙地避开了儿子的存在。</p>
+  <div class="events"><span class="ev">指挥官突至</span><span class="ev">外星人故事转移注意力</span><span class="ev">对话避开儿子</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:37–01:46</span>
+    <h3>外星人故事掩盖真相</h3>
+  </div>
+  <p>圭多在集中营内与小舒拉嬉戏，突然，集中营指挥官的出现打破了平静。圭多迅速将儿子拉到一旁，低声讲述了一个关于外星人的故事，试图转移小舒拉的注意力。小舒拉虽然暂时被吸引，但眼中仍流露出对父亲担忧的神色。圭多紧握儿子的手，用坚定的眼神告诉他，他们很快就会离开这里。集中营指挥官离开后，圭多回到小舒拉身边，继续用游戏的方式安抚他，尽管他知道现实远比游戏残酷。</p>
+  <div class="events"><span class="ev">圭多讲述外星人故事”，“指挥官突然出现”，“圭多安抚小舒拉</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:46–01:56</span>
+    <h3>外星人故事的延续</h3>
+  </div>
+  <p>圭多继续讲述外星人故事，试图完全转移小舒拉的注意力。他编造了一个关于外星人来到地球的故事，讲述他们如何帮助人类。小舒拉听得入迷，但圭多注意到集中营指挥官的目光始终紧盯着他们。突然，指挥官大声命令圭多停止讲述，并要求他立即执行一项任务。圭多迅速调整策略，假装接受命令，同时用眼神示意小舒拉保持安静。小舒拉虽然不明所以，但依循父亲的指示，没有发出声响。指挥官离开后，圭多松了一口气，继续和小舒拉玩耍，以掩盖他们之间的紧张气氛。</p>
+  <div class="events"><span class="ev">圭多讲述外星人故事</span><span class="ev">指挥官要求执行任务</span><span class="ev">圭多示意小舒拉保持安静</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>儿子发现集中营的真相</td></tr><tr><td>约第30分钟</td><td>儿子被带走，圭多独自面对现实</td></tr><tr><td>约第45分钟</td><td>圭多为了儿子牺牲自己</td></tr><tr><td>约第60分钟</td><td>儿子在战后得知真相</td></tr><tr><td>约第75分钟</td><td>儿子继承父亲的爱，故事结束</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">父爱</span><span class="theme">战争与人性</span><span class="theme">乐观与希望</span><span class="theme">牺牲与救赎</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">儿子在战后得知父亲牺牲真相，继承父亲的爱，生活充满希望。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-09 12:44 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

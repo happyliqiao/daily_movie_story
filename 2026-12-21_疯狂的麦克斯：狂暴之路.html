@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>疯狂的麦克斯：狂暴之路 · 分段故事梗概 · 2026-12-21</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>疯狂的麦克斯：狂暴之路<span class="year">2015</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-21</span><span class="chip">电影</span><span class="chip">澳大利亚/美国</span><span class="chip">动作/末世</span><span class="chip">2015</span><span class="chip">电影片长约 120 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">末世荒原</span></div>
+    <div class="logline">末世荒原，麦克斯卷入逃亡，与暴君展开生死追逐。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">末日初现</a></li>
+<li><a href="#seg2">暴君的威胁</a></li>
+<li><a href="#seg3">暴君的统治加剧</a></li>
+<li><a href="#seg4">暴君的残忍</a></li>
+<li><a href="#seg5">暴君的末路</a></li>
+<li><a href="#seg6">暴君末日</a></li>
+<li><a href="#seg7">暴君的末路</a></li>
+<li><a href="#seg8">荒原激战</a></li>
+<li><a href="#seg9">荒原再遇伏击</a></li>
+<li><a href="#seg10">混乱中的逃亡</a></li>
+<li><a href="#seg11">残部逃亡</a></li>
+<li><a href="#seg12">胜利的代价</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">麦克斯</span><span class="r">主角</span></div><div class="d">孤胆英雄，寻求自由</div></div>
+<div class="person"><div><span class="n">弗瑞奥萨</span><span class="r">关键配角</span></div><div class="d">勇敢女性，领导逃亡</div></div>
+<div class="person"><div><span class="n">弗瑞奥萨</span><span class="r">关键配角</span></div><div class="d">暴君，统治荒原</div></div>
+<div class="person"><div><span class="n">托伊</span><span class="r">关键配角</span></div><div class="d">车手，忠诚伙伴</div></div>
+<div class="person"><div><span class="n">艾弗拉</span><span class="r">关键配角</span></div><div class="d">车手，狡猾对手</div></div>
+<div class="person"><div><span class="n">弗林特</span><span class="r">关键配角</span></div><div class="d">车手，野心勃勃</div></div>
+<div class="person"><div><span class="n">纳吉</span><span class="r">关键配角</span></div><div class="d">车手，麦克斯的救赎</div></div>
+<div class="person"><div><span class="n">伊娃</span><span class="r">关键配角</span></div><div class="d">弗瑞奥萨的追随者</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">逃亡开始</span><span class="ds">麦克斯卷入逃亡，寻找自由</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">生死追逐</span><span class="ds">麦克斯与暴君展开激烈追逐</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">荒原求生</span><span class="ds">众人共同面对荒原的艰难生存挑战</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">真相大白</span><span class="ds">揭示暴君的统治本质，众人团结对抗</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">最终决战</span><span class="ds">麦克斯与暴君的最终对决，寻求救赎</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>末日初现</h3>
+  </div>
+  <p>荒原上，一辆破旧的卡车驶过，车上载着麦克斯和一群幸存者，他们躲避着掠食者的袭击，麦克斯在混乱中救下了弗瑞奥萨，两人结伴逃离。突然，一群武装分子出现，试图抢夺卡车，麦克斯挺身而出，击退了敌人。卡车在逃离过程中被一辆敌车追尾，麦克斯和弗瑞奥萨侥幸逃脱，但他们失去了同伴。</p>
+  <div class="events"><span class="ev">麦克斯救下弗瑞奥萨</span><span class="ev">击退武装分子</span><span class="ev">卡车被追尾，幸存者逃脱</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>暴君的威胁</h3>
+  </div>
+  <p>武装分子成功抢夺卡车，暴君弗瑞奥萨出现，威胁幸存者交出水资源。麦克斯挺身而出，与暴君展开激烈对抗，最终被暴君击败，幸存者们被迫投降。</p>
+  <div class="events"><span class="ev">武装分子抢夺卡车</span><span class="ev">暴君威胁幸存者</span><span class="ev">麦克斯挺身而出</span><span class="ev">麦克斯被击败</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>暴君的统治加剧</h3>
+  </div>
+  <p>麦克斯被暴君弗瑞奥萨俘虏，遭受严刑逼供，试图获取逃亡者的信息。弗瑞奥萨的军队在荒原上肆虐，掠夺资源，幸存者们生活在恐惧之中。麦克斯在囚禁中目睹了弗瑞奥萨的残暴，决心反抗。托伊和艾弗拉趁机营救麦克斯，三人逃出囚笼，加入逃亡队伍。</p>
+  <div class="events"><span class="ev">麦克斯被暴君俘虏</span><span class="ev">弗瑞奥萨军队掠夺资源</span><span class="ev">麦克斯决心反抗</span><span class="ev">托伊和艾弗拉营救麦克斯</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>暴君的残忍</h3>
+  </div>
+  <p>麦克斯被暴君弗瑞奥萨囚禁，遭受严刑逼供，试图获取逃亡者的信息。弗瑞奥萨的军队在荒原上肆虐，掠夺资源，幸存者们生活在恐惧之中。麦克斯在囚禁中目睹了弗瑞奥萨的残暴，他忍辱负重，暗中寻找逃生的机会。与此同时，逃亡队伍中的托伊和艾弗拉在荒原上艰难前行，他们遭遇了弗瑞奥萨的追兵，展开激烈的追逐战。纳吉在途中加入了逃亡队伍，为众人提供了宝贵的帮助。</p>
+  <div class="events"><span class="ev">麦克斯囚禁受刑</span><span class="ev">逃亡队伍遭遇追兵</span><span class="ev">纳吉加入逃亡队伍</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>暴君的末路</h3>
+  </div>
+  <p>麦克斯在囚禁中目睹弗瑞奥萨的残暴，幸存者们生活恐惧。麦克斯被释放，加入逃亡队伍。弗瑞奥萨军队在荒原上肆虐，掠夺资源。麦克斯在逃亡中，与弗瑞奥萨展开激烈对抗。麦克斯成功击败弗瑞奥萨，幸存者们重获自由。</p>
+  <div class="events"><span class="ev">麦克斯加入逃亡队伍</span><span class="ev">弗瑞奥萨军队掠夺资源</span><span class="ev">麦克斯与弗瑞奥萨激烈对抗</span><span class="ev">麦克斯击败弗瑞奥萨</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>暴君末日</h3>
+  </div>
+  <p>麦克斯在囚禁中目睹弗瑞奥萨的残暴，幸存者们生活在恐惧之中。麦克斯被释放，加入逃亡队伍。弗瑞奥萨军队在荒原上肆虐，掠夺资源。麦克斯在逃亡中，与弗瑞奥萨展开激烈对抗。麦克斯在战斗中身受重伤，但成功击败弗瑞奥萨，为众人解除了束缚。逃亡队伍继续前行，寻找新的家园。</p>
+  <div class="events"><span class="ev">麦克斯加入逃亡队伍</span><span class="ev">麦克斯与弗瑞奥萨展开激烈对抗</span><span class="ev">麦克斯身受重伤但击败弗瑞奥萨</span><span class="ev">众人获得自由，继续前行</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>暴君的末路</h3>
+  </div>
+  <p>麦克斯与逃亡队伍在荒原中艰难前行，遭遇弗瑞奥萨军队的伏击。麦克斯挺身而出，与敌人展开激战，托伊和艾弗拉加入战斗。弗瑞奥萨亲自率领军队，试图阻止逃亡。在一场激烈的枪战中，麦克斯凭借勇气和智慧，成功击退敌人，为队伍争取了逃生的机会。</p>
+  <div class="events"><span class="ev">麦克斯挺身而出</span><span class="ev">激战弗瑞奥萨军队</span><span class="ev">托伊和艾弗拉加入战斗</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>荒原激战</h3>
+  </div>
+  <p>麦克斯带领队伍在荒原中与弗瑞奥萨军队遭遇，双方展开激烈战斗。托伊和艾弗拉加入战斗，弗瑞奥萨亲自率领军队试图阻止逃亡。麦克斯展现英勇，击退敌人。队伍在战斗中损失惨重，但成功突破包围。</p>
+  <div class="events"><span class="ev">麦克斯英勇击退敌人</span><span class="ev">队伍成功突破包围</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>荒原再遇伏击</h3>
+  </div>
+  <p>麦克斯带领队伍在荒原中再次遭遇弗瑞奥萨军队的伏击。队伍分散，麦克斯独自应对敌人。在激战中，弗瑞奥萨出现，麦克斯与他对峙。托伊和艾弗拉趁机偷袭，造成混乱。队伍趁机逃脱，但损失惨重，托伊受伤。艾弗拉背叛，向弗瑞奥萨告密。</p>
+  <div class="events"><span class="ev">麦克斯独自应对敌人</span><span class="ev">队伍分散遭遇伏击</span><span class="ev">弗瑞奥萨出现对峙</span><span class="ev">托伊和艾弗拉偷袭造成混乱</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:30–01:40</span>
+    <h3>混乱中的逃亡</h3>
+  </div>
+  <p>暴君部队被击溃后，战场陷入混乱，艾弗拉和弗林特趁机抢夺武器，麦克斯和弗瑞奥萨试图保护剩余的逃亡者。托伊在混乱中找到了暴君的藏身之处，但被艾弗拉和弗林特阻拦。麦克斯在混乱中救出了弗瑞奥萨，两人一同逃入荒野。艾弗拉和弗林特在抢夺武器时发生争执，艾弗拉被弗林特击倒，麦克斯趁机抢走了艾弗拉的武器。托伊在逃亡过程中，意外发现了暴君的藏身之处，但被伏击。麦克斯和弗瑞奥萨在荒野中艰难前行，寻找安全的藏身之地。</p>
+  <div class="events"><span class="ev">艾弗拉和弗林特抢夺武器</span><span class="ev">麦克斯救出弗瑞奥萨</span><span class="ev">托伊发现暴君藏身之处</span><span class="ev">艾弗拉被弗林特击倒</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:40–01:50</span>
+    <h3>残部逃亡</h3>
+  </div>
+  <p>暴君部队被击溃后，麦克斯和弗瑞奥萨带领残部在荒原中艰难逃亡，艾弗拉和弗林特试图抢夺武器，托伊在混乱中找到了暴君的藏身之处，但被阻拦。众人分散逃亡，麦克斯在途中遭遇艾弗拉的袭击，经过一番激战后，麦克斯成功击退艾弗拉，继续带领众人前行。</p>
+  <div class="events"><span class="ev">麦克斯击退艾弗拉</span><span class="ev">众人分散逃亡</span><span class="ev">托伊寻找暴君藏身之处</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:50–02:00</span>
+    <h3>胜利的代价</h3>
+  </div>
+  <p>突袭成功后，队伍返回安全区域，但付出了惨重的代价，艾弗拉在战斗中受伤，弗瑞奥萨在撤退时被暴君的部队包围，麦克斯舍身相救，最终击退了暴君的部队，弗瑞奥萨和艾弗拉被安全救出，众人感慨万分。</p>
+  <div class="events"><span class="ev">突袭成功</span><span class="ev">艾弗拉受伤</span><span class="ev">弗瑞奥萨被围</span><span class="ev">麦克斯舍身相救</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>麦克斯加入逃亡队伍</td></tr><tr><td>约第45分钟</td><td>麦克斯揭示暴君的真实面目</td></tr><tr><td>约第75分钟</td><td>众人团结对抗暴君</td></tr><tr><td>约第105分钟</td><td>麦克斯与暴君的最终对决</td></tr><tr><td>约第115分钟</td><td>麦克斯寻求救赎，众人获得自由</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">自由与希望</span><span class="theme">生存与抗争</span><span class="theme">人性与救赎</span><span class="theme">背叛与忠诚</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">麦克斯在毁灭中寻求救赎，众人获得自由，新的秩序在废墟中诞生</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-21 18:53 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

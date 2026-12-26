@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四月三周两天 · 分段故事梗概 · 2026-12-24</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>四月三周两天<span class="year">2007</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-24</span><span class="chip">电影</span><span class="chip">罗马尼亚</span><span class="chip">剧情/现实</span><span class="chip">2007</span><span class="chip">电影片长约 102 分钟，按每 10 分钟一段切分，共 10 段</span><span class="chip">罗马尼亚，1990年代</span></div>
+    <div class="logline">女大学生帮助朋友非法堕胎，面临道德与法律的双重压力。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 10 段</h2>
+      <ol><li><a href="#seg1">初遇困境</a></li>
+<li><a href="#seg2">困境加剧</a></li>
+<li><a href="#seg3">绝望的寻找</a></li>
+<li><a href="#seg4">医生拒绝</a></li>
+<li><a href="#seg5">医生再次拒绝</a></li>
+<li><a href="#seg6">绝望的抉择</a></li>
+<li><a href="#seg7">警察调查升级</a></li>
+<li><a href="#seg8">绝望中的转机</a></li>
+<li><a href="#seg9">堕胎后的沉默</a></li>
+<li><a href="#seg10">警察的突访</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">卢卡</span><span class="r">主角</span></div><div class="d">女大学生，勇敢却犹豫</div></div>
+<div class="person"><div><span class="n">克里斯蒂娜</span><span class="r">关键配角</span></div><div class="d">卢卡的朋友，面临堕胎困境</div></div>
+<div class="person"><div><span class="n">医生</span><span class="r">对手</span></div><div class="d">保守的医生，拒绝提供堕胎服务</div></div>
+<div class="person"><div><span class="n">警察</span><span class="r">对手</span></div><div class="d">调查非法堕胎的警察</div></div>
+<div class="person"><div><span class="n">教授</span><span class="r">关键配角</span></div><div class="d">卢卡的导师，对她的选择表示担忧</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">堕胎决定</span><span class="ds">克里斯蒂娜和卢卡决定非法堕胎</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">寻找医生</span><span class="ds">卢卡和克里斯蒂娜寻找愿意提供堕胎服务的医生</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">心理挣扎</span><span class="ds">卢卡在道德和法律之间挣扎</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">堕胎过程</span><span class="ds">克里斯蒂娜经历痛苦的堕胎过程</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">后果与反思</span><span class="ds">事件后的后果和卢卡的心理变化</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初遇困境</h3>
+  </div>
+  <p>卢卡与克里斯蒂娜在咖啡馆相遇，克里斯蒂娜向卢卡透露自己意外怀孕，面临堕胎的困境。卢卡虽然犹豫，但决定帮助她。两人开始寻找愿意提供堕胎服务的医生。卢卡在寻找过程中，内心充满了矛盾和挣扎。</p>
+  <div class="events"><span class="ev">克里斯蒂娜透露怀孕困境</span><span class="ev">卢卡决定帮助克里斯蒂娜</span><span class="ev">两人寻找堕胎医生</span><span class="ev">卢卡内心挣扎</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>困境加剧</h3>
+  </div>
+  <p>卢卡和克里斯蒂娜在寻找医生的过程中，遭遇重重困难。他们首先联系了一家诊所，但诊所医生以风险为由拒绝提供堕胎服务。接着，他们又辗转找到了一位声称能提供帮助的医生，但对方要求高额费用。卢卡和克里斯蒂娜在金钱和道德之间挣扎，最终决定冒险继续寻找。同时，警察的调查愈发紧密，他们意识到时间紧迫，必须尽快找到合适的医生。</p>
+  <div class="events"><span class="ev">诊所医生拒绝堕胎服务</span><span class="ev">医生要求高额费用</span><span class="ev">警察调查加剧</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:31</span>
+    <h3>绝望的寻找</h3>
+  </div>
+  <p>卢卡和克里斯蒂娜在寻找医生的过程中，遭遇重重困难。他们首先联系了一家诊所，但诊所医生以风险为由拒绝提供堕胎服务。接着，他们又辗转找到了一位声称能提供帮助的医生，但医生在看到克里斯蒂娜的检查结果后，以费用过高为由拒绝。绝望的卢卡和克里斯蒂娜决定冒险前往乡村，寻找传说中的非法堕胎服务。</p>
+  <div class="events"><span class="ev">诊所医生拒绝堕胎服务</span><span class="ev">医生以费用过高为由拒绝</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:41</span>
+    <h3>医生拒绝</h3>
+  </div>
+  <p>卢卡和克里斯蒂娜找到一位声称能提供堕胎服务的医生，但医生在检查后拒绝为克里斯蒂娜堕胎，理由是她的身体状况不适合。两人失望而归，卢卡在道德和法律之间感到更加矛盾。</p>
+  <div class="events"><span class="ev">医生拒绝堕胎</span><span class="ev">两人失望而归</span><span class="ev">卢卡心理矛盾</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:41–00:51</span>
+    <h3>医生再次拒绝</h3>
+  </div>
+  <p>卢卡和克里斯蒂娜再次找到医生，医生在检查后以克里斯蒂娜身体状况不适合为由拒绝堕胎。两人失望而归，卢卡在道德和法律之间感到更加矛盾。克里斯蒂娜情绪低落，卢卡安慰她，同时内心充满自责。医生提醒他们堕胎的风险，卢卡和克里斯蒂娜陷入绝望。</p>
+  <div class="events"><span class="ev">医生检查拒绝堕胎</span><span class="ev">两人失望而归</span><span class="ev">卢卡安慰克里斯蒂娜</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:51–01:01</span>
+    <h3>绝望的抉择</h3>
+  </div>
+  <p>卢卡和克里斯蒂娜在绝望中寻找医生，一位声称能提供帮助的医生在检查后以克里斯蒂娜身体状况不适合为由拒绝堕胎，两人失望而归，卢卡在道德和法律之间感到更加矛盾。克里斯蒂娜情绪低落，卢卡安慰她，但内心焦虑。卢卡决定再次寻找其他可能，而克里斯蒂娜则在家中休息，情绪低落。卢卡在深夜里继续寻找，希望能在绝望中找到一线希望。</p>
+  <div class="events"><span class="ev">医生再次拒绝堕胎服务</span><span class="ev">克里斯蒂娜情绪低落</span><span class="ev">卢卡深夜继续寻找</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:01–01:11</span>
+    <h3>警察调查升级</h3>
+  </div>
+  <p>警察对非法堕胎的怀疑升级，开始对卢卡和克里斯蒂娜进行深入调查，询问她们与医生的联系。卢卡在压力下情绪崩溃，向克里斯蒂娜倾诉内心的恐惧和自责。克里斯蒂娜在绝望中试图自杀，被卢卡及时发现并阻止。两人陷入深深的绝望之中。</p>
+  <div class="events"><span class="ev">警察调查升级</span><span class="ev">卢卡情绪崩溃</span><span class="ev">克里斯蒂娜企图自杀</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:11–01:22</span>
+    <h3>绝望中的转机</h3>
+  </div>
+  <p>卢卡和克里斯蒂娜在绝望中寻求帮助，一位自称能提供堕胎服务的医生出现，但在检查后以克里斯蒂娜身体状况为由拒绝。两人失望而归，卢卡在道德和法律之间感到更加矛盾。克里斯蒂娜情绪崩溃，卢卡安慰她，两人决定继续寻找其他办法。警察的调查愈发深入，对她们的行踪产生怀疑。卢卡在压力下情绪崩溃，向克里斯蒂娜倾诉内心的恐惧和自责。克里斯蒂娜在绝望中试图自杀，但被卢卡及时阻止。</p>
+  <div class="events"><span class="ev">医生拒绝堕胎服务</span><span class="ev">警察调查升级</span><span class="ev">克里斯蒂娜情绪崩溃</span><span class="ev">卢卡阻止自杀</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:22–01:32</span>
+    <h3>堕胎后的沉默</h3>
+  </div>
+  <p>手术结束后，克里斯蒂娜在床上休息，卢卡坐在床边，两人都陷入沉默。克里斯蒂娜的身体状况不佳，卢卡担忧地看着她。突然，克里斯蒂娜的情绪崩溃，她开始哭泣，卢卡紧紧抱住她，安慰她。此时，门外传来警察的敲门声，卢卡和克里斯蒂娜紧张地对视一眼，卢卡迅速将克里斯蒂娜藏在被窝里。警察进入房间，询问克里斯蒂娜的情况，卢卡紧张地回答，但克里斯蒂娜拒绝回答任何问题。警察离开后，卢卡和克里斯蒂娜紧紧相拥，泪水流淌。</p>
+  <div class="events"><span class="ev">克里斯蒂娜情绪崩溃，卢卡安慰她</span><span class="ev">警察敲门，卢卡藏起克里斯蒂娜</span><span class="ev">警察询问情况，克里斯蒂娜拒绝回答</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:32–01:42</span>
+    <h3>警察的突访</h3>
+  </div>
+  <p>就在卢卡陷入沉思时，警察突然出现在门口。他们要求查看克里斯蒂娜的病历和手术记录。卢卡紧张地站起来，试图保护克里斯蒂娜，但警察的态度强硬。克里斯蒂娜的母亲也加入了争执。警察最终没有找到证据，但他们警告卢卡和克里斯蒂娜，如果他们继续隐瞒，将会面临严重的法律后果。卢卡和克里斯蒂娜相视而笑，尽管笑容中带着苦涩。</p>
+  <div class="events"><span class="ev">警察突访</span><span class="ev">要求查看病历</span><span class="ev">警告卢卡和克里斯蒂娜</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>卢卡和克里斯蒂娜找到愿意提供堕胎服务的医生</td></tr><tr><td>约第45分钟</td><td>警察介入调查非法堕胎</td></tr><tr><td>约第60分钟</td><td>医生拒绝提供堕胎服务，卢卡面临道德困境</td></tr><tr><td>约第75分钟</td><td>克里斯蒂娜经历堕胎，卢卡感到极度内疚</td></tr><tr><td>约第90分钟</td><td>卢卡和克里斯蒂娜面临警察的质询</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">女性困境</span><span class="theme">道德抉择</span><span class="theme">社会压迫</span><span class="theme">个人成长</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">克里斯蒂娜的堕胎失败，卢卡因帮助朋友而面临牢狱之灾，两人都经历了深刻的心理变化。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-24 07:22 · 模型 glm-4-air,glm-4-flash · 共 10 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>浴血黑帮 · 分段故事梗概 · 2026-11-29</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>浴血黑帮<span class="year">2013</span></h1>
+    <div class="chips"><span class="chip hot">2026-11-29</span><span class="chip">电视剧</span><span class="chip">英国</span><span class="chip">犯罪/历史</span><span class="chip">2013</span><span class="chip">电视剧共 6 集，单集约 60 分钟，每集拆 3 段，全剧共 18 段</span><span class="chip">一战后伯明翰</span></div>
+    <div class="logline">汤米在伯明翰黑帮世界中，为家族权力与个人野心展开斗争，却陷入爱与背叛的漩涡。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 18 段</h2>
+      <ol><li><a href="#seg1">谢尔比家族的崛起</a></li>
+<li><a href="#seg2">街头密谋</a></li>
+<li><a href="#seg3">密谋行动</a></li>
+<li><a href="#seg4">街头冲突升级</a></li>
+<li><a href="#seg5">黑帮行动遇阻</a></li>
+<li><a href="#seg6">街头火并</a></li>
+<li><a href="#seg7">街头火并升级</a></li>
+<li><a href="#seg8">背叛的代价</a></li>
+<li><a href="#seg9">真相大白</a></li>
+<li><a href="#seg10">危机潜伏</a></li>
+<li><a href="#seg11">危机升级</a></li>
+<li><a href="#seg12">真相揭露</a></li>
+<li><a href="#seg13">内部纷争再起</a></li>
+<li><a href="#seg14">危机再起</a></li>
+<li><a href="#seg15">暗流涌动</a></li>
+<li><a href="#seg16">密谋反击</a></li>
+<li><a href="#seg17">密谋反击</a></li>
+<li><a href="#seg18">和平的代价</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">汤米·谢尔比</span><span class="r">主角</span></div><div class="d">谢尔比家族次子，野心勃勃</div></div>
+<div class="person"><div><span class="n">艾玛</span><span class="r">关键配角</span></div><div class="d">汤米的爱情对象，黑帮背景</div></div>
+<div class="person"><div><span class="n">弗兰克·谢尔比</span><span class="r">对手</span></div><div class="d">汤米父亲，黑帮老大</div></div>
+<div class="person"><div><span class="n">汤姆·卡文迪什</span><span class="r">关键配角</span></div><div class="d">警察，调查黑帮活动</div></div>
+<div class="person"><div><span class="n">哈里·格林</span><span class="r">关键配角</span></div><div class="d">黑帮成员，汤米的朋友</div></div>
+<div class="person"><div><span class="n">贝蒂·谢尔比</span><span class="r">关键配角</span></div><div class="d">汤米姐姐，与家族有矛盾</div></div>
+<div class="person"><div><span class="n">乔治·哈里斯</span><span class="r">关键配角</span></div><div class="d">黑帮成员，与汤米有竞争关系</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">家族背景</span><span class="ds">汤米在家族中成长，目睹父亲统治黑帮</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">权力斗争</span><span class="ds">汤米开始参与黑帮事务，与父亲争夺权力</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">爱情与背叛</span><span class="ds">汤米与艾玛的关系复杂，同时面临背叛</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">内部冲突</span><span class="ds">家族内部矛盾加剧，外部势力介入</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局决战</span><span class="ds">汤米面临生死抉择，决定家族未来</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·前</span>
+    <h3>谢尔比家族的崛起</h3>
+  </div>
+  <p>汤米出生在伯明翰一个黑帮世家，从小目睹父亲弗兰克·谢尔比如何统治黑帮。汤米在家族中长大，渴望成为家族的骄傲。一天，汤米在街头目睹一场黑帮火并，他勇敢地救下了一个无辜的女孩，这一行为让他在家族中崭露头角。同时，汤米结识了警察汤姆·卡文迪什，两人成为了朋友。然而，汤米的姐姐贝蒂与家族有矛盾，这让汤米在家族中的地位变得微妙。在弗兰克的安排下，汤米开始参与黑帮事务，为家族效力。</p>
+  <div class="events"><span class="ev">汤米救下无辜女孩</span><span class="ev">汤米结识汤姆·卡文迪什</span><span class="ev">汤米开始参与黑帮事务</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·中</span>
+    <h3>街头密谋</h3>
+  </div>
+  <p>汤米与哈里·格林在街头密谋黑帮行动，计划抢夺弗兰克的竞争对手的毒品交易。两人分析着敌情，制定详细的行动计划。汤米表现出强烈的野心，决心在黑帮中崭露头角。哈里提醒汤米小心行事，不要引起弗兰克的注意。汤米点头答应，两人的计划逐渐成形。</p>
+  <div class="events"><span class="ev">汤米与哈里密谋抢夺毒品交易</span><span class="ev">分析敌情制定行动计划</span><span class="ev">汤米展现野心</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第1集·后</span>
+    <h3>密谋行动</h3>
+  </div>
+  <p>汤米与哈里·格林密谋抢夺弗兰克的竞争对手的毒品交易，他们分析敌情，制定计划。哈里提醒汤米小心，但汤米野心勃勃，决心一展身手。行动当天，两人顺利潜入交易地点，但弗兰克的手下提前发现了他们，一场激烈的枪战爆发，哈里受伤，汤米在混乱中逃离现场。</p>
+  <div class="events"><span class="ev">汤米与哈里密谋抢夺毒品交易</span><span class="ev">哈里受伤，汤米逃离现场</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·前</span>
+    <h3>街头冲突升级</h3>
+  </div>
+  <p>汤米与哈里·格林在街头遇到弗兰克的竞争对手手下，双方发生冲突。汤米勇敢地保护哈里，但自己也受伤。哈里为了保护汤米，与对方展开激烈对峙。冲突最终升级，警察赶到现场，双方被迫分开。汤米意识到黑帮世界的残酷，决心更加努力地证明自己。</p>
+  <div class="events"><span class="ev">汤米保护哈里受伤</span><span class="ev">哈里与对方对峙</span><span class="ev">警察赶到现场</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第2集·中</span>
+    <h3>黑帮行动遇阻</h3>
+  </div>
+  <p>汤米与哈里·格林的计划遭遇乔治·哈里斯的阻拦，双方发生激烈冲突。汤米在混乱中受伤，哈里逃脱。汤米在街头与乔治展开激战，虽然勇敢但寡不敌众，最终被制服。乔治带人离开，汤米躺在地上，气息奄奄。哈里返回，看到汤米的状况，悲痛不已。</p>
+  <div class="events"><span class="ev">汤米与哈里计划抢夺毒品交易</span><span class="ev">双方遭遇乔治团伙阻拦</span><span class="ev">汤米受伤，哈里逃脱</span><span class="ev">汤米与乔治激烈打斗</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第2集·后</span>
+    <h3>街头火并</h3>
+  </div>
+  <p>汤米与乔治的冲突升级，在一次黑帮交易中，汤米揭露乔治的背叛行为，导致乔治被弗兰克严厉惩罚。艾玛对汤米的忠诚产生怀疑，两人的关系陷入紧张。汤米在混乱中意外逃脱，但受伤严重。哈里·格林在事后帮助汤米治疗，两人关系更加紧密。</p>
+  <div class="events"><span class="ev">汤米揭露乔治背叛</span><span class="ev">乔治被弗兰克惩罚</span><span class="ev">汤米与艾玛关系紧张</span><span class="ev">汤米受伤逃脱</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第3集·前</span>
+    <h3>街头火并升级</h3>
+  </div>
+  <p>汤米与乔治的冲突升级，在一次黑帮交易中，汤米揭露乔治的背叛行为，导致乔治被弗兰克严厉惩罚。艾玛对汤米的忠诚产生怀疑，两人的关系陷入紧张。汤米在混乱中意外逃脱，但腿部受伤。弗兰克警告汤米，家族的权力斗争愈发激烈。</p>
+  <div class="events"><span class="ev">汤米揭露乔治背叛</span><span class="ev">乔治被弗兰克惩罚</span><span class="ev">艾玛对汤米产生怀疑</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第3集·中</span>
+    <h3>背叛的代价</h3>
+  </div>
+  <p>汤米在哈里的帮助下，策划报复乔治，但计划被弗兰克察觉。在一次黑帮聚会上，汤米与乔治发生正面冲突，乔治被弗兰克下令处决。汤米为保护艾玛，将她藏匿，同时面临家族的追杀。艾玛对汤米的忠诚受到考验，两人的关系更加紧张。</p>
+  <div class="events"><span class="ev">汤米策划报复乔治</span><span class="ev">乔治被弗兰克下令处决</span><span class="ev">汤米藏匿艾玛</span><span class="ev">汤米面临家族追杀</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第3集·后</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>汤米在街头遭遇追击，险象环生。哈里及时出现，将汤米藏匿。艾玛因误会汤米背叛，情绪崩溃。汤姆·卡文迪什发现汤米藏匿之处，展开调查。弗兰克对汤米的怀疑加深，准备亲自行动。</p>
+  <div class="events"><span class="ev">汤米街头逃亡</span><span class="ev">哈里救援汤米</span><span class="ev">艾玛情绪崩溃</span><span class="ev">汤姆调查汤米</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第4集·前</span>
+    <h3>危机潜伏</h3>
+  </div>
+  <p>汤米在哈里的帮助下躲避警察追捕，艾玛情绪崩溃，弗兰克对汤米的怀疑加深，准备亲自调查。汤米在混乱中试图平息家族内部矛盾，但乔治的竞争愈发激烈，一场新的冲突即将爆发。</p>
+  <div class="events"><span class="ev">汤米躲避警察追捕</span><span class="ev">艾玛情绪崩溃</span><span class="ev">弗兰克准备亲自调查</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第4集·中</span>
+    <h3>危机升级</h3>
+  </div>
+  <p>汤米在哈里的掩护下躲避警察，同时与艾玛的关系陷入僵局。弗兰克亲自调查汤米，乔治的竞争愈发激烈，一场新的冲突即将爆发。汤米在混乱中试图平息家族内部矛盾，但乔治的竞争愈发激烈，一场新的冲突即将爆发。艾玛情绪崩溃，汤米在哈里的帮助下躲避警察追捕，弗兰克对汤米的怀疑加深，准备亲自调查。汤米在混乱中试图平息家族内部矛盾，但乔治的竞争愈发激烈，一场新的冲突即将爆发。</p>
+  <div class="events"><span class="ev">汤米躲避警察追捕</span><span class="ev">艾玛情绪崩溃</span><span class="ev">弗兰克调查汤米</span><span class="ev">乔治竞争加剧</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第4集·后</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>汤米在哈里的帮助下成功逃脱警察，艾玛情绪稳定，但与汤米的关系紧张。弗兰克亲自审问哈里，发现汤米并未背叛，撤销了对他的怀疑。乔治在竞争中采取极端手段，导致黑帮内部矛盾激化。汤米试图调解，但局势愈发不可控。</p>
+  <div class="events"><span class="ev">汤米逃脱警察追捕</span><span class="ev">弗兰克撤销对汤米的怀疑</span><span class="ev">乔治采取极端手段</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第5集·前</span>
+    <h3>内部纷争再起</h3>
+  </div>
+  <p>汤米在哈里的掩护下躲避警察，同时与艾玛的关系陷入僵局。弗兰克亲自调查汤米，乔治的竞争愈发激烈，一场新的冲突即将爆发。汤米在混乱中试图平息家族内部矛盾，但乔治的极端手段导致黑帮内部纷争再起。汤米决定采取行动，以维护家族的稳定。</p>
+  <div class="events"><span class="ev">汤米躲避警察追捕</span><span class="ev">弗兰克调查汤米</span><span class="ev">乔治采取极端手段</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第5集·中</span>
+    <h3>危机再起</h3>
+  </div>
+  <p>汤米在哈里的帮助下继续躲避警察，与艾玛的关系紧张。弗兰克撤销对汤米的怀疑后，开始调查乔治。乔治为竞争采取极端手段，导致黑帮内部矛盾激化。汤米试图平息家族纷争，但局势愈发复杂。</p>
+  <div class="events"><span class="ev">汤米躲避警察</span><span class="ev">弗兰克调查乔治</span><span class="ev">乔治采取极端手段</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第5集·后</span>
+    <h3>暗流涌动</h3>
+  </div>
+  <p>汤米在哈里的帮助下继续躲避警察，同时与艾玛的关系陷入僵局。弗兰克撤销对汤米的怀疑后，开始调查乔治。乔治为竞争采取极端手段，导致黑帮内部矛盾激化。汤米试图平息家族纷争，但乔治的极端行为让他陷入两难。</p>
+  <div class="events"><span class="ev">汤米躲避警察</span><span class="ev">弗兰克调查乔治</span><span class="ev">乔治采取极端手段</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第6集·前</span>
+    <h3>密谋反击</h3>
+  </div>
+  <p>汤米在避难所内与艾玛商讨未来，决定暂时隐退。汤姆·卡文迪什对汤米的忠诚产生怀疑，开始暗中调查。哈里·格林因参与密谋背叛被弗兰克追杀，汤米冒险救下哈里，两人关系更加紧密。乔治·哈里斯为保护地位，暗中策划反击，准备在汤米回归时给予致命一击。</p>
+  <div class="events"><span class="ev">汤米决定隐退</span><span class="ev">汤姆·卡文迪什怀疑汤米</span><span class="ev">哈里·格林被追杀</span><span class="ev">乔治·哈里斯策划反击</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第6集·中</span>
+    <h3>密谋反击</h3>
+  </div>
+  <p>汤米在避难所内与艾玛商讨未来，决定暂时隐退。汤姆·卡文迪什对汤米的忠诚产生怀疑，开始暗中调查。哈里·格林因参与密谋背叛被弗兰克追杀，汤米冒险救下哈里，两人关系更亲密。汤米试图平息家族纷争，但弗兰克对乔治的怀疑加深，家族内部矛盾进一步激化。</p>
+  <div class="events"><span class="ev">汤米与艾玛商讨隐退计划</span><span class="ev">汤姆·卡文迪什怀疑汤米</span><span class="ev">哈里·格林被追杀，汤米相救</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第6集·后</span>
+    <h3>和平的代价</h3>
+  </div>
+  <p>汤米与艾玛在避难所内决定暂时隐退，艾玛答应求婚。汤姆·卡文迪什对汤米忠诚表示怀疑，开始暗中调查。哈里·格林因参与密谋背叛被弗兰克追杀，汤米冒险救下哈里，两人关系更加紧密。汤米向艾玛求婚，得到她的支持。乔治·哈里斯暗中策划反击，汤米决定亲自应对。在一场激烈的枪战中，汤米成功击退了乔治的手下，但自己也身受重伤。艾玛在汤米身边照顾，两人的感情更加深厚。最终，汤米在艾玛的陪伴下，带着对未来的希望，离开了这个世界。</p>
+  <div class="events"><span class="ev">汤米向艾玛求婚</span><span class="ev">乔治·哈里斯策划反击</span><span class="ev">汤米身受重伤</span><span class="ev">汤米离世</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第30分钟</td><td>汤米首次参与黑帮行动</td></tr><tr><td>约第45分钟</td><td>汤米与艾玛的关系公开</td></tr><tr><td>约第60分钟</td><td>弗兰克发现汤米的背叛</td></tr><tr><td>约第75分钟</td><td>汤米与乔治的冲突升级</td></tr><tr><td>约第90分钟</td><td>汤米决定对抗家族和警察</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">权力斗争</span><span class="theme">家庭关系</span><span class="theme">爱情与背叛</span><span class="theme">道德抉择</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">汤米在生死边缘挣扎，最终选择牺牲自己，为家族带来和平，但也付出了巨大代价。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-11-29 08:46 · 模型 glm-4-air,glm-4-flash · 共 18 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
