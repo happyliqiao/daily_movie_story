@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>活着 · 分段故事梗概 · 2026-12-27</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>活着<span class="year">1994</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-27</span><span class="chip">电影</span><span class="chip">中国</span><span class="chip">剧情/历史</span><span class="chip">1994</span><span class="chip">电影片长约 125 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">20世纪中国农村</span></div>
+    <div class="logline">富家子弟福贵家道中落，在战乱与贫困中挣扎求生，与妻子家珍守护家庭。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">家道中落</a></li>
+<li><a href="#seg2">街头求生</a></li>
+<li><a href="#seg3">家道中落后续</a></li>
+<li><a href="#seg4">福贵典当耕牛</a></li>
+<li><a href="#seg5">耕牛典当后</a></li>
+<li><a href="#seg6">典当耕牛后晚餐</a></li>
+<li><a href="#seg7">家珍病重</a></li>
+<li><a href="#seg8">野猪入宅</a></li>
+<li><a href="#seg9">庆喜病愈归来</a></li>
+<li><a href="#seg10">庆喜婚礼筹备</a></li>
+<li><a href="#seg11">庆喜婚礼进行时</a></li>
+<li><a href="#seg12">婚礼庆典</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">福贵</span><span class="r">主角</span></div><div class="d">富家子弟，家道中落后的坚韧者</div></div>
+<div class="person"><div><span class="n">家珍</span><span class="r">关键配角</span></div><div class="d">福贵的妻子，家庭的支柱</div></div>
+<div class="person"><div><span class="n">春生</span><span class="r">关键配角</span></div><div class="d">福贵的儿子，性格善良</div></div>
+<div class="person"><div><span class="n">凤霞</span><span class="r">关键配角</span></div><div class="d">福贵的女儿，身患残疾</div></div>
+<div class="person"><div><span class="n">庆喜</span><span class="r">关键配角</span></div><div class="d">福贵的女婿，忠诚可靠</div></div>
+<div class="person"><div><span class="n">长贵</span><span class="r">关键配角</span></div><div class="d">福贵的兄弟，自私自利</div></div>
+<div class="person"><div><span class="n">国民党士兵</span><span class="r">对手</span></div><div class="d">战争中的敌人，带来破坏和死亡</div></div>
+<div class="person"><div><span class="n">共产党士兵</span><span class="r">对手</span></div><div class="d">战争中的敌人，带来动荡和变革</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">家道中落</span><span class="ds">福贵败光家产，开始贫困生活</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">战争与失去</span><span class="ds">福贵在战争中失去亲人，家庭破碎</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">坚韧求生</span><span class="ds">福贵与家珍努力维持家庭，克服重重困难</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">时代变迁</span><span class="ds">随着时代变迁，福贵见证了社会的巨变</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>家道中落</h3>
+  </div>
+  <p>福贵在家中赌博输光家产，被赶出家门，家道中落。他流浪街头，遭遇国民党士兵抢劫，险些丧命。福贵逃回家中，家珍得知消息后，不顾家人反对，收留了他。福贵痛定思痛，决心改过自新。</p>
+  <div class="events"><span class="ev">福贵赌博输光家产</span><span class="ev">遭遇士兵抢劫</span><span class="ev">家珍收留福贵</span><span class="ev">福贵决心改过</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:21</span>
+    <h3>街头求生</h3>
+  </div>
+  <p>福贵流浪街头，饥寒交迫，偶遇善良的农民老王，老王收留了他并给他食物。福贵在老王家暂住，白天帮老王干活，晚上听老王讲述农村生活。一天，国民党士兵闯入老王家，搜刮财物，福贵机智躲藏，最终士兵离开。福贵意识到，只有自己努力才能改变命运。</p>
+  <div class="events"><span class="ev">福贵流浪街头遇老王</span><span class="ev">福贵在老王家暂住并帮忙干活</span><span class="ev">国民党士兵闯入老王家被福贵躲藏</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:21–00:31</span>
+    <h3>家道中落后续</h3>
+  </div>
+  <p>福贵家道中落后，生活陷入困境。他变卖家产，典当衣物，甚至卖掉了耕牛。一日，福贵在街头偶遇昔日仆人，仆人已沦为乞丐，福贵心生怜悯，施舍了一些钱物。随后，福贵回到家中，与家珍商量如何度过难关。家珍鼓励福贵，表示无论发生什么，都要一起面对。福贵决定去城里寻找工作，希望改变现状。</p>
+  <div class="events"><span class="ev">福贵变卖家产典当衣物</span><span class="ev">福贵施舍钱物给仆人</span><span class="ev">福贵与家珍商量对策</span><span class="ev">福贵决定去城里找工作</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:42</span>
+    <h3>福贵典当耕牛</h3>
+  </div>
+  <p>福贵家道中落后，生活愈发艰难。为了维持生计，他不得不典当家中仅剩的耕牛。家珍劝他再想想，但福贵坚定地表示，这是为了家庭。典当完成后，福贵带着钱回家，家珍已经准备好了一桌简单的饭菜。福贵看着家珍，眼中满是感激。</p>
+  <div class="events"><span class="ev">福贵典当耕牛</span><span class="ev">家珍劝阻无效</span><span class="ev">福贵坚定典当</span><span class="ev">福贵感激家珍</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:42–00:52</span>
+    <h3>耕牛典当后</h3>
+  </div>
+  <p>福贵典当耕牛后，带着钱回家，家珍已准备好饭菜等待。福贵将典当的经历告诉家珍，家珍虽然担忧但仍表示理解。晚餐时，家珍特意为福贵做了他最爱吃的红烧肉，福贵吃着肉，眼中含泪，感慨万分。</p>
+  <div class="events"><span class="ev">福贵典当耕牛</span><span class="ev">家珍理解福贵</span><span class="ev">家珍为福贵做红烧肉</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:52–01:02</span>
+    <h3>典当耕牛后晚餐</h3>
+  </div>
+  <p>福贵典当耕牛后带着钱回家，家珍已准备好饭菜等待。福贵将典当的经历告诉家珍，家珍虽然担忧但仍表示理解。晚餐时，家珍特意为福贵做了他最爱吃的红烧肉，福贵吃着肉，眼中含泪。家珍看到福贵的表情，轻声安慰，告诉他生活总会好起来的。福贵点头，两人默默无言地吃着晚餐，心中却充满了对未来的担忧。</p>
+  <div class="events"><span class="ev">福贵典当耕牛回家</span><span class="ev">家珍理解福贵的决定</span><span class="ev">家珍为福贵做红烧肉</span><span class="ev">福贵与家珍共进晚餐</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:02–01:13</span>
+    <h3>家珍病重</h3>
+  </div>
+  <p>福贵发现家珍病情加重，急忙带她去看医生。医生诊断家珍患有重病，需要立即治疗。福贵焦急地筹钱，家珍却安慰他不要担心。福贵决定卖掉家中所有值钱的东西，包括凤霞的银镯子，来支付医疗费用。家珍虽然不舍，但也知道这是为了她。福贵带着家珍去城里的大医院治疗，但高昂的费用让他们陷入了困境。</p>
+  <div class="events"><span class="ev">家珍病情加重</span><span class="ev">福贵带家珍看医生</span><span class="ev">卖掉凤霞银镯子筹钱</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:13–01:23</span>
+    <h3>野猪入宅</h3>
+  </div>
+  <p>福贵在田间劳作时意外发现野猪，机智地将它引回家中。家珍用野猪肉改善家庭生活，但庆喜因野猪咬伤而感染破伤风，病情危急。福贵为救庆喜，不惜卖掉仅剩的耕牛，筹集医药费。</p>
+  <div class="events"><span class="ev">福贵发现野猪</span><span class="ev">庆喜被野猪咬伤</span><span class="ev">福贵卖牛筹医药费</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:23–01:34</span>
+    <h3>庆喜病愈归来</h3>
+  </div>
+  <p>庆喜在福贵的救治下病愈归来，家珍为他准备了丰盛的饭菜。福贵与庆喜交谈，得知他已从战场上归来，家珍为他清洗了伤口，庆喜感激不已。福贵感慨战争的残酷，庆喜表示愿意继续为家庭付出。</p>
+  <div class="events"><span class="ev">庆喜病愈归来</span><span class="ev">家珍为庆喜准备饭菜</span><span class="ev">庆喜感激福贵救治</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:34–01:44</span>
+    <h3>庆喜婚礼筹备</h3>
+  </div>
+  <p>福贵为庆喜和春生的婚礼忙碌筹备，家珍精心准备婚宴，凤霞虽然身患残疾，却为婚礼添彩。福贵与庆喜商讨婚礼细节，庆喜感激福贵的帮助。婚礼前夕，福贵发现家中粮食不足，家珍决定借粮，确保婚礼顺利进行。</p>
+  <div class="events"><span class="ev">筹备庆喜婚礼</span><span class="ev">家珍准备婚宴</span><span class="ev">凤霞为婚礼添彩</span><span class="ev">福贵发现粮食不足</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:44–01:55</span>
+    <h3>庆喜婚礼进行时</h3>
+  </div>
+  <p>福贵与家珍为庆喜和春生的婚礼忙碌，家珍精心准备婚宴，凤霞为婚礼添彩。福贵发现家中粮食不足，决定借粮。庆喜感激福贵的帮助，婚礼前夕，庆喜与春生一同练习婚礼仪式。</p>
+  <div class="events"><span class="ev">家珍准备婚宴</span><span class="ev">福贵发现粮食不足</span><span class="ev">庆喜练习婚礼仪式</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:55–02:05</span>
+    <h3>婚礼庆典</h3>
+  </div>
+  <p>庆喜与春生的婚礼在福贵家的院子里举行，宾客云集，欢声笑语。福贵夫妇亲自主持仪式，庆喜与春生交换誓言，承诺相互扶持。凤霞虽然身体残疾，但脸上洋溢着幸福的笑容。婚礼结束后，家珍为宾客们准备了丰盛的宴席，大家举杯庆祝，欢声笑语回荡在院子里。</p>
+  <div class="events"><span class="ev">婚礼举行</span><span class="ev">交换誓言</span><span class="ev">宴席准备</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>福贵败光家产，家道中落</td></tr><tr><td>约第40分钟</td><td>福贵在战争中失去亲人</td></tr><tr><td>约第65分钟</td><td>福贵女儿凤霞身患残疾</td></tr><tr><td>约第90分钟</td><td>福贵女婿庆喜加入家庭</td></tr><tr><td>约第115分钟</td><td>福贵见证了社会的巨变</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">家庭</span><span class="theme">坚韧</span><span class="theme">时代变迁</span><span class="theme">命运</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">福贵在动荡的时代中，与家珍相依为命，见证了家庭的坚韧与时代的变迁，最终平静地度过余生。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-27 07:06 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
