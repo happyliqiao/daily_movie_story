@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大明王朝1566 · 分段故事梗概 · 2026-12-28</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>大明王朝1566<span class="year">2007</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-28</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">历史/权谋</span><span class="chip">2007</span><span class="chip">电视剧共 46 集，单集约 45 分钟，每集拆 2 段，全剧共 92 段</span><span class="chip">嘉靖年间大明</span></div>
+    <div class="logline">嘉靖年间，海瑞与严嵩集团斗智斗勇，力图改革税制抗倭，揭开帝国利益纠葛。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 92 段</h2>
+      <ol><li><a href="#seg1">嘉靖登基，海瑞初入仕途</a></li>
+<li><a href="#seg2">海瑞初任知县</a></li>
+<li><a href="#seg3">海瑞惩贪</a></li>
+<li><a href="#seg4">海瑞升迁风波</a></li>
+<li><a href="#seg5">海瑞上疏陈情</a></li>
+<li><a href="#seg6">严嵩自查难掩腐败</a></li>
+<li><a href="#seg7">严嵩应对自查</a></li>
+<li><a href="#seg8">严嵩集团内乱</a></li>
+<li><a href="#seg9">海瑞受审</a></li>
+<li><a href="#seg10">海瑞受审再辩</a></li>
+<li><a href="#seg11">海瑞狱中坚持</a></li>
+<li><a href="#seg12">海瑞获释与升迁</a></li>
+<li><a href="#seg13">海瑞升任都察院左都御史</a></li>
+<li><a href="#seg14">海瑞反击</a></li>
+<li><a href="#seg15">海瑞智斗严嵩</a></li>
+<li><a href="#seg16">严嵩失势</a></li>
+<li><a href="#seg17">海瑞揭露贪腐案</a></li>
+<li><a href="#seg18">海瑞受审反转</a></li>
+<li><a href="#seg19">严嵩陷害海瑞</a></li>
+<li><a href="#seg20">严嵩陷害海瑞</a></li>
+<li><a href="#seg21">海瑞狱中坚守</a></li>
+<li><a href="#seg22">海瑞狱中坚守</a></li>
+<li><a href="#seg23">海瑞狱中坚守</a></li>
+<li><a href="#seg24">海瑞狱中坚守</a></li>
+<li><a href="#seg25">严嵩施压</a></li>
+<li><a href="#seg26">严嵩施压反遭反击</a></li>
+<li><a href="#seg27">海瑞遭陷害</a></li>
+<li><a href="#seg28">海瑞受审</a></li>
+<li><a href="#seg29">海瑞遭审</a></li>
+<li><a href="#seg30">海瑞洗冤出狱</a></li>
+<li><a href="#seg31">海瑞获赦归乡</a></li>
+<li><a href="#seg32">海瑞归乡再出发</a></li>
+<li><a href="#seg33">海瑞推行新法受阻</a></li>
+<li><a href="#seg34">新法受阻再起冲突</a></li>
+<li><a href="#seg35">海瑞新法受阻再起冲突</a></li>
+<li><a href="#seg36">新法困境</a></li>
+<li><a href="#seg37">新法受阻再起冲突</a></li>
+<li><a href="#seg38">海瑞新法再受阻</a></li>
+<li><a href="#seg39">海瑞受命巡视</a></li>
+<li><a href="#seg40">海瑞抗倭立功</a></li>
+<li><a href="#seg41">抗倭再起</a></li>
+<li><a href="#seg42">海瑞智退倭寇</a></li>
+<li><a href="#seg43">海瑞整顿江南</a></li>
+<li><a href="#seg44">查账风波平息</a></li>
+<li><a href="#seg45">海瑞再献良策</a></li>
+<li><a href="#seg46">新法推行受阻</a></li>
+<li><a href="#seg47">海瑞调查真相</a></li>
+<li><a href="#seg48">严嵩集团内斗</a></li>
+<li><a href="#seg49">严嵩应对策略</a></li>
+<li><a href="#seg50">严嵩反击</a></li>
+<li><a href="#seg51">海瑞抗辩</a></li>
+<li><a href="#seg52">海瑞挺身而出</a></li>
+<li><a href="#seg53">严嵩暗施计谋</a></li>
+<li><a href="#seg54">严嵩陷害海瑞</a></li>
+<li><a href="#seg55">严嵩密谋陷害海瑞</a></li>
+<li><a href="#seg56">严嵩集团内部矛盾升级</a></li>
+<li><a href="#seg57">严嵩集团内斗加剧</a></li>
+<li><a href="#seg58">严嵩覆灭</a></li>
+<li><a href="#seg59">严嵩集团覆灭真相大白</a></li>
+<li><a href="#seg60">严嵩集团覆灭真相大白</a></li>
+<li><a href="#seg61">严嵩覆灭后续</a></li>
+<li><a href="#seg62">严嵩集团覆灭</a></li>
+<li><a href="#seg63">严嵩覆灭真相大白</a></li>
+<li><a href="#seg64">严嵩集团覆灭终章</a></li>
+<li><a href="#seg65">严嵩集团动摇加剧</a></li>
+<li><a href="#seg66">严嵩被削权</a></li>
+<li><a href="#seg67">严嵩伏法之后</a></li>
+<li><a href="#seg68">整顿朝纲</a></li>
+<li><a href="#seg69">海瑞进谏嘉靖帝</a></li>
+<li><a href="#seg70">海瑞进言边防</a></li>
+<li><a href="#seg71">密谋抗倭</a></li>
+<li><a href="#seg72">改革推进</a></li>
+<li><a href="#seg73">抗倭策略定夺</a></li>
+<li><a href="#seg74">海瑞税制改革受阻</a></li>
+<li><a href="#seg75">海瑞税制受阻</a></li>
+<li><a href="#seg76">海瑞税制受阻再遇挑战</a></li>
+<li><a href="#seg77">海瑞直言进谏</a></li>
+<li><a href="#seg78">嘉靖帝下令严查严嵩集团</a></li>
+<li><a href="#seg79">嘉靖帝信任加深</a></li>
+<li><a href="#seg80">严嵩集团内部动荡</a></li>
+<li><a href="#seg81">严嵩集团内部瓦解</a></li>
+<li><a href="#seg82">严嵩失势</a></li>
+<li><a href="#seg83">严嵩辞相风波</a></li>
+<li><a href="#seg84">严嵩被逐出朝堂</a></li>
+<li><a href="#seg85">严嵩被逐出朝堂</a></li>
+<li><a href="#seg86">严嵩集团内部动荡</a></li>
+<li><a href="#seg87">严嵩势力瓦解</a></li>
+<li><a href="#seg88">严嵩集团覆灭</a></li>
+<li><a href="#seg89">海瑞回京述职</a></li>
+<li><a href="#seg90">海瑞升任右都御史</a></li>
+<li><a href="#seg91">海瑞整顿朝政</a></li>
+<li><a href="#seg92">海瑞升任右都御史</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">海瑞</span><span class="r">主角</span></div><div class="d">刚正不阿，力主改革</div></div>
+<div class="person"><div><span class="n">严嵩</span><span class="r">对手</span></div><div class="d">权倾朝野，阻挠改革</div></div>
+<div class="person"><div><span class="n">嘉靖帝</span><span class="r">关键配角</span></div><div class="d">深居简出，遥控朝政</div></div>
+<div class="person"><div><span class="n">张居正</span><span class="r">关键配角</span></div><div class="d">深谋远虑，暗中支持</div></div>
+<div class="person"><div><span class="n">杨继盛</span><span class="r">关键配角</span></div><div class="d">忠勇无畏，与海瑞共事</div></div>
+<div class="person"><div><span class="n">徐阶</span><span class="r">关键配角</span></div><div class="d">老谋深算，政坛老手</div></div>
+<div class="person"><div><span class="n">胡宗宪</span><span class="r">关键配角</span></div><div class="d">智勇双全，抗倭名将</div></div>
+<div class="person"><div><span class="n">沈一石</span><span class="r">关键配角</span></div><div class="d">江湖奇人，助海瑞查账</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">初露锋芒</span><span class="ds">海瑞上疏陈情，初显改革决心</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">税制改革</span><span class="ds">海瑞推行税制改革，遭遇严嵩阻挠</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">抗倭战争</span><span class="ds">海瑞与胡宗宪联手抗倭，形势危急</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">权力斗争</span><span class="ds">海瑞在朝堂上与严嵩集团斗智斗勇</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">改革成果</span><span class="ds">海瑞税制改革取得成效，帝国制度逐渐改善</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>嘉靖登基，海瑞初入仕途</h3>
+  </div>
+  <p>嘉靖帝登基，海瑞因直言进谏被赏识，进入官场。海瑞与严嵩初次交锋，揭露严嵩贪腐，引起朝堂震动。海瑞因直言进谏，被嘉靖帝赏识，授予官职。海瑞初入官场，与严嵩产生矛盾，揭露其贪腐行为，引发朝堂震动。</p>
+  <div class="events"><span class="ev">嘉靖帝登基，海瑞被赏识</span><span class="ev">海瑞揭露严嵩贪腐</span><span class="ev">海瑞初入官场与严嵩交锋</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>海瑞初任知县</h3>
+  </div>
+  <p>海瑞被任命为淳安知县，上任后即推行严法治理，打击豪强，整顿县政。他亲自巡查，发现贪官污吏，严惩不贷。同时，海瑞积极与百姓沟通，了解民情，减轻百姓负担。严嵩得知海瑞的举动，心生忌惮，开始暗中阻挠。海瑞在严嵩的阻挠下，依然坚持改革，使得淳安县政治清明，百姓安居乐业。</p>
+  <div class="events"><span class="ev">海瑞任淳安知县</span><span class="ev">推行严法治理</span><span class="ev">严惩贪官污吏</span><span class="ev">与百姓沟通</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>海瑞惩贪</h3>
+  </div>
+  <p>海瑞任淳安知县后，严查贪官污吏，严惩不贷。他亲自巡查，发现贪官沈一石贪污税款，将其绳之以法。同时，海瑞积极与百姓沟通，减轻百姓负担，赢得了民心。严嵩得知海瑞此举，心生忌惮，开始暗中布局陷害海瑞。</p>
+  <div class="events"><span class="ev">海瑞严惩贪官沈一石</span><span class="ev">海瑞赢得民心</span><span class="ev">严嵩忌惮海瑞</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>海瑞升迁风波</h3>
+  </div>
+  <p>海瑞因惩贪有功，被嘉靖帝升迁为浙江巡抚，严嵩派亲信阻挠。海瑞在淳安知县任上，严查贪官污吏，赢得民心。严嵩得知后，派亲信弹劾海瑞，但海瑞凭借政绩和嘉靖帝的信任，成功升迁。海瑞升迁后，严嵩更加忌惮，暗中策划陷害。</p>
+  <div class="events"><span class="ev">海瑞升迁为浙江巡抚</span><span class="ev">严嵩派亲信弹劾海瑞</span><span class="ev">海瑞凭借政绩升迁成功</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>海瑞上疏陈情</h3>
+  </div>
+  <p>海瑞升任浙江巡抚后，上疏陈情，揭露严嵩贪腐。他提出严嵩集团贪污腐败，导致国库空虚，百姓疾苦。嘉靖帝对海瑞的忠诚和勇气表示赞赏，下令严嵩自查。严嵩虽表面自查，实则暗中阻挠海瑞。海瑞坚持改革，与严嵩集团展开激烈斗争。</p>
+  <div class="events"><span class="ev">海瑞上疏揭露严嵩贪腐</span><span class="ev">嘉靖帝下令严嵩自查</span><span class="ev">严嵩暗中阻挠海瑞</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>严嵩自查难掩腐败</h3>
+  </div>
+  <p>海瑞上疏陈情后，严嵩虽表面自查，但贪污事实难以掩盖。嘉靖帝下令彻查，严嵩集团内部矛盾激化，杨继盛挺身而出，揭露严嵩罪行，引发朝堂动荡。徐阶暗中支持海瑞，试图化解危机。沈一石利用江湖关系，协助海瑞查账，发现更多贪腐证据。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩贪污</span><span class="ev">杨继盛揭露严嵩罪行</span><span class="ev">徐阶暗中支持海瑞</span><span class="ev">沈一石协助查账发现贪腐</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>严嵩应对自查</h3>
+  </div>
+  <p>海瑞上疏揭露严嵩贪腐，严嵩虽自查但难掩罪行。嘉靖帝下令彻查，严嵩集团内部矛盾加剧。杨继盛挺身而出，揭露严嵩罪行，徐阶暗中支持海瑞，试图化解朝堂动荡。</p>
+  <div class="events"><span class="ev">海瑞上疏揭露严嵩贪腐</span><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">杨继盛挺身而出揭露严嵩罪行</span><span class="ev">徐阶暗中支持海瑞</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>严嵩集团内乱</h3>
+  </div>
+  <p>嘉靖帝下令彻查严嵩贪污，严嵩集团内部矛盾激化。杨继盛挺身而出，揭露严嵩罪行，引发朝堂动荡。徐阶暗中支持海瑞，试图化解朝堂危机。海瑞在浙江推行税制改革，遭遇地方势力阻挠，但决心坚定。</p>
+  <div class="events"><span class="ev">严嵩贪污被彻查</span><span class="ev">杨继盛揭露严嵩罪行</span><span class="ev">徐阶支持海瑞改革</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>海瑞受审</h3>
+  </div>
+  <p>海瑞因上疏被召见，嘉靖帝询问其上疏之事，海瑞据理力争。严嵩暗中指使党羽散布谣言，海瑞陷入困境。嘉靖帝对海瑞的忠诚表示怀疑，下令将其逮捕。海瑞被押送至大理寺受审，严嵩安排心腹官员审问海瑞，试图从他口中得到陷害的证据。海瑞坚贞不屈，不吐露实情。</p>
+  <div class="events"><span class="ev">海瑞上疏被召见</span><span class="ev">嘉靖帝询问海瑞</span><span class="ev">严嵩陷害海瑞</span><span class="ev">海瑞被逮捕受审</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>海瑞受审再辩</h3>
+  </div>
+  <p>海瑞在大理寺受审，面对严嵩的诬陷，他据理力争，澄清事实。嘉靖帝虽有所动摇，但海瑞的忠诚和才华逐渐得到认可。徐阶暗中提供证据，证明海瑞清白。沈一石利用江湖关系，为海瑞洗脱罪名。最终，海瑞被释放，严嵩的阴谋未能得逞。</p>
+  <div class="events"><span class="ev">海瑞大理寺受审</span><span class="ev">海瑞据理力争</span><span class="ev">徐阶提供证据</span><span class="ev">沈一石洗脱罪名</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>海瑞狱中坚持</h3>
+  </div>
+  <p>海瑞在大理寺受审，面对严嵩的诬陷，他据理力争，澄清事实。嘉靖帝虽有所动摇，但海瑞的忠诚和才华逐渐得到认可。徐阶暗中提供证据，证明海瑞清白。沈一石利用江湖关系，为海瑞打通关节。海瑞在狱中坚持改革信念，拒绝妥协。</p>
+  <div class="events"><span class="ev">海瑞大理寺受审</span><span class="ev">徐阶提供证据</span><span class="ev">沈一石打通关节</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>海瑞获释与升迁</h3>
+  </div>
+  <p>海瑞在大理寺受审期间，徐阶提供的证据和沈一石的帮助让他得以洗清冤屈。嘉靖帝对海瑞的忠诚和才能深感敬佩，遂下令释放海瑞，并升迁他为都察院左都御史。严嵩集团见海瑞势不可挡，暗中策划陷害海瑞。海瑞在朝堂上揭露严嵩的阴谋，引发朝堂震动。</p>
+  <div class="events"><span class="ev">海瑞洗清冤屈获释</span><span class="ev">海瑞升迁为都察院左都御史</span><span class="ev">严嵩集团暗中陷害海瑞</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>海瑞升任都察院左都御史</h3>
+  </div>
+  <p>海瑞在徐阶和沈一石的协助下，成功洗清冤屈，嘉靖帝对其忠诚和才能深感敬佩，下令释放海瑞并升迁他为都察院左都御史。海瑞在朝堂上初露锋芒，开始对严嵩集团展开反击。严嵩集团内部因海瑞的升迁而感到威胁，开始暗中策划对付海瑞的策略。</p>
+  <div class="events"><span class="ev">海瑞获释升迁</span><span class="ev">海瑞初露锋芒</span><span class="ev">严嵩集团暗中策划</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>海瑞反击</h3>
+  </div>
+  <p>海瑞升任都察院左都御史后，开始在朝堂上对严嵩集团展开反击。他揭露严嵩的贪污行为，并联合徐阶等大臣共同对抗严嵩。严嵩集团内部出现矛盾，沈一石利用江湖关系搜集严嵩贪腐证据。嘉靖帝对海瑞的勇气和智慧表示赞赏，下令严查严嵩集团。</p>
+  <div class="events"><span class="ev">海瑞揭露严嵩贪污</span><span class="ev">海瑞联合徐阶对抗严嵩</span><span class="ev">沈一石搜集严嵩贪腐证据</span><span class="ev">嘉靖帝下令严查严嵩集团</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>海瑞智斗严嵩</h3>
+  </div>
+  <p>海瑞升任都察院左都御史后，利用沈一石搜集的证据，揭露严嵩贪污案，引起朝堂震动。嘉靖帝下令严查，严嵩集团内部恐慌，徐阶暗中协助海瑞，使得严嵩陷入被动。沈一石利用江湖关系，为海瑞提供关键证据，最终严嵩被迫辞官。</p>
+  <div class="events"><span class="ev">海瑞揭露严嵩贪污案</span><span class="ev">嘉靖帝下令严查</span><span class="ev">严嵩被迫辞官</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>严嵩失势</h3>
+  </div>
+  <p>海瑞揭露严嵩贪污案，严嵩集团内部恐慌，徐阶暗中协助海瑞，严嵩陷入被动。沈一石利用江湖关系搜集严嵩贪腐证据，海瑞在朝堂上大获全胜，严嵩势力开始动摇。</p>
+  <div class="events"><span class="ev">海瑞揭露严嵩贪污</span><span class="ev">严嵩集团内部恐慌</span><span class="ev">徐阶协助海瑞</span><span class="ev">严嵩陷入被动</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>海瑞揭露贪腐案</h3>
+  </div>
+  <p>海瑞在朝堂上揭露严嵩贪污案，引起朝堂震动。嘉靖帝下令严查，严嵩集团内部恐慌。沈一石利用江湖关系搜集严嵩贪腐证据，海瑞在朝堂上大获全胜，严嵩势力开始动摇。徐阶暗中协助海瑞，使得严嵩陷入被动。</p>
+  <div class="events"><span class="ev">海瑞揭露严嵩贪污案</span><span class="ev">嘉靖帝下令严查</span><span class="ev">沈一石搜集贪腐证据</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>海瑞受审反转</h3>
+  </div>
+  <p>海瑞在大理寺受审，严嵩党羽散布谣言，海瑞面临压力。他坚定地陈述自己的忠诚，展现出不畏强权的决心。嘉靖帝在犹豫中，海瑞的忠诚感动了在场的人。最终，嘉靖帝下令调查真相，揭露严嵩党羽的阴谋。海瑞得以洗清冤屈，重回朝堂。</p>
+  <div class="events"><span class="ev">海瑞受审</span><span class="ev">揭露谣言</span><span class="ev">嘉靖帝下令调查</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>严嵩陷害海瑞</h3>
+  </div>
+  <p>海瑞在朝堂上揭露严嵩贪污案，严嵩集团内部恐慌。沈一石利用江湖关系搜集严嵩贪腐证据，海瑞在朝堂上大获全胜，严嵩势力开始动摇。徐阶暗中协助海瑞，嘉靖帝下令严查。海瑞在大理寺受审，严嵩党羽散布谣言，海瑞面临压力。他坚定地陈述自己的忠诚，展现出不畏强权的决心。嘉靖帝在犹豫中，海瑞的忠诚感动了在场的人。最终，嘉靖帝下令调查真相。</p>
+  <div class="events"><span class="ev">海瑞揭露严嵩贪污案</span><span class="ev">沈一石搜集贪腐证据</span><span class="ev">海瑞大理寺受审</span><span class="ev">嘉靖帝下令调查</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>严嵩陷害海瑞</h3>
+  </div>
+  <p>海瑞在朝堂上揭露严嵩贪污案，严嵩集团内部恐慌。沈一石利用江湖关系搜集严嵩贪腐证据，海瑞在朝堂上大获全胜，严嵩势力开始动摇。徐阶暗中协助海瑞，嘉靖帝下令严查。海瑞在大理寺受审，严嵩党羽散布谣言，海瑞面临压力。他坚定地陈述自己的忠诚，展现出不畏强权的决心。嘉靖帝在犹豫中，海瑞的忠诚感动了在场的人。最终，嘉靖帝下令调查真相，严嵩的贪污罪行被揭露。</p>
+  <div class="events"><span class="ev">海瑞揭露严嵩贪污案</span><span class="ev">沈一石搜集证据</span><span class="ev">海瑞大理寺受审</span><span class="ev">嘉靖帝下令调查</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>海瑞狱中坚守</h3>
+  </div>
+  <p>海瑞被捕入狱，遭受严刑逼供，但他坚贞不屈，拒绝屈打成招。在狱中，他继续撰写奏折，揭露严嵩集团的罪行。嘉靖帝收到海瑞的奏折，对严嵩产生怀疑。胡宗宪秘密探望海瑞，鼓励他坚持到底。海瑞的忠诚感动了胡宗宪，胡宗宪决定暗中支持海瑞。</p>
+  <div class="events"><span class="ev">海瑞被捕入狱</span><span class="ev">海瑞坚守不屈</span><span class="ev">嘉靖帝对严嵩产生怀疑</span><span class="ev">胡宗宪秘密探望海瑞</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>海瑞狱中坚守</h3>
+  </div>
+  <p>海瑞在狱中坚贞不屈，拒绝屈打成招。他继续撰写奏折，揭露严嵩集团的罪行。嘉靖帝收到海瑞的奏折，对严嵩产生怀疑。胡宗宪秘密探望海瑞，鼓励他坚持正义。海瑞在狱中展现出坚定的信念，赢得了狱友们的尊敬。</p>
+  <div class="events"><span class="ev">海瑞狱中坚贞不屈</span><span class="ev">海瑞揭露严嵩罪行</span><span class="ev">嘉靖帝对严嵩产生怀疑</span><span class="ev">胡宗宪探望海瑞</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>海瑞狱中坚守</h3>
+  </div>
+  <p>海瑞在狱中受尽折磨，但他坚贞不屈，拒绝屈打成招。他继续撰写奏折，揭露严嵩集团的罪行。嘉靖帝收到海瑞的奏折，对严嵩产生怀疑。胡宗宪秘密探望海瑞，鼓励他坚持正义。海瑞在狱中展现出卓越的才华，赢得了狱卒的尊重。同时，严嵩集团内部出现矛盾，一些官员开始对严嵩的行为产生不满。</p>
+  <div class="events"><span class="ev">海瑞狱中坚贞不屈</span><span class="ev">海瑞揭露严嵩罪行</span><span class="ev">嘉靖帝对严嵩产生怀疑</span><span class="ev">胡宗宪鼓励海瑞</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>海瑞狱中坚守</h3>
+  </div>
+  <p>海瑞在狱中受尽折磨，但坚持不屈，拒绝屈打成招。他继续撰写奏折，揭露严嵩集团的罪行。嘉靖帝收到海瑞的奏折，对严嵩产生怀疑。胡宗宪秘密探望海瑞，鼓励他坚持正义。海瑞在狱中展现出坚强意志，赢得了狱友们的敬佩。同时，严嵩为了稳固权力，开始对海瑞的奏折进行打压，试图掩盖其罪行。</p>
+  <div class="events"><span class="ev">海瑞狱中坚守正义</span><span class="ev">嘉靖帝对严嵩产生怀疑</span><span class="ev">严嵩打压海瑞奏折</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>严嵩施压</h3>
+  </div>
+  <p>严嵩为阻挠海瑞税制改革，暗中施压地方官员，要求他们抵制新税制。海瑞在地方巡查时，发现官员们阳奉阴违，心中忧虑。他决定回京向嘉靖帝汇报。</p>
+  <div class="events"><span class="ev">严嵩施压地方官员</span><span class="ev">海瑞发现官员抵制新税制</span><span class="ev">海瑞决定回京汇报</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>严嵩施压反遭反击</h3>
+  </div>
+  <p>严嵩为阻挠海瑞税制改革，暗中施压地方官员，海瑞在地方巡查时发现官员们阳奉阴违，回京向嘉靖帝汇报。嘉靖帝对严嵩产生怀疑，海瑞在朝堂上与严嵩展开辩论，严嵩辩不过海瑞，只得暂时退下。</p>
+  <div class="events"><span class="ev">严嵩施压地方官员</span><span class="ev">海瑞回京汇报</span><span class="ev">嘉靖帝对严嵩产生怀疑</span><span class="ev">海瑞与严嵩辩论</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>海瑞遭陷害</h3>
+  </div>
+  <p>严嵩指使手下陷害海瑞，诬陷他贪污。海瑞被召进京受审，面对诬陷，他毫无惧色，坚持自己的清白。徐阶暗中帮助海瑞，为他辩护。</p>
+  <div class="events"><span class="ev">严嵩陷害海瑞</span><span class="ev">海瑞被召进京受审</span><span class="ev">海瑞坚持清白</span><span class="ev">徐阶帮助海瑞辩护</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>海瑞受审</h3>
+  </div>
+  <p>海瑞在严嵩的陷害下被召进京受审，面对诬陷，他毫无惧色，坚持自己的清白。徐阶暗中帮助海瑞，为他辩护。嘉靖帝对严嵩的怀疑加深，海瑞在朝堂上与严嵩展开辩论，严嵩辩不过海瑞。</p>
+  <div class="events"><span class="ev">海瑞被召进京受审</span><span class="ev">徐阶暗中帮助海瑞</span><span class="ev">嘉靖帝怀疑严嵩</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>海瑞遭审</h3>
+  </div>
+  <p>海瑞因税制改革被严嵩陷害，被召进京受审。他坚持清白，徐阶暗中帮助辩护。嘉靖帝亲自审问，严嵩无法自圆其说，海瑞得以洗清冤屈。</p>
+  <div class="events"><span class="ev">海瑞受审</span><span class="ev">徐阶辩护</span><span class="ev">嘉靖帝审问</span><span class="ev">严嵩败露</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>海瑞洗冤出狱</h3>
+  </div>
+  <p>海瑞在严嵩的陷害下被召进京受审，他坚持清白，徐阶暗中帮助辩护。嘉靖帝亲自审问，严嵩无法自圆其说，海瑞得以洗清冤屈。海瑞出狱后，继续推行税制改革，得到嘉靖帝的支持，严嵩集团开始动摇。海瑞与徐阶商讨下一步行动计划，两人决心继续推进改革。</p>
+  <div class="events"><span class="ev">海瑞洗清冤屈</span><span class="ev">税制改革继续推进</span><span class="ev">海瑞与徐阶商讨下一步计划</span></div>
+</section>
+
+<section class="seg" id="seg31">
+  <div class="head">
+    <span class="no">第 31 段</span>
+    <span class="tm">第16集·上</span>
+    <h3>海瑞获赦归乡</h3>
+  </div>
+  <p>海瑞洗清冤屈后，嘉靖帝下旨将其赦免，海瑞返回家乡。途中，他目睹民间的疾苦，决心继续为百姓谋福祉。海瑞与徐阶商议，计划在地方推行税制改革，减轻百姓负担。严嵩得知后，暗中派人监视海瑞，企图阻止改革。海瑞虽身处困境，但仍坚定信念，继续为改革而努力。</p>
+  <div class="events"><span class="ev">海瑞获赦归乡</span><span class="ev">海瑞目睹民苦</span><span class="ev">海瑞与徐阶商议改革</span><span class="ev">严嵩派人监视海瑞</span></div>
+</section>
+
+<section class="seg" id="seg32">
+  <div class="head">
+    <span class="no">第 32 段</span>
+    <span class="tm">第16集·下</span>
+    <h3>海瑞归乡再出发</h3>
+  </div>
+  <p>海瑞归乡途中目睹民苦，决心减轻百姓负担。与徐阶商议地方税制改革，严嵩得知后心生忌惮。海瑞在家乡推行改革，初见成效，百姓生活改善。</p>
+  <div class="events"><span class="ev">海瑞归乡目睹民苦</span><span class="ev">与徐阶商议改革</span><span class="ev">严嵩心生忌惮</span><span class="ev">家乡改革初见成效</span></div>
+</section>
+
+<section class="seg" id="seg33">
+  <div class="head">
+    <span class="no">第 33 段</span>
+    <span class="tm">第17集·上</span>
+    <h3>海瑞推行新法受阻</h3>
+  </div>
+  <p>海瑞回到家乡后，开始推行新法，减轻百姓负担。然而，地方官员和豪绅纷纷反对，他们利用各种手段阻挠改革。海瑞坚持原则，与反对派展开斗争，但新法推行困难重重。同时，严嵩得知海瑞的改革行动，心生忌惮，暗中指使手下对海瑞进行打压。海瑞在困境中，依然坚定信念，继续为百姓谋福祉。</p>
+  <div class="events"><span class="ev">海瑞推行新法</span><span class="ev">地方官员反对</span><span class="ev">严嵩指使打压</span></div>
+</section>
+
+<section class="seg" id="seg34">
+  <div class="head">
+    <span class="no">第 34 段</span>
+    <span class="tm">第17集·下</span>
+    <h3>新法受阻再起冲突</h3>
+  </div>
+  <p>海瑞在家乡推行新法，遭地方官员和豪绅阻挠，他坚持原则与反对派斗争。严嵩暗中指使，地方官员以强硬手段打压新法，海瑞面临重重困难。他依靠徐阶支持，继续推行改革，试图改善民生的同时，也引发了新的权力冲突。</p>
+  <div class="events"><span class="ev">海瑞新法遭阻挠</span><span class="ev">严嵩暗中指使地方官员</span><span class="ev">海瑞坚持原则斗争</span><span class="ev">徐阶支持海瑞改革</span></div>
+</section>
+
+<section class="seg" id="seg35">
+  <div class="head">
+    <span class="no">第 35 段</span>
+    <span class="tm">第18集·上</span>
+    <h3>海瑞新法受阻再起冲突</h3>
+  </div>
+  <p>海瑞在家乡推行新法，地方官员和豪绅继续阻挠，海瑞与反对派展开激烈斗争。严嵩暗中指使，地方官员以强硬手段打压新法，海瑞面临重重困难。他依靠徐阶支持，继续推行改革，试图说服百姓接受新法。同时，沈一石帮助海瑞查账，揭露贪腐行为。</p>
+  <div class="events"><span class="ev">海瑞新法受阻</span><span class="ev">地方官员阻挠改革</span><span class="ev">海瑞与反对派斗争</span><span class="ev">沈一石揭露贪腐</span></div>
+</section>
+
+<section class="seg" id="seg36">
+  <div class="head">
+    <span class="no">第 36 段</span>
+    <span class="tm">第18集·下</span>
+    <h3>新法困境</h3>
+  </div>
+  <p>海瑞在家乡推行新法受阻，地方官员与豪绅勾结，以强硬手段打压新法，海瑞依靠徐阶支持，坚持改革；同时，严嵩暗中操纵，加剧了改革的困难。海瑞在困境中寻求突破，试图找到新的改革路径。</p>
+  <div class="events"><span class="ev">海瑞新法受阻</span><span class="ev">地方官员打压新法</span><span class="ev">严嵩操纵政局</span></div>
+</section>
+
+<section class="seg" id="seg37">
+  <div class="head">
+    <span class="no">第 37 段</span>
+    <span class="tm">第19集·上</span>
+    <h3>新法受阻再起冲突</h3>
+  </div>
+  <p>海瑞在家乡推行新法，遭地方官员和豪绅阻挠，他坚持原则与反对派斗争。严嵩暗中指使，地方官员以强硬手段打压新法，海瑞面临重重困难。他依靠徐阶支持，继续推行改革，试图找到突破点。海瑞与反对派展开激烈辩论，试图说服他们理解新法的必要性。同时，海瑞秘密与沈一石合作，查账揭露贪腐，以增强改革的基础。</p>
+  <div class="events"><span class="ev">海瑞与反对派辩论新法必要性</span><span class="ev">海瑞与沈一石合作查账揭露贪腐</span><span class="ev">海瑞面临地方官员和豪绅的阻挠</span></div>
+</section>
+
+<section class="seg" id="seg38">
+  <div class="head">
+    <span class="no">第 38 段</span>
+    <span class="tm">第19集·下</span>
+    <h3>海瑞新法再受阻</h3>
+  </div>
+  <p>海瑞在家乡推行新法受阻，地方官员与豪绅勾结，以强硬手段打压新法，海瑞面临重重困难。他依靠徐阶支持，坚持改革；严嵩暗中操纵，加剧了改革的困难。海瑞在困境中寻求突破，试图找到解决之道。地方官员阻挠新法推行，海瑞坚持原则，与反对派斗争，徐阶暗中支持。海瑞寻求突破，试图找到解决之道。</p>
+  <div class="events"><span class="ev">海瑞新法受阻</span><span class="ev">地方官员阻挠</span><span class="ev">海瑞坚持原则</span></div>
+</section>
+
+<section class="seg" id="seg39">
+  <div class="head">
+    <span class="no">第 39 段</span>
+    <span class="tm">第20集·上</span>
+    <h3>海瑞受命巡视</h3>
+  </div>
+  <p>海瑞受命巡视江南，调查地方官员腐败问题。他深入民间，发现诸多弊端，如赋税过重、官员贪污。海瑞上疏直言，请求嘉靖帝整顿朝纲。严嵩得知后，暗中指使地方官员阻挠海瑞调查。海瑞不畏强权，坚持调查，最终揭露了严嵩的腐败行为。</p>
+  <div class="events"><span class="ev">海瑞巡视江南</span><span class="ev">海瑞上疏直言</span><span class="ev">严嵩指使阻挠</span><span class="ev">海瑞揭露严嵩腐败</span></div>
+</section>
+
+<section class="seg" id="seg40">
+  <div class="head">
+    <span class="no">第 40 段</span>
+    <span class="tm">第20集·下</span>
+    <h3>海瑞抗倭立功</h3>
+  </div>
+  <p>海瑞巡视江南，发现地方官员腐败，上疏请求整顿。严嵩暗中指使阻挠。海瑞在抗倭中展现出卓越才能，获得嘉靖帝赏识。严嵩集团内部出现分裂。</p>
+  <div class="events"><span class="ev">海瑞上疏请求整顿朝纲</span><span class="ev">严嵩指使地方官员阻挠海瑞</span><span class="ev">海瑞抗倭立功获得赏识</span><span class="ev">严嵩集团内部分裂</span></div>
+</section>
+
+<section class="seg" id="seg41">
+  <div class="head">
+    <span class="no">第 41 段</span>
+    <span class="tm">第21集·上</span>
+    <h3>抗倭再起</h3>
+  </div>
+  <p>海瑞在抗倭战争中屡建奇功，但倭寇并未完全退却。胡宗宪请求增兵，海瑞亲自前往前线，与倭寇展开激战，成功击退倭寇，巩固了抗倭成果。同时，海瑞在朝中推动改革，与严嵩集团展开激烈斗争。嘉靖帝对海瑞的才能表示赞赏，严嵩集团内部矛盾加剧。</p>
+  <div class="events"><span class="ev">海瑞击退倭寇</span><span class="ev">海瑞推动改革</span><span class="ev">严嵩集团矛盾加剧</span></div>
+</section>
+
+<section class="seg" id="seg42">
+  <div class="head">
+    <span class="no">第 42 段</span>
+    <span class="tm">第21集·下</span>
+    <h3>海瑞智退倭寇</h3>
+  </div>
+  <p>海瑞亲自率军前线，与倭寇激战，凭借智谋和勇气成功击退倭寇。同时，海瑞在朝中推动改革，与严嵩集团展开激烈斗争。嘉靖帝对海瑞的才能表示赞赏，严嵩集团内部出现动摇。海瑞在抗倭胜利后，向嘉靖帝上疏，请求整顿朝纲，严嵩暗中指使的阻挠行动失败。</p>
+  <div class="events"><span class="ev">海瑞率军击退倭寇</span><span class="ev">海瑞推动朝中改革</span><span class="ev">嘉靖帝赞赏海瑞才能</span><span class="ev">严嵩集团内部动摇</span></div>
+</section>
+
+<section class="seg" id="seg43">
+  <div class="head">
+    <span class="no">第 43 段</span>
+    <span class="tm">第22集·上</span>
+    <h3>海瑞整顿江南</h3>
+  </div>
+  <p>海瑞巡视江南，整顿地方官员腐败，严嵩暗中阻挠。海瑞坚持改革，与严嵩集团展开激烈斗争。嘉靖帝对海瑞的才能表示赞赏，严嵩集团内部出现动摇。海瑞成功整顿江南，获得民心，为抗倭战争打下基础。</p>
+  <div class="events"><span class="ev">海瑞整顿江南腐败</span><span class="ev">海瑞与严嵩集团斗争</span><span class="ev">嘉靖帝赞赏海瑞才能</span><span class="ev">海瑞成功整顿江南</span></div>
+</section>
+
+<section class="seg" id="seg44">
+  <div class="head">
+    <span class="no">第 44 段</span>
+    <span class="tm">第22集·下</span>
+    <h3>查账风波平息</h3>
+  </div>
+  <p>海瑞查账揭露沈一石贪污，沈一石勾结严嵩陷害海瑞，海瑞机智应对，揭露沈一石罪行，沈一石被逮捕，海瑞地位更加稳固。同时，海瑞在朝中推动改革，与严嵩集团斗争愈发激烈。嘉靖帝对海瑞产生怀疑，严嵩集团内部出现分裂。海瑞在江南巡视时，发现地方官员腐败，上疏直言请求整顿朝纲，严嵩指使地方官员阻挠海瑞调查，但海瑞深入民间，揭露官员贪污，严嵩集团内部矛盾加剧。</p>
+  <div class="events"><span class="ev">海瑞查账揭露沈一石贪污</span><span class="ev">海瑞机智应对沈一石陷害</span><span class="ev">沈一石被逮捕</span><span class="ev">海瑞地位稳固</span></div>
+</section>
+
+<section class="seg" id="seg45">
+  <div class="head">
+    <span class="no">第 45 段</span>
+    <span class="tm">第23集·上</span>
+    <h3>海瑞再献良策</h3>
+  </div>
+  <p>海瑞在朝会上再次提出改革税制，强调减轻百姓负担。严嵩虽反对，但嘉靖帝对海瑞的建议表示赞同，并下令实施。沈一石利用其江湖关系，帮助海瑞在地方推行新法。</p>
+  <div class="events"><span class="ev">海瑞再提税制改革</span><span class="ev">嘉靖帝下令实施</span><span class="ev">沈一石协助推行</span></div>
+</section>
+
+<section class="seg" id="seg46">
+  <div class="head">
+    <span class="no">第 46 段</span>
+    <span class="tm">第23集·下</span>
+    <h3>新法推行受阻</h3>
+  </div>
+  <p>海瑞新法在地方推行遭遇阻碍，沈一石利用关系阻挠，海瑞巧妙应对，继续推进改革。嘉靖帝对海瑞的坚持表示赞赏，严嵩集团内部矛盾加剧。沈一石因贪污被逮捕，海瑞地位更加稳固。</p>
+  <div class="events"><span class="ev">海瑞新法受阻</span><span class="ev">沈一石被捕</span><span class="ev">海瑞地位稳固</span></div>
+</section>
+
+<section class="seg" id="seg47">
+  <div class="head">
+    <span class="no">第 47 段</span>
+    <span class="tm">第24集·上</span>
+    <h3>海瑞调查真相</h3>
+  </div>
+  <p>海瑞抵达地方，发现新法实施困难重重，严嵩势力渗透至基层。他不顾危险，深入民间了解情况，并揭露严嵩集团贪污腐败的事实。胡宗宪得知海瑞的到来，心生警惕。</p>
+  <div class="events"><span class="ev">海瑞调查新法实施情况</span><span class="ev">揭露严嵩贪污腐败</span><span class="ev">胡宗宪心生警惕</span></div>
+</section>
+
+<section class="seg" id="seg48">
+  <div class="head">
+    <span class="no">第 48 段</span>
+    <span class="tm">第24集·下</span>
+    <h3>严嵩集团内斗</h3>
+  </div>
+  <p>海瑞的揭露引发严嵩集团内部矛盾加剧，严嵩长子严世蕃因贪腐被查，严嵩地位岌岌可危。海瑞与胡宗宪联手，逐步削弱严嵩势力。同时，嘉靖帝对严嵩产生疑虑，开始重用海瑞。</p>
+  <div class="events"><span class="ev">严嵩集团内斗加剧</span><span class="ev">严世蕃被查</span><span class="ev">海瑞与胡宗宪削弱严嵩势力</span><span class="ev">嘉靖帝重用海瑞</span></div>
+</section>
+
+<section class="seg" id="seg49">
+  <div class="head">
+    <span class="no">第 49 段</span>
+    <span class="tm">第25集·上</span>
+    <h3>严嵩应对策略</h3>
+  </div>
+  <p>海瑞继续推进新法，严嵩策划反击。严嵩利用嘉靖帝的疑虑，诬陷海瑞结党营私。海瑞面对诬陷，坚持己见。胡宗宪暗中支持海瑞，两人联手应对严嵩。嘉靖帝对海瑞的忠诚产生怀疑，但海瑞的坚持和胡宗宪的助力让他暂时安全。</p>
+  <div class="events"><span class="ev">严嵩策划反击</span><span class="ev">海瑞坚持己见</span><span class="ev">胡宗宪暗中支持</span><span class="ev">嘉靖帝疑虑海瑞</span></div>
+</section>
+
+<section class="seg" id="seg50">
+  <div class="head">
+    <span class="no">第 50 段</span>
+    <span class="tm">第25集·下</span>
+    <h3>严嵩反击</h3>
+  </div>
+  <p>海瑞坚持推行新法，严嵩策划反击，诬陷海瑞结党营私。嘉靖帝对海瑞忠诚产生怀疑，海瑞与胡宗宪联手应对。严嵩利用嘉靖帝的疑虑，诬陷海瑞，海瑞坚持己见。胡宗宪暗中支持海瑞，两人联手应对严嵩。</p>
+  <div class="events"><span class="ev">海瑞坚持新法”，“严嵩诬陷海瑞”，“嘉靖帝疑虑海瑞”，“胡宗</span></div>
+</section>
+
+<section class="seg" id="seg51">
+  <div class="head">
+    <span class="no">第 51 段</span>
+    <span class="tm">第26集·上</span>
+    <h3>海瑞抗辩</h3>
+  </div>
+  <p>海瑞在朝堂上与严嵩对峙，严嵩诬陷海瑞结党营私，海瑞据理力争，揭露严嵩贪腐。嘉靖帝对海瑞忠诚产生怀疑，但海瑞坚持己见，胡宗宪暗中提供证据支持。</p>
+  <div class="events"><span class="ev">海瑞抗辩严嵩诬陷</span><span class="ev">嘉靖帝怀疑海瑞</span><span class="ev">胡宗宪暗中支持</span></div>
+</section>
+
+<section class="seg" id="seg52">
+  <div class="head">
+    <span class="no">第 52 段</span>
+    <span class="tm">第26集·下</span>
+    <h3>海瑞挺身而出</h3>
+  </div>
+  <p>海瑞在朝堂上挺身而出，面对严嵩的诬陷，他据理力争，揭露严嵩贪腐。嘉靖帝虽对海瑞忠诚产生怀疑，但海瑞坚持己见，胡宗宪暗中提供证据支持。严嵩见计不成，暗中指使爪牙陷害海瑞，海瑞巧妙应对，成功化解危机。</p>
+  <div class="events"><span class="ev">海瑞朝堂抗辩”，“揭露严嵩贪腐”，“胡宗宪暗中支持”，“化解</span></div>
+</section>
+
+<section class="seg" id="seg53">
+  <div class="head">
+    <span class="no">第 53 段</span>
+    <span class="tm">第27集·上</span>
+    <h3>严嵩暗施计谋</h3>
+  </div>
+  <p>严嵩见海瑞抗辩无效，暗中指使爪牙陷害。他利用嘉靖帝的疑虑，诬陷海瑞结党营私，海瑞与胡宗宪联手应对。严嵩策划在嘉靖帝面前栽赃海瑞，海瑞坚持己见，胡宗宪暗中提供证据支持。</p>
+  <div class="events"><span class="ev">严嵩指使爪牙陷害海瑞</span><span class="ev">海瑞与胡宗宪联手应对</span><span class="ev">严嵩在嘉靖帝面前栽赃海瑞</span></div>
+</section>
+
+<section class="seg" id="seg54">
+  <div class="head">
+    <span class="no">第 54 段</span>
+    <span class="tm">第27集·下</span>
+    <h3>严嵩陷害海瑞</h3>
+  </div>
+  <p>严嵩见海瑞抗辩无效，暗中指使爪牙陷害。他利用嘉靖帝的疑虑，诬陷海瑞结党营私，海瑞与胡宗宪联手应对。严嵩策划在嘉靖帝面前栽赃海瑞，海瑞坚持己见，胡宗宪暗中提供证据支持。嘉靖帝对海瑞忠诚产生怀疑，海瑞据理力争，揭露严嵩贪腐。</p>
+  <div class="events"><span class="ev">严嵩陷害海瑞</span><span class="ev">海瑞据理力争</span><span class="ev">胡宗宪提供证据</span></div>
+</section>
+
+<section class="seg" id="seg55">
+  <div class="head">
+    <span class="no">第 55 段</span>
+    <span class="tm">第28集·上</span>
+    <h3>严嵩密谋陷害海瑞</h3>
+  </div>
+  <p>海瑞在朝堂上力主改革税制，严嵩集团内部矛盾激化。严嵩密谋陷害海瑞，指使严世蕃诬陷海瑞贪污。海瑞得知后，与徐阶商议对策。胡宗宪暗中调查严世蕃贪腐，为海瑞提供证据。嘉靖帝对海瑞支持态度坚定，严嵩地位动摇。海瑞税制改革得到朝廷支持，严嵩集团内部矛盾加剧。</p>
+  <div class="events"><span class="ev">严嵩陷害海瑞</span><span class="ev">海瑞与徐阶商议对策</span><span class="ev">胡宗宪调查严世蕃贪腐</span></div>
+</section>
+
+<section class="seg" id="seg56">
+  <div class="head">
+    <span class="no">第 56 段</span>
+    <span class="tm">第28集·下</span>
+    <h3>严嵩集团内部矛盾升级</h3>
+  </div>
+  <p>严嵩集团内部矛盾激化，严世蕃贪污证据被胡宗宪找到，海瑞税制改革得到更多支持。嘉靖帝对海瑞态度坚定，严嵩地位动摇。海瑞与徐阶商议对策，准备应对严嵩的进一步陷害。胡宗宪提供证据，严世蕃贪污行为被揭露。</p>
+  <div class="events"><span class="ev">严嵩集团内部矛盾激化</span><span class="ev">海瑞税制改革得到更多支持</span><span class="ev">严世蕃贪污证据被找到</span><span class="ev">严嵩地位动摇</span></div>
+</section>
+
+<section class="seg" id="seg57">
+  <div class="head">
+    <span class="no">第 57 段</span>
+    <span class="tm">第29集·上</span>
+    <h3>严嵩集团内斗加剧</h3>
+  </div>
+  <p>严嵩集团内部矛盾加剧，严世蕃贪污案证据确凿，胡宗宪上报嘉靖帝。海瑞与徐阶商议应对策略，准备揭露严嵩罪行。嘉靖帝对海瑞态度坚定，下令彻查严嵩集团。</p>
+  <div class="events"><span class="ev">严世蕃贪污案证据确凿</span><span class="ev">海瑞与徐阶商议对策</span><span class="ev">嘉靖帝下令彻查严嵩集团</span></div>
+</section>
+
+<section class="seg" id="seg58">
+  <div class="head">
+    <span class="no">第 58 段</span>
+    <span class="tm">第29集·下</span>
+    <h3>严嵩覆灭</h3>
+  </div>
+  <p>嘉靖帝下令彻查严嵩集团，海瑞与徐阶制定策略，揭露严嵩罪行。胡宗宪提供证据，严世蕃贪污案大白于天下。严嵩地位动摇，海瑞税制改革得到更多支持。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">海瑞与徐阶制定策略</span><span class="ev">严世蕃贪污案大白于天下</span></div>
+</section>
+
+<section class="seg" id="seg59">
+  <div class="head">
+    <span class="no">第 59 段</span>
+    <span class="tm">第30集·上</span>
+    <h3>严嵩集团覆灭真相大白</h3>
+  </div>
+  <p>嘉靖帝下令彻查严嵩集团，海瑞与徐阶制定策略，揭露严嵩罪行。胡宗宪提供证据，严世蕃贪污案大白于天下。严嵩地位动摇，海瑞税制改革得到更多支持。徐阶巧妙利用嘉靖帝对严嵩的疑虑，提议严嵩退位，嘉靖帝同意。严嵩被迫辞官，其党羽纷纷落马，海瑞税制改革得以顺利进行。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">海瑞与徐阶制定策略揭露严嵩罪行</span><span class="ev">严世蕃贪污案大白于天下</span><span class="ev">严嵩被迫辞官，党羽落马</span></div>
+</section>
+
+<section class="seg" id="seg60">
+  <div class="head">
+    <span class="no">第 60 段</span>
+    <span class="tm">第30集·下</span>
+    <h3>严嵩集团覆灭真相大白</h3>
+  </div>
+  <p>嘉靖帝下令彻查严嵩集团，海瑞与徐阶制定策略，揭露严嵩罪行。胡宗宪提供证据，严世蕃贪污案大白于天下。严嵩地位动摇，海瑞税制改革得到更多支持。徐阶巧妙利用嘉靖帝对严嵩的疑虑，促使嘉靖帝下令严查，最终导致严嵩集团覆灭。海瑞税制改革得到更多支持，抗倭战争取得阶段性胜利。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">海瑞与徐阶制定策略揭露严嵩罪行</span><span class="ev">严世蕃贪污案大白于天下</span><span class="ev">严嵩集团覆灭</span></div>
+</section>
+
+<section class="seg" id="seg61">
+  <div class="head">
+    <span class="no">第 61 段</span>
+    <span class="tm">第31集·上</span>
+    <h3>严嵩覆灭后续</h3>
+  </div>
+  <p>嘉靖帝继续彻查严嵩集团，海瑞与徐阶制定策略，揭露更多罪行。胡宗宪提供新证据，严嵩家族成员纷纷落马。海瑞税制改革得到更多支持，朝局趋于稳定。</p>
+  <div class="events"><span class="ev">嘉靖帝彻查严嵩集团</span><span class="ev">海瑞徐阶制定策略</span><span class="ev">胡宗宪提供新证据</span></div>
+</section>
+
+<section class="seg" id="seg62">
+  <div class="head">
+    <span class="no">第 62 段</span>
+    <span class="tm">第31集·下</span>
+    <h3>严嵩集团覆灭</h3>
+  </div>
+  <p>嘉靖帝下令彻查严嵩集团，海瑞与徐阶制定策略，揭露严嵩罪行。胡宗宪提供证据，严世蕃贪污案大白于天下。严嵩地位动摇，海瑞税制改革得到更多支持。徐阶巧妙利用嘉靖帝对严嵩的疑心，进一步削弱严嵩势力。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">海瑞与徐阶制定策略揭露严嵩罪行</span><span class="ev">严世蕃贪污案大白于天下</span></div>
+</section>
+
+<section class="seg" id="seg63">
+  <div class="head">
+    <span class="no">第 63 段</span>
+    <span class="tm">第32集·上</span>
+    <h3>严嵩覆灭真相大白</h3>
+  </div>
+  <p>嘉靖帝下令彻查严嵩集团，海瑞与徐阶制定策略，揭露严嵩罪行。胡宗宪提供证据，严世蕃贪污案大白于天下。严嵩地位动摇，海瑞税制改革得到更多支持。徐阶巧妙利用嘉靖帝对严嵩的疑心，逐步削弱严嵩势力。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">海瑞与徐阶制定策略揭露严嵩罪行</span><span class="ev">胡宗宪提供证据严世蕃贪污案大白于天下</span><span class="ev">严嵩地位动摇海瑞税制改革得到支持</span></div>
+</section>
+
+<section class="seg" id="seg64">
+  <div class="head">
+    <span class="no">第 64 段</span>
+    <span class="tm">第32集·下</span>
+    <h3>严嵩集团覆灭终章</h3>
+  </div>
+  <p>嘉靖帝下令严查严嵩集团，海瑞与徐阶制定策略，揭露更多罪行。胡宗宪提供新证据，严世蕃贪污案大白于天下。严嵩地位动摇，海瑞税制改革得到更多支持。徐阶巧妙利用嘉靖帝对严嵩的疑心，逐步削弱严嵩势力。最终，严嵩被罢官，其家族成员纷纷落马，海瑞税制改革得以继续推进。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">海瑞与徐阶制定策略揭露罪行</span><span class="ev">严世蕃贪污案大白于天下</span><span class="ev">严嵩被罢官，家族成员落马</span></div>
+</section>
+
+<section class="seg" id="seg65">
+  <div class="head">
+    <span class="no">第 65 段</span>
+    <span class="tm">第33集·上</span>
+    <h3>严嵩集团动摇加剧</h3>
+  </div>
+  <p>嘉靖帝下令严查严嵩集团，海瑞与徐阶继续揭露罪行。严世蕃贪污案证据确凿，严嵩地位进一步动摇。海瑞税制改革得到更多朝臣支持，改革力度加大。胡宗宪提供新证据，严世蕃罪行大白于天下。徐阶巧妙利用嘉靖帝对严嵩的疑心，推动改革进程。</p>
+  <div class="events"><span class="ev">嘉靖帝下令彻查严嵩集团</span><span class="ev">海瑞与徐阶继续揭露罪行</span><span class="ev">严世蕃贪污案证据确凿</span><span class="ev">改革力度加大</span></div>
+</section>
+
+<section class="seg" id="seg66">
+  <div class="head">
+    <span class="no">第 66 段</span>
+    <span class="tm">第33集·下</span>
+    <h3>严嵩被削权</h3>
+  </div>
+  <p>嘉靖帝下令削去严嵩的官职，严嵩集团势力受到重创。海瑞税制改革得到更多支持，胡宗宪继续提供证据。严世蕃被逮捕，严嵩集团内部恐慌。徐阶巧妙利用嘉靖帝对严嵩的不满，巩固了自己在朝中的地位。</p>
+  <div class="events"><span class="ev">嘉靖帝削去严嵩官职</span><span class="ev">海瑞税制改革得支持</span><span class="ev">严世蕃被捕</span><span class="ev">严嵩集团内部恐慌</span></div>
+</section>
+
+<section class="seg" id="seg67">
+  <div class="head">
+    <span class="no">第 67 段</span>
+    <span class="tm">第34集·上</span>
+    <h3>严嵩伏法之后</h3>
+  </div>
+  <p>严嵩伏法后，海瑞继续推进税制改革。嘉靖帝下令严查严嵩余党，朝中势力动荡。海瑞在朝堂上揭露余党罪行，嘉靖帝采纳其建议，开始整顿朝纲。沈一石利用江湖关系，为海瑞查账提供线索。同时，胡宗宪在抗倭战场取得胜利，海瑞税制改革取得重大突破。</p>
+  <div class="events"><span class="ev">严嵩余党被查</span><span class="ev">海瑞整顿朝纲</span><span class="ev">沈一石提供线索</span><span class="ev">胡宗宪抗倭胜利</span></div>
+</section>
+
+<section class="seg" id="seg68">
+  <div class="head">
+    <span class="no">第 68 段</span>
+    <span class="tm">第34集·下</span>
+    <h3>整顿朝纲</h3>
+  </div>
+  <p>嘉靖帝采纳海瑞建议，整顿朝纲。沈一石利用江湖关系协助查账，揭露严嵩余党罪行。海瑞税制改革继续推进，朝中势力动荡。海瑞与嘉靖帝关系更加密切，共同应对改革挑战。</p>
+  <div class="events"><span class="ev">嘉靖帝采纳海瑞建议</span><span class="ev">沈一石协助查账</span><span class="ev">揭露严嵩余党罪行</span></div>
+</section>
+
+<section class="seg" id="seg69">
+  <div class="head">
+    <span class="no">第 69 段</span>
+    <span class="tm">第35集·上</span>
+    <h3>海瑞进谏嘉靖帝</h3>
+  </div>
+  <p>海瑞向嘉靖帝进谏，请求加强边防，抵御倭寇侵扰。嘉靖帝采纳海瑞建议，下令加强沿海防御。同时，海瑞与张居正密谋，准备推行新的税制改革方案。沈一石提供关键情报，揭露严嵩余党勾结倭寇的罪行。</p>
+  <div class="events"><span class="ev">海瑞进谏加强边防</span><span class="ev">嘉靖帝采纳海瑞建议</span><span class="ev">海瑞与张居正密谋税制改革</span><span class="ev">沈一石揭露严嵩余党罪行</span></div>
+</section>
+
+<section class="seg" id="seg70">
+  <div class="head">
+    <span class="no">第 70 段</span>
+    <span class="tm">第35集·下</span>
+    <h3>海瑞进言边防</h3>
+  </div>
+  <p>海瑞向嘉靖帝进言，强调加强边防抵御倭寇的重要性。嘉靖帝采纳建议，下令加强沿海防御。海瑞与张居正密谋推行新税制改革方案。沈一石提供关键情报，揭露严嵩余党罪行。朝中势力动荡，海瑞税制改革继续推进。</p>
+  <div class="events"><span class="ev">海瑞进言边防</span><span class="ev">嘉靖帝加强沿海防御</span><span class="ev">海瑞与张居正密谋税制改革</span><span class="ev">沈一石揭露严嵩余党</span></div>
+</section>
+
+<section class="seg" id="seg71">
+  <div class="head">
+    <span class="no">第 71 段</span>
+    <span class="tm">第36集·上</span>
+    <h3>密谋抗倭</h3>
+  </div>
+  <p>海瑞与张居正密谋抗倭策略，决定派遣胡宗宪率军出征。沈一石提供倭寇情报，海瑞上奏嘉靖帝，请求增兵支援。嘉靖帝批准，并亲自召见海瑞，对其抗倭决心表示赞赏。同时，海瑞与严嵩展开权力斗争，严嵩试图阻挠抗倭行动，但海瑞坚持己见。</p>
+  <div class="events"><span class="ev">海瑞密谋抗倭策略</span><span class="ev">沈一石提供倭寇情报</span><span class="ev">海瑞上奏嘉靖帝增兵</span><span class="ev">嘉靖帝批准抗倭行动</span></div>
+</section>
+
+<section class="seg" id="seg72">
+  <div class="head">
+    <span class="no">第 72 段</span>
+    <span class="tm">第36集·下</span>
+    <h3>改革推进</h3>
+  </div>
+  <p>海瑞在新的职位上，积极推进税制改革，得到朝中大臣的支持。然而，改革过程中也遇到了新的阻力，海瑞不得不更加谨慎。同时，抗倭战争取得胜利，大明帝国迎来一段相对和平的时期。</p>
+  <div class="events"><span class="ev">税制改革推进</span><span class="ev">改革遇到阻力</span><span class="ev">抗倭战争胜利</span></div>
+</section>
+
+<section class="seg" id="seg73">
+  <div class="head">
+    <span class="no">第 73 段</span>
+    <span class="tm">第37集·上</span>
+    <h3>抗倭策略定夺</h3>
+  </div>
+  <p>海瑞与张居正商定抗倭策略，决定派遣胡宗宪率军出征。沈一石提供倭寇情报，海瑞上奏嘉靖帝，请求增兵支援。嘉靖帝批准，并亲自召见海瑞，对其抗倭决心表示赞赏。同时，海瑞在朝中与严嵩集团展开激烈辩论，力主加强边防。沈一石揭露严嵩余党罪行，为抗倭提供有力支持。</p>
+  <div class="events"><span class="ev">海瑞上奏抗倭策略</span><span class="ev">嘉靖帝批准增兵</span><span class="ev">海瑞与严嵩辩论边防</span><span class="ev">沈一石揭露严嵩余党</span></div>
+</section>
+
+<section class="seg" id="seg74">
+  <div class="head">
+    <span class="no">第 74 段</span>
+    <span class="tm">第37集·下</span>
+    <h3>海瑞税制改革受阻</h3>
+  </div>
+  <p>海瑞在推行税制改革时，遭到严嵩集团的强烈反对。严嵩利用嘉靖帝的疑心，陷害海瑞，导致海瑞的改革计划受阻。同时，海瑞在抗倭战争中表现出色，赢得了朝中大臣的赞赏，但改革和战争的双重压力使海瑞身心俱疲。</p>
+  <div class="events"><span class="ev">海瑞税制改革受阻</span><span class="ev">严嵩陷害海瑞</span><span class="ev">海瑞在抗倭战争中表现出色</span></div>
+</section>
+
+<section class="seg" id="seg75">
+  <div class="head">
+    <span class="no">第 75 段</span>
+    <span class="tm">第38集·上</span>
+    <h3>海瑞税制受阻</h3>
+  </div>
+  <p>海瑞在推行税制改革时，遭到严嵩集团的强烈反对。严嵩利用嘉靖帝的疑心，陷害海瑞，导致海瑞的改革计划受阻。同时，海瑞在抗倭战争中表现出色，赢得了朝中大臣的赞赏，但改革成果受到严重影响。沈一石提供倭寇情报，海瑞上奏嘉靖帝，请求增兵支援。嘉靖帝批准，并亲自召见海瑞，对其抗倭决心表示赞赏。严嵩集团内部出现分裂，徐阶暗中支持海瑞。</p>
+  <div class="events"><span class="ev">海瑞税制改革受阻</span><span class="ev">严嵩陷害海瑞</span><span class="ev">海瑞抗倭受赞赏</span><span class="ev">嘉靖帝增兵支援</span></div>
+</section>
+
+<section class="seg" id="seg76">
+  <div class="head">
+    <span class="no">第 76 段</span>
+    <span class="tm">第38集·下</span>
+    <h3>海瑞税制受阻再遇挑战</h3>
+  </div>
+  <p>海瑞税制改革在推行过程中，遭到严嵩集团的阻挠加剧。严嵩利用嘉靖帝的疑心，陷害海瑞，导致改革计划受阻。海瑞在抗倭战争中表现出色，赢得朝中大臣赞赏，但改革受阻，他决定亲自向嘉靖帝陈情，寻求支持。同时，胡宗宪率军出征抗倭，沈一石提供重要情报，形势逐渐明朗。</p>
+  <div class="events"><span class="ev">海瑞税制改革受阻</span><span class="ev">海瑞向嘉靖帝陈情寻求支持</span><span class="ev">胡宗宪率军出征抗倭</span><span class="ev">沈一石提供情报</span></div>
+</section>
+
+<section class="seg" id="seg77">
+  <div class="head">
+    <span class="no">第 77 段</span>
+    <span class="tm">第39集·上</span>
+    <h3>海瑞直言进谏</h3>
+  </div>
+  <p>海瑞在朝堂上直言进谏，揭露严嵩贪污腐败的罪行，引起嘉靖帝的重视。嘉靖帝下令严查严嵩集团，海瑞趁机推动税制改革。同时，海瑞与胡宗宪商讨抗倭策略，决定加强沿海防御。</p>
+  <div class="events"><span class="ev">海瑞直言进谏严嵩贪污</span><span class="ev">嘉靖帝下令严查严嵩集团</span><span class="ev">海瑞推动税制改革</span><span class="ev">海瑞与胡宗宪商讨抗倭策略</span></div>
+</section>
+
+<section class="seg" id="seg78">
+  <div class="head">
+    <span class="no">第 78 段</span>
+    <span class="tm">第39集·下</span>
+    <h3>嘉靖帝下令严查严嵩集团</h3>
+  </div>
+  <p>嘉靖帝下令严查严嵩集团贪污腐败，海瑞趁机推动税制改革。海瑞与胡宗宪商讨抗倭策略，决定加强沿海防御。严嵩集团内部出现动摇，杨继盛暗中协助海瑞。沈一石利用江湖关系，协助海瑞查账。</p>
+  <div class="events"><span class="ev">嘉靖帝下令严查严嵩集团</span><span class="ev">海瑞推动税制改革</span><span class="ev">海瑞与胡宗宪商讨抗倭策略</span><span class="ev">严嵩集团内部动摇</span></div>
+</section>
+
+<section class="seg" id="seg79">
+  <div class="head">
+    <span class="no">第 79 段</span>
+    <span class="tm">第40集·上</span>
+    <h3>嘉靖帝信任加深</h3>
+  </div>
+  <p>嘉靖帝对海瑞的信任加深，开始怀疑严嵩。海瑞趁机推动税制改革，严嵩集团内部出现动摇。杨继盛暗中协助海瑞，沈一石利用江湖关系，为海瑞提供情报。</p>
+  <div class="events"><span class="ev">嘉靖帝怀疑严嵩</span><span class="ev">海瑞推动税制改革</span><span class="ev">严嵩集团内部动摇</span><span class="ev">杨继盛协助海瑞</span></div>
+</section>
+
+<section class="seg" id="seg80">
+  <div class="head">
+    <span class="no">第 80 段</span>
+    <span class="tm">第40集·下</span>
+    <h3>严嵩集团内部动荡</h3>
+  </div>
+  <p>嘉靖帝对严嵩的信任动摇，严嵩集团内部出现分裂。严嵩之子严世蕃试图拉拢海瑞，但被海瑞拒绝。徐阶暗中与海瑞合作，共同对抗严嵩。沈一石提供关键情报，揭露严嵩贪污证据。</p>
+  <div class="events"><span class="ev">嘉靖帝怀疑严嵩</span><span class="ev">严世蕃拉拢海瑞失败</span><span class="ev">徐阶与海瑞合作</span><span class="ev">沈一石提供情报</span></div>
+</section>
+
+<section class="seg" id="seg81">
+  <div class="head">
+    <span class="no">第 81 段</span>
+    <span class="tm">第41集·上</span>
+    <h3>严嵩集团内部瓦解</h3>
+  </div>
+  <p>嘉靖帝对严嵩的信任动摇，严嵩集团内部动荡加剧。严世蕃试图拉拢海瑞，反遭拒绝。徐阶与海瑞合作，共同对抗严嵩。沈一石提供的情报揭露严嵩贪污证据，使严嵩集团内部矛盾激化。</p>
+  <div class="events"><span class="ev">严嵩集团内部动荡</span><span class="ev">严世蕃拉拢海瑞失败</span><span class="ev">徐阶与海瑞合作</span><span class="ev">沈一石提供情报</span></div>
+</section>
+
+<section class="seg" id="seg82">
+  <div class="head">
+    <span class="no">第 82 段</span>
+    <span class="tm">第41集·下</span>
+    <h3>严嵩失势</h3>
+  </div>
+  <p>嘉靖帝开始对严嵩的贪污行为产生怀疑，严嵩集团内部矛盾加剧。海瑞在徐阶的协助下，揭露严嵩贪污证据，严嵩集团势力动摇。沈一石提供的情报成为关键，严嵩被迫辞去相位，海瑞税制改革进一步推进。</p>
+  <div class="events"><span class="ev">嘉靖帝怀疑严嵩贪污</span><span class="ev">海瑞揭露严嵩证据</span><span class="ev">严嵩被迫辞去相位</span></div>
+</section>
+
+<section class="seg" id="seg83">
+  <div class="head">
+    <span class="no">第 83 段</span>
+    <span class="tm">第42集·上</span>
+    <h3>严嵩辞相风波</h3>
+  </div>
+  <p>嘉靖帝对严嵩贪污行为产生怀疑，海瑞在徐阶协助下揭露严嵩贪污证据。沈一石提供的情报成为关键，严嵩被迫辞去相位，海瑞税制改革取得重要进展。严世蕃试图拉拢海瑞失败，徐阶与海瑞合作对抗严嵩。</p>
+  <div class="events"><span class="ev">严嵩被迫辞相</span><span class="ev">海瑞税制改革进展</span><span class="ev">严世蕃拉拢海瑞失败</span></div>
+</section>
+
+<section class="seg" id="seg84">
+  <div class="head">
+    <span class="no">第 84 段</span>
+    <span class="tm">第42集·下</span>
+    <h3>严嵩被逐出朝堂</h3>
+  </div>
+  <p>严嵩被迫辞去相位，海瑞税制改革取得重要进展。嘉靖帝对严嵩贪污行为产生怀疑，海瑞在徐阶协助下揭露严嵩贪污证据。沈一石提供的情报成为关键，严嵩集团势力动摇。严世蕃试图拉拢海瑞失败，徐阶与海瑞合作，共同对抗严嵩。</p>
+  <div class="events"><span class="ev">严嵩被迫辞相</span><span class="ev">海瑞揭露贪污证据</span><span class="ev">沈一石提供情报</span><span class="ev">严嵩集团势力动摇</span></div>
+</section>
+
+<section class="seg" id="seg85">
+  <div class="head">
+    <span class="no">第 85 段</span>
+    <span class="tm">第43集·上</span>
+    <h3>严嵩被逐出朝堂</h3>
+  </div>
+  <p>严嵩被迫辞去相位，海瑞税制改革取得重要进展。嘉靖帝对严嵩贪污行为产生怀疑，海瑞在徐阶协助下揭露严嵩贪污证据。沈一石提供的情报成为关键，严嵩集团势力动摇。严世蕃试图拉拢海瑞失败，徐阶暗中布局，确保严嵩被逐出朝堂。</p>
+  <div class="events"><span class="ev">严嵩被迫辞去相位</span><span class="ev">海瑞税制改革取得进展</span><span class="ev">揭露严嵩贪污证据</span><span class="ev">严嵩集团势力动摇</span></div>
+</section>
+
+<section class="seg" id="seg86">
+  <div class="head">
+    <span class="no">第 86 段</span>
+    <span class="tm">第43集·下</span>
+    <h3>严嵩集团内部动荡</h3>
+  </div>
+  <p>严嵩被逐出朝堂后，严世蕃试图拉拢海瑞，但海瑞不为所动。嘉靖帝对严嵩的贪污行为愈发怀疑，徐阶暗中协助海瑞巩固势力。沈一石提供的情报成为关键，严嵩集团内部出现分裂。严世蕃在朝中失势，开始策划反扑。</p>
+  <div class="events"><span class="ev">严世蕃拉拢海瑞失败</span><span class="ev">嘉靖帝怀疑严嵩贪污</span><span class="ev">徐阶协助海瑞巩固势力</span><span class="ev">沈一石情报助海瑞</span></div>
+</section>
+
+<section class="seg" id="seg87">
+  <div class="head">
+    <span class="no">第 87 段</span>
+    <span class="tm">第44集·上</span>
+    <h3>严嵩势力瓦解</h3>
+  </div>
+  <p>严嵩集团内部矛盾加剧，严世蕃试图拉拢海瑞失败，徐阶暗中协助海瑞巩固势力。沈一石提供的情报成为关键，严嵩集团内部出现分裂。嘉靖帝对严嵩贪污行为愈发怀疑，严嵩被迫辞去相位，海瑞税制改革取得重要进展。</p>
+  <div class="events"><span class="ev">严世蕃拉拢海瑞失败</span><span class="ev">徐阶协助海瑞巩固势力</span><span class="ev">沈一石情报助严嵩集团分裂</span><span class="ev">嘉靖帝怀疑严嵩贪污</span></div>
+</section>
+
+<section class="seg" id="seg88">
+  <div class="head">
+    <span class="no">第 88 段</span>
+    <span class="tm">第44集·下</span>
+    <h3>严嵩集团覆灭</h3>
+  </div>
+  <p>严嵩被迫辞去相位，海瑞税制改革取得重要进展。嘉靖帝对严嵩贪污行为产生怀疑，海瑞在徐阶协助下揭露严嵩贪污证据。沈一石提供的情报成为关键，严嵩集团势力动摇。严世蕃试图拉拢海瑞失败，徐阶暗中协助海瑞巩固势力。沈一石提供的情报成为关键，严嵩集团内部出现分裂。嘉靖帝对严嵩贪污行为愈发怀疑，严嵩被迫辞去相位，海瑞税制改革取得重要进展。</p>
+  <div class="events"><span class="ev">严嵩被逐出朝堂</span><span class="ev">海瑞揭露严嵩贪污</span><span class="ev">沈一石提供关键情报</span></div>
+</section>
+
+<section class="seg" id="seg89">
+  <div class="head">
+    <span class="no">第 89 段</span>
+    <span class="tm">第45集·上</span>
+    <h3>海瑞回京述职</h3>
+  </div>
+  <p>海瑞凯旋而归，向嘉靖帝汇报抗倭战况，受到皇帝嘉奖。海瑞提出巩固边防的建议，得到嘉靖帝的赞同。严嵩试图借机诬陷海瑞，但徐阶巧妙化解。海瑞升任右都御史，开始着手整顿地方税制。</p>
+  <div class="events"><span class="ev">海瑞回京述职</span><span class="ev">海瑞受嘉奖</span><span class="ev">严嵩陷害失败</span><span class="ev">海瑞升任右都御史</span></div>
+</section>
+
+<section class="seg" id="seg90">
+  <div class="head">
+    <span class="no">第 90 段</span>
+    <span class="tm">第45集·下</span>
+    <h3>海瑞升任右都御史</h3>
+  </div>
+  <p>海瑞回京述职，向嘉靖帝汇报抗倭战况，受到皇帝嘉奖。海瑞提出巩固边防的建议，得到嘉靖帝赞同。严嵩试图诬陷海瑞，但徐阶巧妙化解。海瑞升任右都御史，着手整顿朝政。沈一石提供的情报助力海瑞揭露严嵩贪污，严嵩集团内部矛盾加剧，严世蕃拉拢海瑞失败。</p>
+  <div class="events"><span class="ev">海瑞回京述职</span><span class="ev">海瑞升任右都御史</span><span class="ev">严嵩试图诬陷海瑞</span></div>
+</section>
+
+<section class="seg" id="seg91">
+  <div class="head">
+    <span class="no">第 91 段</span>
+    <span class="tm">第46集·上</span>
+    <h3>海瑞整顿朝政</h3>
+  </div>
+  <p>海瑞升任右都御史后，着手整顿朝政。他首先清理官员贪污，查处了一批贪官污吏。海瑞还推行一系列改革措施，提高官员工作效率。同时，海瑞加强边防，提升军队战斗力。嘉靖帝对海瑞的改革表示支持，并赋予他更大的权力。然而，严嵩余党暗中阻挠，试图破坏海瑞的改革。</p>
+  <div class="events"><span class="ev">海瑞清理官员贪污</span><span class="ev">推行改革措施</span><span class="ev">加强边防</span><span class="ev">严嵩余党阻挠</span></div>
+</section>
+
+<section class="seg" id="seg92">
+  <div class="head">
+    <span class="no">第 92 段</span>
+    <span class="tm">第46集·下</span>
+    <h3>海瑞升任右都御史</h3>
+  </div>
+  <p>海瑞升任右都御史后，积极整顿朝政。他清理官员贪污，查处贪官污吏，推行改革措施提高官员效率。同时，加强边防，提升军队战斗力。嘉靖帝对海瑞的改革举措表示赞同。海瑞与徐阶、沈一石等合力，逐步稳固了朝政基础。</p>
+  <div class="events"><span class="ev">海瑞查处贪官污吏</span><span class="ev">推行改革措施</span><span class="ev">加强边防，提升军队战斗力</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第3集</td><td>海瑞上疏陈情，揭露严嵩贪腐</td></tr><tr><td>第10集</td><td>严嵩利用嘉靖帝疑心，陷害海瑞</td></tr><tr><td>第20集</td><td>海瑞在抗倭中展现出卓越才能，获得嘉靖帝赏识</td></tr><tr><td>第30集</td><td>海瑞税制改革取得初步成功，严嵩集团开始动摇</td></tr><tr><td>第40集</td><td>嘉靖帝逐渐信任海瑞，严嵩集团内部出现分裂</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">改革与保守</span><span class="theme">忠诚与背叛</span><span class="theme">权谋与斗争</span><span class="theme">理想与现实的碰撞</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">海瑞税制改革最终成功，严嵩集团被清算，大明帝国走向复兴</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-28 08:31 · 模型 glm-4-air,glm-4-flash · 共 92 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
