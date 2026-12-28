@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琅琊榜 · 分段故事梗概 · 2026-12-28</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>琅琊榜<span class="year">2015</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-28</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">古装/权谋</span><span class="chip">2015</span><span class="chip">电视剧共 54 集，单集约 45 分钟，每集拆 2 段，全剧共 108 段</span><span class="chip">金陵朝堂</span></div>
+    <div class="logline">梅长苏背负赤焰军旧案，助靖王夺权，在权谋与兄弟情义间洗冤复仇。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 108 段</h2>
+      <ol><li><a href="#seg1">梅长苏初入京</a></li>
+<li><a href="#seg2">梅长苏初展才华</a></li>
+<li><a href="#seg3">梅长苏初试锋芒</a></li>
+<li><a href="#seg4">梅长苏智对谢玉</a></li>
+<li><a href="#seg5">梅长苏分析局势</a></li>
+<li><a href="#seg6">梅长苏布局反击</a></li>
+<li><a href="#seg7">梅长苏智对谢玉</a></li>
+<li><a href="#seg8">梅长苏智退刺客</a></li>
+<li><a href="#seg9">密信传递</a></li>
+<li><a href="#seg10">密信送达靖王</a></li>
+<li><a href="#seg11">密信解密</a></li>
+<li><a href="#seg12">靖王行动</a></li>
+<li><a href="#seg13">靖王边境遇险</a></li>
+<li><a href="#seg14">靖王稳固势力</a></li>
+<li><a href="#seg15">靖王边境脱险</a></li>
+<li><a href="#seg16">靖王布局</a></li>
+<li><a href="#seg17">密信揭露</a></li>
+<li><a href="#seg18">密信揭秘，靖王行动</a></li>
+<li><a href="#seg19">密信陷阱</a></li>
+<li><a href="#seg20">夏江真相大白</a></li>
+<li><a href="#seg21">夏江势力崩溃</a></li>
+<li><a href="#seg22">夏江被捕</a></li>
+<li><a href="#seg23">夏江被捕审讯</a></li>
+<li><a href="#seg24">夏江伏法</a></li>
+<li><a href="#seg25">真相揭露</a></li>
+<li><a href="#seg26">真相大白</a></li>
+<li><a href="#seg27">夏江伏法后续</a></li>
+<li><a href="#seg28">揭露真相之后</a></li>
+<li><a href="#seg29">梅长苏策划反击</a></li>
+<li><a href="#seg30">谢玉阴谋败露</a></li>
+<li><a href="#seg31">反击计划启动</a></li>
+<li><a href="#seg32">揭露真相</a></li>
+<li><a href="#seg33">反击计划实施</a></li>
+<li><a href="#seg34">夏江自首</a></li>
+<li><a href="#seg35">反击计划启动</a></li>
+<li><a href="#seg36">夏江伏诛</a></li>
+<li><a href="#seg37">反击计划实施</a></li>
+<li><a href="#seg38">真相浮现</a></li>
+<li><a href="#seg39">反击启动</a></li>
+<li><a href="#seg40">夏江伏诛</a></li>
+<li><a href="#seg41">梅长苏智斗谢玉</a></li>
+<li><a href="#seg42">梅长苏布局反击</a></li>
+<li><a href="#seg43">梅长苏策划反击</a></li>
+<li><a href="#seg44">真相大白</a></li>
+<li><a href="#seg45">谢玉被捕</a></li>
+<li><a href="#seg46">真相大白</a></li>
+<li><a href="#seg47">夏江自尽</a></li>
+<li><a href="#seg48">夏江覆灭</a></li>
+<li><a href="#seg49">夏江势力瓦解</a></li>
+<li><a href="#seg50">真相揭露</a></li>
+<li><a href="#seg51">蒙挚查案</a></li>
+<li><a href="#seg52">真相大白</a></li>
+<li><a href="#seg53">密室商议</a></li>
+<li><a href="#seg54">靖王登基前的布局</a></li>
+<li><a href="#seg55">密室布局</a></li>
+<li><a href="#seg56">密室布局续篇</a></li>
+<li><a href="#seg57">靖王登基前的密谋</a></li>
+<li><a href="#seg58">靖王登基前夕</a></li>
+<li><a href="#seg59">揭露夏江罪行</a></li>
+<li><a href="#seg60">揭露真相</a></li>
+<li><a href="#seg61">靖王布局巩固</a></li>
+<li><a href="#seg62">靖王登基前的准备</a></li>
+<li><a href="#seg63">靖王密会</a></li>
+<li><a href="#seg64">靖王布局稳固</a></li>
+<li><a href="#seg65">靖王稳固皇位</a></li>
+<li><a href="#seg66">靖王布局稳固</a></li>
+<li><a href="#seg67">靖王密谋除奸</a></li>
+<li><a href="#seg68">夏江覆灭</a></li>
+<li><a href="#seg69">梅长苏设计陷阱</a></li>
+<li><a href="#seg70">夏江被捕</a></li>
+<li><a href="#seg71">夏江伏诛</a></li>
+<li><a href="#seg72">夏江伏诛</a></li>
+<li><a href="#seg73">夏江自首真相大白</a></li>
+<li><a href="#seg74">皇帝震怒</a></li>
+<li><a href="#seg75">夏江罪行调查</a></li>
+<li><a href="#seg76">真相揭露</a></li>
+<li><a href="#seg77">夏江自首</a></li>
+<li><a href="#seg78">真相大白</a></li>
+<li><a href="#seg79">谢玉自杀谢罪</a></li>
+<li><a href="#seg80">真相大白终章</a></li>
+<li><a href="#seg81">夏江自缢身亡</a></li>
+<li><a href="#seg82">夏江伏法</a></li>
+<li><a href="#seg83">揭露真相</a></li>
+<li><a href="#seg84">赐婚风波</a></li>
+<li><a href="#seg85">婚礼筹备</a></li>
+<li><a href="#seg86">婚礼危机</a></li>
+<li><a href="#seg87">婚礼危机解除</a></li>
+<li><a href="#seg88">婚礼之后</a></li>
+<li><a href="#seg89">夏江败局初现</a></li>
+<li><a href="#seg90">夏江败局终现</a></li>
+<li><a href="#seg91">夏江覆灭</a></li>
+<li><a href="#seg92">遗孤安顿</a></li>
+<li><a href="#seg93">遗孤真相大白</a></li>
+<li><a href="#seg94">遗孤被保护</a></li>
+<li><a href="#seg95">遗孤真相大白</a></li>
+<li><a href="#seg96">遗孤真相大白</a></li>
+<li><a href="#seg97">遗孤真相大白</a></li>
+<li><a href="#seg98">遗孤安置</a></li>
+<li><a href="#seg99">遗孤追踪</a></li>
+<li><a href="#seg100">遗孤寻踪</a></li>
+<li><a href="#seg101">遗孤危机解除</a></li>
+<li><a href="#seg102">遗孤得救</a></li>
+<li><a href="#seg103">遗孤安顿</a></li>
+<li><a href="#seg104">遗孤秘密转移</a></li>
+<li><a href="#seg105">遗孤转危为安</a></li>
+<li><a href="#seg106">谢玉伏法</a></li>
+<li><a href="#seg107">谢玉伏法</a></li>
+<li><a href="#seg108">谢玉伏法之后</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">梅长苏</span><span class="r">主角</span></div><div class="d">病弱谋士，复仇洗冤</div></div>
+<div class="person"><div><span class="n">靖王</span><span class="r">主角</span></div><div class="d">皇子，寻求真相</div></div>
+<div class="person"><div><span class="n">萧景琰</span><span class="r">关键配角</span></div><div class="d">梅长苏好友，靖王兄长</div></div>
+<div class="person"><div><span class="n">蒙挚</span><span class="r">关键配角</span></div><div class="d">皇帝信任的监察御史</div></div>
+<div class="person"><div><span class="n">谢玉</span><span class="r">对手</span></div><div class="d">权臣，梅长苏复仇对象</div></div>
+<div class="person"><div><span class="n">夏江</span><span class="r">对手</span></div><div class="d">情报机构头目，梅长苏对手</div></div>
+<div class="person"><div><span class="n">林殊</span><span class="r">关键配角</span></div><div class="d">梅长苏本名，赤焰军遗孤</div></div>
+<div class="person"><div><span class="n">穆青</span><span class="r">关键配角</span></div><div class="d">梅长苏助手，忠诚可靠</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">赤焰军案发</span><span class="ds">梅长苏揭露赤焰军案真相</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">梅长苏入京</span><span class="ds">梅长苏以病弱身份入京，助靖王</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">朝堂布局</span><span class="ds">梅长苏在朝堂布局，对抗对手</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">真相大白</span><span class="ds">梅长苏揭露真相，靖王得势</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">复仇与牺牲</span><span class="ds">梅长苏完成复仇，自我牺牲</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>梅长苏初入京</h3>
+  </div>
+  <p>梅长苏化名苏哲，以病弱书生身份抵达金陵，拜见好友萧景琰，揭露赤焰军案疑点，与谢玉展开暗中较量，同时结识穆青，开始为靖王谋取地位。</p>
+  <div class="events"><span class="ev">梅长苏抵达金陵</span><span class="ev">揭露赤焰军案疑点</span><span class="ev">结识穆青</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>梅长苏初展才华</h3>
+  </div>
+  <p>梅长苏在萧景琰府上，凭借其过人的才智，为萧景琰分析朝政局势，并提出应对策略。同时，梅长苏与穆青商讨如何帮助靖王提升地位。谢玉察觉梅长苏身份，暗中派人监视。梅长苏巧妙应对，揭露谢玉的阴谋。</p>
+  <div class="events"><span class="ev">梅长苏分析朝政局势</span><span class="ev">梅长苏与穆青商讨策略</span><span class="ev">谢玉派人监视梅长苏</span><span class="ev">梅长苏揭露谢玉阴谋</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>梅长苏初试锋芒</h3>
+  </div>
+  <p>梅长苏在萧景琰府上，利用自己的智慧，成功化解了一场针对萧景琰的暗杀，同时揭露了谢玉的阴谋。他与穆青商讨策略，决定先发制人，削弱谢玉势力。梅长苏在朝堂上巧妙应对，赢得了皇帝的信任。穆青成功接近谢玉的亲信，获取重要情报。</p>
+  <div class="events"><span class="ev">梅长苏化解暗杀</span><span class="ev">揭露谢玉阴谋</span><span class="ev">制定策略削弱谢玉</span><span class="ev">梅长苏赢得皇帝信任</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>梅长苏智对谢玉</h3>
+  </div>
+  <p>梅长苏在朝堂上巧妙应对谢玉的质问，揭露谢玉与赤焰军案的关联；穆青送密信给靖王，告知梅长苏的计划；谢玉派刺客企图暗杀梅长苏，但被梅长苏识破并逃脱。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉与赤焰军案关联</span><span class="ev">穆青送密信给靖王</span><span class="ev">谢玉派刺客暗杀梅长苏</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>梅长苏分析局势</h3>
+  </div>
+  <p>梅长苏在萧景琰府上，深入分析朝堂局势，提出削弱谢玉势力的策略。谢玉察觉梅长苏身份，暗中派人监视。梅长苏与穆青商讨对策，决定先发制人。同时，萧景琰府上发生刺客袭击，梅长苏巧妙化解危机，揭露谢玉阴谋。穆青成功送出密信给靖王，告知梅长苏计划。</p>
+  <div class="events"><span class="ev">梅长苏分析局势</span><span class="ev">谢玉派人监视</span><span class="ev">梅长苏化解刺客袭击</span><span class="ev">穆青送密信给靖王</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>梅长苏布局反击</h3>
+  </div>
+  <p>梅长苏在萧景琰府上制定反击计划，揭露谢玉阴谋；穆青送密信给靖王，告知梅长苏计划；谢玉派刺客企图暗杀梅长苏，但被梅长苏识破并逃脱。同时，梅长苏与穆青商讨对策，决定先发制人。萧景琰府上发生刺客袭击，梅长苏巧妙化解危机。</p>
+  <div class="events"><span class="ev">梅长苏制定反击计划</span><span class="ev">穆青送密信给靖王</span><span class="ev">谢玉派刺客暗杀梅长苏</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>梅长苏智对谢玉</h3>
+  </div>
+  <p>梅长苏在朝堂上巧妙应对谢玉质问，揭露其与赤焰军案关联。穆青送密信给靖王，告知梅长苏计划。谢玉派刺客暗杀梅长苏，但梅长苏识破逃脱。梅长苏与穆青商讨对策，决定先发制人。萧景琰府上刺客袭击，梅长苏与穆青成功应对。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉关联</span><span class="ev">穆青送密信给靖王</span><span class="ev">谢玉派刺客暗杀梅长苏</span><span class="ev">梅长苏与穆青商讨对策</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>梅长苏智退刺客</h3>
+  </div>
+  <p>梅长苏在萧景琰府上，谢玉派刺客企图暗杀，梅长苏识破并逃脱。同时，梅长苏与穆青商讨对策，决定先发制人。萧景琰府上刺客袭击，萧景琰受伤。梅长苏揭露谢玉阴谋，穆青送密信给靖王。</p>
+  <div class="events"><span class="ev">梅长苏识破刺客</span><span class="ev">萧景琰受伤</span><span class="ev">揭露谢玉阴谋</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>密信传递</h3>
+  </div>
+  <p>穆青将梅长苏的密信送达靖王，同时梅长苏与穆青商讨对策，决定先发制人。萧景琰府上刺客袭击，萧景琰受伤。梅长苏揭露谢玉阴谋，穆青送密信给靖王，告知梅长苏计划。谢玉派刺客暗杀梅长苏，但梅长苏识破逃脱。</p>
+  <div class="events"><span class="ev">穆青送密信给靖王</span><span class="ev">萧景琰受伤</span><span class="ev">梅长苏识破刺客</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>密信送达靖王</h3>
+  </div>
+  <p>穆青成功将梅长苏的密信送达靖王，梅长苏与穆青商讨对策，决定先发制人。萧景琰府上刺客袭击，萧景琰受伤。梅长苏揭露谢玉阴谋，穆青送密信给靖王，告知梅长苏计划。谢玉派刺客企图暗杀梅长苏，但梅长苏识破逃脱。</p>
+  <div class="events"><span class="ev">穆青送密信给靖王</span><span class="ev">萧景琰受伤</span><span class="ev">梅长苏识破刺客</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>密信解密</h3>
+  </div>
+  <p>穆青成功将梅长苏的密信送达靖王，靖王阅读后决定采取行动。梅长苏与穆青商讨对策，决定先发制人。萧景琰府上刺客袭击，萧景琰受伤。梅长苏揭露谢玉阴谋，穆青送密信给靖王，告知梅长苏计划。谢玉派刺客企图暗杀梅长苏，但被梅长苏识破并逃脱。</p>
+  <div class="events"><span class="ev">密信送达靖王</span><span class="ev">萧景琰受伤</span><span class="ev">梅长苏识破刺客</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>靖王行动</h3>
+  </div>
+  <p>靖王根据梅长苏的密信，决定采取行动，亲自率军前往边境，以应对可能出现的危机。同时，梅长苏与穆青商讨对策，准备应对谢玉的反击。萧景琰在府中休养，梅长苏前往探望，两人讨论如何保护靖王。穆青则继续秘密收集情报，为靖王的行动提供支持。</p>
+  <div class="events"><span class="ev">靖王率军边境”，“梅长苏与穆青商讨对策”，“萧景琰府中休养”</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>靖王边境遇险</h3>
+  </div>
+  <p>靖王率军边境，遭遇敌军伏击，陷入苦战。梅长苏分析战况，派出穆青送去救援信。萧景琰得知消息，决定亲自前往支援。夏江暗中操控局势，意图趁机削弱靖王势力。</p>
+  <div class="events"><span class="ev">靖王边境遇险</span><span class="ev">梅长苏分析战况</span><span class="ev">萧景琰决定支援</span><span class="ev">夏江暗中操控局势</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>靖王稳固势力</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，巩固朝政，同时萧景琰暗中调查夏江旧部，梅长苏警告其小心行事。萧景琰与夏江旧部周旋，险些暴露，最终巧妙脱身。梅长苏与萧景琰商讨下一步行动计划，决定联合穆青共同对抗夏江余党。</p>
+  <div class="events"><span class="ev">靖王巩固朝政</span><span class="ev">萧景琰调查夏江旧部</span><span class="ev">梅长苏警告萧景琰</span><span class="ev">萧景琰险些暴露</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>靖王边境脱险</h3>
+  </div>
+  <p>靖王在边境遭遇伏击，陷入苦战。梅长苏分析战况，派出穆青送救援信。萧景琰得知消息，决定亲自支援。夏江暗中操控，意图削弱靖王势力。靖王采纳梅长苏建议，稳固朝政。萧景琰调查夏江旧部，险些暴露，最终脱身。梅长苏与萧景琰商讨下一步行动计划。</p>
+  <div class="events"><span class="ev">靖王边境遇险</span><span class="ev">梅长苏分析战况</span><span class="ev">萧景琰支援靖王</span><span class="ev">夏江暗中操控</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>靖王布局</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，巩固朝政。萧景琰暗中调查夏江旧部，险些暴露，梅长苏提醒注意安全。萧景琰巧妙脱身，梅长苏设计巩固靖王势力，夏江旧部势力开始动摇。</p>
+  <div class="events"><span class="ev">萧景琰调查夏江旧部</span><span class="ev">梅长苏提醒萧景琰注意安全</span><span class="ev">梅长苏设计巩固靖王势力</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>密信揭露</h3>
+  </div>
+  <p>梅长苏收到密信，揭露夏江阴谋，靖王决定采取行动。萧景琰潜入夏江府邸，发现重要证据。梅长苏利用夏江弱点，设计陷害。夏江旧部开始动荡，靖王势力逐渐增强。</p>
+  <div class="events"><span class="ev">梅长苏获密信</span><span class="ev">萧景琰潜入夏府</span><span class="ev">梅长苏设计陷害</span><span class="ev">夏江旧部动荡</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>密信揭秘，靖王行动</h3>
+  </div>
+  <p>梅长苏收到密信，揭露夏江阴谋，靖王决定采取行动。萧景琰潜入夏江府邸，发现重要证据。梅长苏利用夏江弱点，设计陷害。夏江旧部开始动荡，靖王势力逐渐增强。萧景琰巧妙脱身，梅长苏设计巩固靖王势力，夏江旧部势力开始动摇。靖王采纳梅长苏建议，稳固朝政。梅长苏收到密信，揭露夏江阴谋，靖王决定采取行动。</p>
+  <div class="events"><span class="ev">梅长苏收到密信</span><span class="ev">萧景琰潜入夏江府邸</span><span class="ev">梅长苏设计陷害夏江</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>密信陷阱</h3>
+  </div>
+  <p>梅长苏收到密信揭露夏江阴谋，靖王决定采取行动。萧景琰潜入夏江府邸，发现重要证据。梅长苏利用夏江弱点，设计陷害。夏江旧部势力动荡，靖王势力逐渐增强。萧景琰巧妙脱身，梅长苏巩固靖王势力，夏江旧部势力开始动摇。</p>
+  <div class="events"><span class="ev">梅长苏揭露夏江阴谋</span><span class="ev">萧景琰潜入夏江府邸</span><span class="ev">梅长苏设计陷害夏江</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>夏江真相大白</h3>
+  </div>
+  <p>夏江在梅长苏的计谋下，旧部叛变，真相逐渐浮出水面。梅长苏利用夏江的弱点，设计使其陷入困境。萧景琰在夏江府中找到关键证据，靖王势力因此增强。夏江意识到自己即将败露，试图反击，但最终无济于事。</p>
+  <div class="events"><span class="ev">夏江旧部叛变</span><span class="ev">梅长苏设计陷害夏江</span><span class="ev">萧景琰找到关键证据</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>夏江势力崩溃</h3>
+  </div>
+  <p>梅长苏利用夏江旧部的不满，成功策反，夏江势力开始崩溃。夏江试图反击，但被梅长苏事先揭露，陷入孤立无援。靖王趁势加强兵力，夏江最终被靖王军队擒获，靖王势力因此大增。</p>
+  <div class="events"><span class="ev">梅长苏策反夏江旧部</span><span class="ev">夏江孤立无援</span><span class="ev">靖王加强兵力</span><span class="ev">夏江被擒获</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>夏江被捕</h3>
+  </div>
+  <p>梅长苏利用夏江的势力崩溃，靖王军队成功擒获夏江。夏江在囚车里悔恨交加，梅长苏和萧景琰一同前往。夏江在囚车里承认罪行，靖王军队押送夏江回京。梅长苏和萧景琰对夏江的罪行表示满意，夏江被正式逮捕。</p>
+  <div class="events"><span class="ev">夏江被擒获</span><span class="ev">靖王军队押送回京</span><span class="ev">夏江承认罪行</span><span class="ev">夏江被正式逮捕</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>夏江被捕审讯</h3>
+  </div>
+  <p>夏江被捕后，梅长苏和萧景琰一同前往审讯。夏江在囚车里悔恨交加，承认罪行。梅长苏揭露夏江罪行，靖王势力因此大增。夏江在囚车里承认罪行，靖王军队押送夏江回京。梅长苏和萧景琰对夏江的罪行进行了审讯，夏江最终承认了自己的罪行，靖王势力因此大增。</p>
+  <div class="events"><span class="ev">夏江悔恨交加承认罪行</span><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">靖王势力大增</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>夏江伏法</h3>
+  </div>
+  <p>夏江在囚车里悔恨交加，承认罪行。梅长苏揭露夏江罪行，靖王势力因此大增。夏江被押送回京，最终伏法。梅长苏与萧景琰一同审讯夏江，夏江在囚车里悔恨交加，承认罪行。梅长苏揭露夏江罪行，靖王势力因此大增。夏江被押送回京，最终伏法。</p>
+  <div class="events"><span class="ev">夏江伏法</span><span class="ev">靖王势力大增</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>梅长苏在蒙挚的协助下，成功揭露夏江罪行。萧景琰在朝堂上与夏江展开激烈辩论，最终梅长苏胜出。夏江被皇帝处罚，梅长苏与萧景琰关系更加紧密。同时，梅长苏向靖王透露赤焰军案的更多真相，靖王决心追查到底。</p>
+  <div class="events"><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">萧景琰与夏江辩论</span><span class="ev">夏江被皇帝处罚</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行，夏江被皇帝处罚，萧景琰与梅长苏关系紧密。梅长苏向靖王透露赤焰军案细节，靖王决定采取行动。</p>
+  <div class="events"><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">夏江被皇帝处罚</span><span class="ev">梅长苏与萧景琰关系紧密</span><span class="ev">梅长苏向靖王透露赤焰军案细节</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>夏江伏法后续</h3>
+  </div>
+  <p>夏江伏法后，梅长苏与萧景琰审讯夏江，夏江悔恨交加承认罪行。梅长苏揭露夏江罪行，靖王势力大增。夏江被押送回京，最终伏法。梅长苏与萧景琰关系紧密，共同揭露真相。</p>
+  <div class="events"><span class="ev">夏江伏法承认罪行</span><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">靖王势力大增</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>揭露真相之后</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行后，皇帝处罚夏江，萧景琰与梅长苏关系更加紧密。梅长苏向靖王透露赤焰军案细节，靖王决定采取行动。萧景琰与梅长苏共同商讨对策，准备应对可能的反扑。同时，夏江的部下开始暗中活动，试图挽回败局。</p>
+  <div class="events"><span class="ev">夏江被处罚</span><span class="ev">靖王决定行动</span><span class="ev">萧景琰与梅长苏商讨对策</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>梅长苏策划反击</h3>
+  </div>
+  <p>梅长苏与靖王商议对策，策划反击谢玉。梅长苏利用夏江的弱点，设计陷害谢玉，同时蒙挚在朝堂上为靖王争取支持。萧景琰暗中调查谢玉的势力，准备揭露其阴谋。</p>
+  <div class="events"><span class="ev">梅长苏策划反击谢玉</span><span class="ev">蒙挚在朝堂支持靖王</span><span class="ev">萧景琰调查谢玉势力</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>谢玉阴谋败露</h3>
+  </div>
+  <p>梅长苏利用夏江弱点设计陷害谢玉，靖王采纳蒙挚建议，暗中调查谢玉势力。夏江被罚后，谢玉试图掩盖罪行，梅长苏揭露其阴谋，谢玉势力动摇。蒙挚在朝堂上为靖王争取支持，萧景琰暗中调查谢玉势力，准备揭露其阴谋。</p>
+  <div class="events"><span class="ev">梅长苏设计陷害谢玉</span><span class="ev">靖王采纳蒙挚建议调查谢玉</span><span class="ev">谢玉势力动摇</span></div>
+</section>
+
+<section class="seg" id="seg31">
+  <div class="head">
+    <span class="no">第 31 段</span>
+    <span class="tm">第16集·上</span>
+    <h3>反击计划启动</h3>
+  </div>
+  <p>梅长苏与靖王制定反击计划，蒙挚在朝堂上为靖王争取支持。萧景琰暗中调查谢玉势力，揭露其阴谋。梅长苏利用夏江弱点设计陷害谢玉，靖王采纳蒙挚建议，暗中调查谢玉势力。夏江被罚后，谢玉试图掩盖罪行，梅长苏揭露其阴谋，谢玉势力动摇。</p>
+  <div class="events"><span class="ev">梅长苏制定反击计划</span><span class="ev">蒙挚为靖王争取支持</span><span class="ev">萧景琰调查谢玉势力</span><span class="ev">揭露谢玉阴谋</span></div>
+</section>
+
+<section class="seg" id="seg32">
+  <div class="head">
+    <span class="no">第 32 段</span>
+    <span class="tm">第16集·下</span>
+    <h3>揭露真相</h3>
+  </div>
+  <p>梅长苏揭露谢玉罪行，夏江被迫自首，谢玉势力彻底崩溃。蒙挚在朝堂上揭露谢玉罪行，靖王采纳蒙挚建议，暗中调查谢玉势力。夏江被罚后，谢玉试图掩盖罪行，梅长苏揭露其阴谋，谢玉势力动摇。蒙挚在朝堂上为靖王争取支持，萧景琰暗中调查谢玉势力，揭露其阴谋。梅长苏利用夏江弱点设计陷害谢玉，靖王采纳蒙挚建议，暗中调查谢玉势力。夏江被迫自首，谢玉势力彻底崩溃。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">夏江被迫自首</span><span class="ev">谢玉势力崩溃</span></div>
+</section>
+
+<section class="seg" id="seg33">
+  <div class="head">
+    <span class="no">第 33 段</span>
+    <span class="tm">第17集·上</span>
+    <h3>反击计划实施</h3>
+  </div>
+  <p>梅长苏与靖王制定反击计划，蒙挚在朝堂上为靖王争取支持。萧景琰暗中调查谢玉势力，揭露其阴谋。梅长苏利用夏江弱点设计陷害谢玉，靖王采纳蒙挚建议，暗中调查谢玉势力。夏江被罚后，谢玉试图掩盖罪行，梅长苏揭露其阴谋，谢玉势力动摇。蒙挚在朝堂上揭露谢玉罪行，靖王采纳蒙挚建议，暗中调查谢玉势力。夏江被迫自首，谢玉势力彻底崩溃。</p>
+  <div class="events"><span class="ev">梅长苏制定反击计划</span><span class="ev">萧景琰调查谢玉势力</span><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">夏江被迫自首</span></div>
+</section>
+
+<section class="seg" id="seg34">
+  <div class="head">
+    <span class="no">第 34 段</span>
+    <span class="tm">第17集·下</span>
+    <h3>夏江自首</h3>
+  </div>
+  <p>夏江在证据面前无法抵赖，被迫自首，谢玉势力彻底崩溃。梅长苏揭露夏江罪行，夏江被罚。靖王采纳蒙挚建议，暗中调查谢玉势力。谢玉试图掩盖罪行，但梅长苏揭露其阴谋，谢玉最终陷入困境。</p>
+  <div class="events"><span class="ev">夏江自首”，“谢玉陷入困境”，“梅长苏揭露夏江罪行</span></div>
+</section>
+
+<section class="seg" id="seg35">
+  <div class="head">
+    <span class="no">第 35 段</span>
+    <span class="tm">第18集·上</span>
+    <h3>反击计划启动</h3>
+  </div>
+  <p>梅长苏与靖王商定反击计划，蒙挚在朝堂上为靖王争取支持。萧景琰暗中调查谢玉势力，揭露其阴谋。梅长苏利用夏江弱点设计陷害谢玉，靖王采纳蒙挚建议，暗中调查谢玉势力。谢玉试图掩盖罪行，但梅长苏揭露其阴谋，谢玉势力进一步崩溃。</p>
+  <div class="events"><span class="ev">梅长苏与靖王制定反击计划</span><span class="ev">蒙挚为靖王争取支持</span><span class="ev">萧景琰揭露谢玉阴谋</span><span class="ev">梅长苏设计陷害谢玉</span></div>
+</section>
+
+<section class="seg" id="seg36">
+  <div class="head">
+    <span class="no">第 36 段</span>
+    <span class="tm">第18集·下</span>
+    <h3>夏江伏诛</h3>
+  </div>
+  <p>夏江自首后，梅长苏揭露其罪行，夏江伏诛。谢玉试图掩盖罪行，但梅长苏揭露其阴谋，谢玉势力彻底崩溃。蒙挚在朝堂上为靖王争取支持，靖王采纳蒙挚建议，暗中调查谢玉势力。萧景琰暗中调查谢玉势力，揭露其阴谋。</p>
+  <div class="events"><span class="ev">夏江自首伏诛</span><span class="ev">梅长苏揭露谢玉阴谋</span><span class="ev">靖王采纳蒙挚建议</span><span class="ev">萧景琰揭露谢玉阴谋</span></div>
+</section>
+
+<section class="seg" id="seg37">
+  <div class="head">
+    <span class="no">第 37 段</span>
+    <span class="tm">第19集·上</span>
+    <h3>反击计划实施</h3>
+  </div>
+  <p>梅长苏与靖王制定详细反击计划，蒙挚在朝堂上为靖王争取支持。萧景琰暗中调查谢玉势力，揭露其阴谋。梅长苏利用夏江弱点设计陷害谢玉，靖王采纳蒙挚建议，暗中调查谢玉势力。谢玉试图掩盖罪行，但梅长苏揭露其阴谋，谢玉势力彻底崩溃。</p>
+  <div class="events"><span class="ev">梅长苏制定反击计划</span><span class="ev">萧景琰揭露谢玉阴谋</span><span class="ev">梅长苏陷害谢玉</span><span class="ev">谢玉势力崩溃</span></div>
+</section>
+
+<section class="seg" id="seg38">
+  <div class="head">
+    <span class="no">第 38 段</span>
+    <span class="tm">第19集·下</span>
+    <h3>真相浮现</h3>
+  </div>
+  <p>皇帝震怒之下，萧景琰为梅长苏辩护，梅长苏被迫陈述真相。皇帝对真相表示怀疑，但未采取行动。萧景琰与梅长苏加强合作，共同应对新的挑战。梅长苏利用夏江留下的证据揭露谢玉罪行，引起朝堂震动。</p>
+  <div class="events"><span class="ev">萧景琰为梅长苏辩护</span><span class="ev">梅长苏陈述真相</span><span class="ev">揭露谢玉罪行</span></div>
+</section>
+
+<section class="seg" id="seg39">
+  <div class="head">
+    <span class="no">第 39 段</span>
+    <span class="tm">第20集·上</span>
+    <h3>反击启动</h3>
+  </div>
+  <p>梅长苏与靖王启动反击计划，蒙挚在朝堂上为靖王争取支持，萧景琰暗中调查谢玉势力，揭露其阴谋。梅长苏利用夏江弱点设计陷害谢玉，靖王采纳蒙挚建议，暗中调查谢玉势力。</p>
+  <div class="events"><span class="ev">梅长苏与靖王启动反击计划</span><span class="ev">蒙挚争取朝堂支持</span><span class="ev">萧景琰揭露谢玉阴谋</span><span class="ev">设计陷害谢玉</span></div>
+</section>
+
+<section class="seg" id="seg40">
+  <div class="head">
+    <span class="no">第 40 段</span>
+    <span class="tm">第20集·下</span>
+    <h3>夏江伏诛</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行，夏江自杀谢罪，皇帝震怒，萧景琰为梅长苏辩护，梅长苏被迫陈述真相，皇帝对真相表示怀疑，但未采取行动。梅长苏利用夏江留下的证据揭露夏江罪行，夏江自杀谢罪，皇帝震怒，萧景琰为梅长苏辩护，梅长苏被迫陈述真相，皇帝对真相表示怀疑，但未采取行动。</p>
+  <div class="events"><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">夏江自杀谢罪</span><span class="ev">皇帝震怒</span><span class="ev">萧景琰辩护</span></div>
+</section>
+
+<section class="seg" id="seg41">
+  <div class="head">
+    <span class="no">第 41 段</span>
+    <span class="tm">第21集·上</span>
+    <h3>梅长苏智斗谢玉</h3>
+  </div>
+  <p>梅长苏在朝堂上与谢玉展开智斗，利用谢玉的弱点设计陷阱，谢玉陷入困境，梅长苏揭露其罪行，皇帝震怒，下令彻查。同时，萧景琰与梅长苏共同策划对策，以应对可能的变故。</p>
+  <div class="events"><span class="ev">梅长苏智斗谢玉</span><span class="ev">揭露谢玉罪行</span><span class="ev">皇帝震怒下令彻查</span><span class="ev">萧景琰与梅长苏策划对策</span></div>
+</section>
+
+<section class="seg" id="seg42">
+  <div class="head">
+    <span class="no">第 42 段</span>
+    <span class="tm">第21集·下</span>
+    <h3>梅长苏布局反击</h3>
+  </div>
+  <p>梅长苏在朝堂上与谢玉展开智斗，利用谢玉的弱点设计陷阱，谢玉陷入困境，梅长苏揭露其罪行，皇帝震怒，下令彻查。同时，萧景琰与梅长苏共同策划对策，以应对可能的变故。梅长苏利用夏江留下的证据揭露夏江罪行，夏江自杀谢罪，皇帝震怒，萧景琰为梅长苏辩护，梅长苏被迫陈述真相，皇帝对真相表示怀疑，但未采取行动。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">夏江自杀谢罪</span><span class="ev">皇帝震怒下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg43">
+  <div class="head">
+    <span class="no">第 43 段</span>
+    <span class="tm">第22集·上</span>
+    <h3>梅长苏策划反击</h3>
+  </div>
+  <p>梅长苏在朝堂上揭露谢玉罪行，皇帝震怒，下令彻查。萧景琰与梅长苏共同策划对策，应对变故。穆青提供关键情报，梅长苏设计陷阱，使谢玉陷入困境。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">萧景琰与梅长苏策划对策</span><span class="ev">穆青提供关键情报</span><span class="ev">设计陷阱使谢玉陷入困境</span></div>
+</section>
+
+<section class="seg" id="seg44">
+  <div class="head">
+    <span class="no">第 44 段</span>
+    <span class="tm">第22集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>皇帝下令彻查谢玉罪行，梅长苏揭露其与夏江勾结的证据，谢玉被囚禁。萧景琰与梅长苏密谋对策，防止夏江反击。穆青提供关键情报，梅长苏设计陷阱，使夏江陷入困境。</p>
+  <div class="events"><span class="ev">皇帝下令彻查谢玉罪行</span><span class="ev">梅长苏揭露谢玉与夏江勾结</span><span class="ev">萧景琰与梅长苏密谋对策</span></div>
+</section>
+
+<section class="seg" id="seg45">
+  <div class="head">
+    <span class="no">第 45 段</span>
+    <span class="tm">第23集·上</span>
+    <h3>谢玉被捕</h3>
+  </div>
+  <p>皇帝下令彻查谢玉罪行，梅长苏揭露其与夏江勾结的证据，谢玉被囚禁。萧景琰与梅长苏密谋对策，防止夏江反击。穆青提供关键情报，梅长苏设计陷阱，使夏江陷入困境。同时，梅长苏利用谢玉的弱点，揭露其在赤焰军案中的罪行，皇帝震怒，下令彻查。</p>
+  <div class="events"><span class="ev">谢玉被囚禁</span><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">设计陷阱陷害夏江</span></div>
+</section>
+
+<section class="seg" id="seg46">
+  <div class="head">
+    <span class="no">第 46 段</span>
+    <span class="tm">第23集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行，夏江势力崩溃，萧景琰稳固皇位。梅长苏与蒙挚深入调查，发现夏江与谢玉勾结的证据。萧景琰在军中平息内乱，稳固军心。夏江势力逐渐削弱，真相逐渐浮出水面。</p>
+  <div class="events"><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">夏江势力崩溃</span><span class="ev">萧景琰稳固皇位</span></div>
+</section>
+
+<section class="seg" id="seg47">
+  <div class="head">
+    <span class="no">第 47 段</span>
+    <span class="tm">第24集·上</span>
+    <h3>夏江自尽</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行，夏江无法承受压力，于密室自尽。萧景琰得知消息，悲痛不已。皇帝震怒，下令彻查真相。蒙挚调查发现夏江自尽，真相得以澄清。萧景琰稳固皇位，朝堂局势暂时稳定。</p>
+  <div class="events"><span class="ev">夏江自尽</span><span class="ev">真相得以澄清</span><span class="ev">朝堂局势稳定</span></div>
+</section>
+
+<section class="seg" id="seg48">
+  <div class="head">
+    <span class="no">第 48 段</span>
+    <span class="tm">第24集·下</span>
+    <h3>夏江覆灭</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行，夏江势力崩溃，皇帝震怒，下令彻查。蒙挚调查发现夏江自尽，真相得以澄清。萧景琰稳固皇位，朝堂局势稳定。梅长苏与蒙挚深入调查，发现夏江与谢玉勾结的证据。萧景琰在军中平息内乱，稳固军心。夏江势力逐渐削弱，真相逐渐浮出水面。</p>
+  <div class="events"><span class="ev">夏江自尽</span><span class="ev">真相大白</span><span class="ev">皇帝震怒</span><span class="ev">萧景琰稳固皇位</span></div>
+</section>
+
+<section class="seg" id="seg49">
+  <div class="head">
+    <span class="no">第 49 段</span>
+    <span class="tm">第25集·上</span>
+    <h3>夏江势力瓦解</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行，夏江势力迅速瓦解，皇帝震怒，下令彻查。蒙挚调查发现夏江自尽，真相得以澄清。萧景琰稳固皇位，朝堂局势稳定。梅长苏与蒙挚继续调查，发现夏江与谢玉勾结的证据。</p>
+  <div class="events"><span class="ev">夏江势力瓦解</span><span class="ev">真相得以澄清</span><span class="ev">梅长苏继续调查</span></div>
+</section>
+
+<section class="seg" id="seg50">
+  <div class="head">
+    <span class="no">第 50 段</span>
+    <span class="tm">第25集·下</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>梅长苏揭露夏江与谢玉勾结，蒙挚协助调查。皇帝下令彻查，萧景琰稳固皇位。夏江势力进一步瓦解，梅长苏与蒙挚深入挖掘，发现更多线索。</p>
+  <div class="events"><span class="ev">梅长苏揭露勾结</span><span class="ev">皇帝下令彻查</span><span class="ev">夏江势力瓦解</span></div>
+</section>
+
+<section class="seg" id="seg51">
+  <div class="head">
+    <span class="no">第 51 段</span>
+    <span class="tm">第26集·上</span>
+    <h3>蒙挚查案</h3>
+  </div>
+  <p>蒙挚深入调查夏江与谢玉勾结的真相，发现更多关键证据。皇帝下令严查，萧景琰稳固皇位。梅长苏与蒙挚继续挖掘，揭示更多罪行。</p>
+  <div class="events"><span class="ev">蒙挚调查夏江与谢玉勾结</span><span class="ev">发现关键证据</span><span class="ev">皇帝下令严查</span></div>
+</section>
+
+<section class="seg" id="seg52">
+  <div class="head">
+    <span class="no">第 52 段</span>
+    <span class="tm">第26集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>梅长苏揭露夏江与谢玉勾结，蒙挚协助调查。皇帝下令彻查，萧景琰稳固皇位。夏江势力进一步瓦解，梅长苏与蒙挚深入挖掘，发现更多线索。夏江自尽，真相得以澄清。萧景琰稳固皇位，朝堂局势稳定。梅长苏与蒙挚继续调查，发现夏江与谢玉勾结的更多证据，揭露谢玉罪行。皇帝震怒，下令严查，萧景琰稳固皇位。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">夏江自尽，真相澄清</span><span class="ev">皇帝震怒，下令严查</span></div>
+</section>
+
+<section class="seg" id="seg53">
+  <div class="head">
+    <span class="no">第 53 段</span>
+    <span class="tm">第27集·上</span>
+    <h3>密室商议</h3>
+  </div>
+  <p>梅长苏与靖王在密室商议，决定利用谢玉势力残余巩固权力，靖王采纳梅长苏建议，开始布局。同时，萧景琰得知夏江罪行，怒火中烧，决定亲自调查。</p>
+  <div class="events"><span class="ev">靖王采纳梅长苏建议</span><span class="ev">萧景琰决定调查夏江</span></div>
+</section>
+
+<section class="seg" id="seg54">
+  <div class="head">
+    <span class="no">第 54 段</span>
+    <span class="tm">第27集·下</span>
+    <h3>靖王登基前的布局</h3>
+  </div>
+  <p>梅长苏与靖王在密室中商议，决定利用谢玉势力残余巩固权力，靖王采纳梅长苏建议，开始布局。同时，萧景琰得知夏江罪行，怒火中烧，决定亲自调查。梅长苏提醒萧景琰注意安全，萧景琰表示理解。随后，梅长苏与蒙挚会面，讨论下一步行动计划。蒙挚提出要加强对夏江势力的监控，梅长苏表示赞同。最后，梅长苏前往皇宫，向皇帝汇报调查进展，皇帝对梅长苏的忠诚表示赞赏。</p>
+  <div class="events"><span class="ev">靖王采纳梅长苏建议</span><span class="ev">萧景琰决定亲自调查</span><span class="ev">梅长苏与蒙挚讨论行动计划</span><span class="ev">梅长苏向皇帝汇报调查进展</span></div>
+</section>
+
+<section class="seg" id="seg55">
+  <div class="head">
+    <span class="no">第 55 段</span>
+    <span class="tm">第28集·上</span>
+    <h3>密室布局</h3>
+  </div>
+  <p>梅长苏与靖王密室商议，制定巩固权力的计划。靖王采纳梅长苏建议，开始布局。萧景琰得知夏江罪行，怒火中烧，决定亲自调查。梅长苏提醒萧景琰注意安全。</p>
+  <div class="events"><span class="ev">梅长苏与靖王密室商议</span><span class="ev">萧景琰决定亲自调查</span><span class="ev">梅长苏提醒萧景琰注意安全</span></div>
+</section>
+
+<section class="seg" id="seg56">
+  <div class="head">
+    <span class="no">第 56 段</span>
+    <span class="tm">第28集·下</span>
+    <h3>密室布局续篇</h3>
+  </div>
+  <p>梅长苏与靖王继续密室商议，详细制定巩固权力的策略。靖王对梅长苏的建议表示赞同，两人达成共识。同时，萧景琰亲自调查夏江罪行，深入宫中搜集证据，梅长苏提醒他注意安全，以免暴露行踪。</p>
+  <div class="events"><span class="ev">梅长苏与靖王密室商议</span><span class="ev">靖王采纳梅长苏建议</span><span class="ev">萧景琰调查夏江罪行</span></div>
+</section>
+
+<section class="seg" id="seg57">
+  <div class="head">
+    <span class="no">第 57 段</span>
+    <span class="tm">第29集·上</span>
+    <h3>靖王登基前的密谋</h3>
+  </div>
+  <p>梅长苏与靖王密谋巩固权力，靖王采纳梅长苏建议，开始布局。萧景琰得知夏江罪行，怒火中烧，决定亲自调查。梅长苏提醒萧景琰注意安全。靖王决定利用谢玉势力残余巩固权力，梅长苏制定详细策略。萧景琰深入宫中搜集证据，梅长苏密切关注局势。</p>
+  <div class="events"><span class="ev">靖王采纳梅长苏建议</span><span class="ev">萧景琰决定调查夏江</span><span class="ev">梅长苏制定巩固策略</span></div>
+</section>
+
+<section class="seg" id="seg58">
+  <div class="head">
+    <span class="no">第 58 段</span>
+    <span class="tm">第29集·下</span>
+    <h3>靖王登基前夕</h3>
+  </div>
+  <p>梅长苏与靖王密谋巩固权力，靖王采纳梅长苏建议，开始布局。萧景琰亲自调查夏江罪行，深入宫中搜集证据，梅长苏提醒他注意安全。靖王决定利用谢玉势力残余巩固权力，同时，梅长苏设计让谢玉自食恶果，揭露其罪行。</p>
+  <div class="events"><span class="ev">靖王采纳梅长苏建议</span><span class="ev">萧景琰调查夏江罪行</span><span class="ev">靖王利用谢玉势力</span><span class="ev">梅长苏揭露谢玉罪行</span></div>
+</section>
+
+<section class="seg" id="seg59">
+  <div class="head">
+    <span class="no">第 59 段</span>
+    <span class="tm">第30集·上</span>
+    <h3>揭露夏江罪行</h3>
+  </div>
+  <p>梅长苏利用夏江的弱点，设计陷阱揭露其罪行。夏江试图辩解，但证据确凿，最终被梅长苏揭露真相。萧景琰得知真相后，愤怒地要求严惩夏江。梅长苏提醒萧景琰注意安全，同时继续布局巩固靖王的权力。</p>
+  <div class="events"><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">萧景琰要求严惩夏江</span><span class="ev">梅长苏提醒萧景琰注意安全</span></div>
+</section>
+
+<section class="seg" id="seg60">
+  <div class="head">
+    <span class="no">第 60 段</span>
+    <span class="tm">第30集·下</span>
+    <h3>揭露真相</h3>
+  </div>
+  <p>梅长苏揭露夏江罪行，夏江试图辩解，但证据确凿，最终被梅长苏揭露真相。萧景琰得知真相后，愤怒地要求严惩夏江。梅长苏提醒萧景琰注意安全，同时继续巩固靖王权力。靖王采纳梅长苏建议，开始布局。萧景琰亲自调查夏江罪行，深入宫中搜集证据，梅长苏提醒他注意安全。靖王决定利用谢玉势力残余巩固权力，同时，梅长苏与靖王密谋巩固权力，靖王采纳梅长苏建议，开始布局。</p>
+  <div class="events"><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">萧景琰要求严惩夏江</span><span class="ev">梅长苏提醒萧景琰注意安全</span></div>
+</section>
+
+<section class="seg" id="seg61">
+  <div class="head">
+    <span class="no">第 61 段</span>
+    <span class="tm">第31集·上</span>
+    <h3>靖王布局巩固</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，开始布局巩固权力。萧景琰深入宫中搜集夏江罪行证据，梅长苏提醒其注意安全。靖王利用谢玉势力残余巩固权力，同时与梅长苏密谋下一步计划。</p>
+  <div class="events"><span class="ev">靖王采纳梅长苏建议</span><span class="ev">萧景琰搜集证据</span><span class="ev">靖王巩固权力</span></div>
+</section>
+
+<section class="seg" id="seg62">
+  <div class="head">
+    <span class="no">第 62 段</span>
+    <span class="tm">第31集·下</span>
+    <h3>靖王登基前的准备</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，开始布局巩固权力。萧景琰深入宫中搜集夏江罪行证据，梅长苏提醒其注意安全。靖王利用谢玉势力残余巩固权力，同时与梅长苏密谋下一步计划。萧景琰在宫中遭遇刺客，险些丧命，梅长苏及时赶到，救下萧景琰。梅长苏利用夏江的罪行，向皇帝进言，要求严惩夏江。皇帝下令彻查夏江罪行，夏江陷入绝望。</p>
+  <div class="events"><span class="ev">靖王布局巩固权力</span><span class="ev">萧景琰宫中遇刺</span><span class="ev">梅长苏救下萧景琰</span><span class="ev">梅长苏向皇帝进言要求严惩夏江</span></div>
+</section>
+
+<section class="seg" id="seg63">
+  <div class="head">
+    <span class="no">第 63 段</span>
+    <span class="tm">第32集·上</span>
+    <h3>靖王密会</h3>
+  </div>
+  <p>靖王秘密会见梅长苏，商讨如何巩固皇位。梅长苏提出利用谢玉的势力残余，靖王采纳。同时，萧景琰在宫中继续搜集夏江罪行证据，梅长苏提醒其注意安全。萧景琰愤怒地要求严惩夏江，梅长苏则提醒其谨慎行事。</p>
+  <div class="events"><span class="ev">靖王密会梅长苏</span><span class="ev">商讨巩固皇位</span><span class="ev">萧景琰搜集证据</span><span class="ev">梅长苏提醒注意安全</span></div>
+</section>
+
+<section class="seg" id="seg64">
+  <div class="head">
+    <span class="no">第 64 段</span>
+    <span class="tm">第32集·下</span>
+    <h3>靖王布局稳固</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，巩固权力。萧景琰在宫中搜集夏江罪行证据，梅长苏提醒其注意安全。靖王利用谢玉势力残余巩固权力，同时与梅长苏密谋下一步计划。萧景琰愤怒地要求严惩夏江，梅长苏设计让谢玉自食恶果。</p>
+  <div class="events"><span class="ev">靖王巩固权力</span><span class="ev">萧景琰搜集证据</span><span class="ev">梅长苏提醒安全</span><span class="ev">设计让谢玉自食恶果</span></div>
+</section>
+
+<section class="seg" id="seg65">
+  <div class="head">
+    <span class="no">第 65 段</span>
+    <span class="tm">第33集·上</span>
+    <h3>靖王稳固皇位</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，利用谢玉势力残余巩固权力。萧景琰在宫中搜集夏江罪行证据，梅长苏提醒其注意安全。靖王与梅长苏密谋下一步计划，萧景琰愤怒要求严惩夏江。</p>
+  <div class="events"><span class="ev">靖王巩固权力</span><span class="ev">萧景琰搜集证据</span><span class="ev">靖王与梅长苏密谋</span></div>
+</section>
+
+<section class="seg" id="seg66">
+  <div class="head">
+    <span class="no">第 66 段</span>
+    <span class="tm">第33集·下</span>
+    <h3>靖王布局稳固</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，巩固权力。萧景琰在宫中搜集夏江罪行证据，梅长苏提醒其注意安全。靖王利用谢玉势力残余巩固权力，同时与梅长苏密谋下一步计划。萧景琰愤怒要求严惩夏江。</p>
+  <div class="events"><span class="ev">靖王巩固权力</span><span class="ev">萧景琰搜集证据</span><span class="ev">梅长苏提醒安全</span><span class="ev">靖王密谋下一步</span></div>
+</section>
+
+<section class="seg" id="seg67">
+  <div class="head">
+    <span class="no">第 67 段</span>
+    <span class="tm">第34集·上</span>
+    <h3>靖王密谋除奸</h3>
+  </div>
+  <p>靖王与梅长苏密谋除去夏江，萧景琰在宫中继续搜集证据，穆青成功潜入夏江府中，窃取关键证据，夏江察觉不妥，开始暗中调查。</p>
+  <div class="events"><span class="ev">靖王密谋除奸</span><span class="ev">萧景琰搜集证据</span><span class="ev">穆青潜入夏府</span><span class="ev">夏江察觉不妥</span></div>
+</section>
+
+<section class="seg" id="seg68">
+  <div class="head">
+    <span class="no">第 68 段</span>
+    <span class="tm">第34集·下</span>
+    <h3>夏江覆灭</h3>
+  </div>
+  <p>靖王采纳梅长苏建议，策划除掉夏江。穆青潜入夏江府，窃取关键证据。夏江察觉异常，暗中调查。梅长苏设计陷阱，让夏江自投罗网。萧景琰在宫中继续搜集证据，确保计划顺利进行。</p>
+  <div class="events"><span class="ev">穆青潜入夏江府</span><span class="ev">夏江暗中调查</span><span class="ev">梅长苏设计陷阱</span></div>
+</section>
+
+<section class="seg" id="seg69">
+  <div class="head">
+    <span class="no">第 69 段</span>
+    <span class="tm">第35集·上</span>
+    <h3>梅长苏设计陷阱</h3>
+  </div>
+  <p>梅长苏设计陷阱，引诱夏江自投罗网，萧景琰在宫中继续搜集证据，穆青成功潜入夏江府中，窃取关键证据。夏江察觉异常，暗中调查，但最终陷入梅长苏的陷阱，被靖王逮捕。</p>
+  <div class="events"><span class="ev">梅长苏设计陷阱</span><span class="ev">夏江自投罗网</span><span class="ev">穆青潜入夏江府</span><span class="ev">夏江被逮捕</span></div>
+</section>
+
+<section class="seg" id="seg70">
+  <div class="head">
+    <span class="no">第 70 段</span>
+    <span class="tm">第35集·下</span>
+    <h3>夏江被捕</h3>
+  </div>
+  <p>梅长苏巧妙设计陷阱，夏江中计被捕，萧景琰在宫中搜集证据，穆青成功潜入夏江府，窃取关键证据。夏江察觉异常，暗中调查，但最终陷入梅长苏的陷阱，被靖王逮捕。穆青将证据交给梅长苏，夏江势力动摇。</p>
+  <div class="events"><span class="ev">夏江中计被捕</span><span class="ev">穆青潜入夏江府</span><span class="ev">证据交给梅长苏</span></div>
+</section>
+
+<section class="seg" id="seg71">
+  <div class="head">
+    <span class="no">第 71 段</span>
+    <span class="tm">第36集·上</span>
+    <h3>夏江伏诛</h3>
+  </div>
+  <p>靖王采纳梅长苏的建议，穆青潜入夏江府窃取证据。夏江察觉异常，暗中调查，梅长苏设计陷阱，让夏江自投罗网。萧景琰在宫中搜集证据，确保计划顺利实施。夏江被捕，夏江的势力开始瓦解。</p>
+  <div class="events"><span class="ev">穆青潜入夏江府</span><span class="ev">梅长苏设计陷阱</span><span class="ev">夏江被捕</span></div>
+</section>
+
+<section class="seg" id="seg72">
+  <div class="head">
+    <span class="no">第 72 段</span>
+    <span class="tm">第36集·下</span>
+    <h3>夏江伏诛</h3>
+  </div>
+  <p>夏江被靖王逮捕后，梅长苏在朝堂上揭露夏江罪行，夏江的势力迅速瓦解。穆青将证据呈上，皇帝震怒，下令处决夏江。夏江在临死前试图反咬一口，但梅长苏早已准备好应对。夏江最终伏诛，赤焰军案真相大白。</p>
+  <div class="events"><span class="ev">夏江被捕伏诛</span><span class="ev">梅长苏揭露夏江罪行</span><span class="ev">皇帝下令处决夏江</span></div>
+</section>
+
+<section class="seg" id="seg73">
+  <div class="head">
+    <span class="no">第 73 段</span>
+    <span class="tm">第37集·上</span>
+    <h3>夏江自首真相大白</h3>
+  </div>
+  <p>夏江在梅长苏的逼迫下自首，交代罪行；皇帝震怒，下令严惩谢玉；梅长苏揭露谢玉阴谋，谢玉自杀；靖王地位稳固，朝局趋于稳定。萧景琰对梅长苏的忠诚愈发坚定。皇帝下令调查夏江自首背后的真相，发现梅长苏与夏江的关联。梅长苏巧妙地引导皇帝，使皇帝对夏江的怀疑减轻。同时，梅长苏安排萧景琰暗中调查谢玉的遗产，确保靖王利益不受损害。</p>
+  <div class="events"><span class="ev">夏江自首交代罪行</span><span class="ev">皇帝震怒下令严惩谢玉</span><span class="ev">梅长苏揭露谢玉阴谋</span><span class="ev">萧景琰忠诚坚定</span></div>
+</section>
+
+<section class="seg" id="seg74">
+  <div class="head">
+    <span class="no">第 74 段</span>
+    <span class="tm">第37集·下</span>
+    <h3>皇帝震怒</h3>
+  </div>
+  <p>皇帝震怒下令严惩谢玉，梅长苏揭露谢玉阴谋，谢玉自杀，靖王地位稳固，朝局趋于稳定。萧景琰对梅长苏的忠诚愈发坚定。皇帝下令调查夏江罪行，靖王协助调查，夏江最终自首，真相大白。</p>
+  <div class="events"><span class="ev">皇帝震怒严惩谢玉</span><span class="ev">梅长苏揭露谢玉阴谋</span><span class="ev">谢玉自杀</span><span class="ev">靖王地位稳固</span></div>
+</section>
+
+<section class="seg" id="seg75">
+  <div class="head">
+    <span class="no">第 75 段</span>
+    <span class="tm">第38集·上</span>
+    <h3>夏江罪行调查</h3>
+  </div>
+  <p>皇帝下令彻查夏江罪行，梅长苏协助调查。夏江在狱中自缢身亡，穆青在调查中发现夏江与谢玉的关联，靖王对夏江的死表示悲痛。梅长苏提出需进一步调查谢玉，靖王表示同意。</p>
+  <div class="events"><span class="ev">皇帝下令调查夏江罪行</span><span class="ev">夏江自缢身亡</span><span class="ev">穆青发现夏江与谢玉关联</span></div>
+</section>
+
+<section class="seg" id="seg76">
+  <div class="head">
+    <span class="no">第 76 段</span>
+    <span class="tm">第38集·下</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>皇帝下令彻查夏江罪行，梅长苏协助调查。夏江在狱中自缢身亡，穆青发现夏江与谢玉关联，靖王悲痛。梅长苏提议继续调查谢玉，靖王同意。皇帝震怒下令严惩谢玉，梅长苏揭露谢玉阴谋，谢玉自杀。靖王地位稳固，朝局趋于稳定。萧景琰对梅长苏忠诚愈发坚定。</p>
+  <div class="events"><span class="ev">夏江自缢身亡</span><span class="ev">穆青发现关联</span><span class="ev">梅长苏提议继续调查</span></div>
+</section>
+
+<section class="seg" id="seg77">
+  <div class="head">
+    <span class="no">第 77 段</span>
+    <span class="tm">第39集·上</span>
+    <h3>夏江自首</h3>
+  </div>
+  <p>皇帝震怒下令彻查夏江罪行，梅长苏协助调查。夏江在狱中自缢身亡，穆青发现夏江与谢玉的关联，靖王悲痛。梅长苏提议继续调查谢玉，靖王同意。皇帝下令严惩谢玉，梅长苏揭露谢玉阴谋，谢玉自杀。靖王地位稳固，朝局趋于稳定。</p>
+  <div class="events"><span class="ev">夏江自缢身亡</span><span class="ev">穆青发现关联</span><span class="ev">梅长苏揭露谢玉阴谋</span><span class="ev">谢玉自杀</span></div>
+</section>
+
+<section class="seg" id="seg78">
+  <div class="head">
+    <span class="no">第 78 段</span>
+    <span class="tm">第39集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>梅长苏揭露谢玉罪行，谢玉自杀身亡，皇帝震怒。梅长苏提议继续追查，靖王表示支持。皇帝下令严惩谢玉，谢玉自杀谢罪。谢玉的部下被逮捕，朝堂局势动荡。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">谢玉自杀身亡</span><span class="ev">皇帝震怒追查</span><span class="ev">谢玉部下被捕</span></div>
+</section>
+
+<section class="seg" id="seg79">
+  <div class="head">
+    <span class="no">第 79 段</span>
+    <span class="tm">第40集·上</span>
+    <h3>谢玉自杀谢罪</h3>
+  </div>
+  <p>谢玉在皇帝震怒之下自杀谢罪，谢玉的部下被逮捕。梅长苏揭露谢玉罪行，朝堂局势动荡。皇帝下令严惩谢玉，靖王表示支持。穆青发现夏江与谢玉的关联，靖王悲痛。皇帝下令彻查夏江罪行，梅长苏协助调查。夏江在狱中自缢身亡。</p>
+  <div class="events"><span class="ev">谢玉自杀谢罪</span><span class="ev">谢玉部下被逮捕</span><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">穆青发现夏江与谢玉关联</span></div>
+</section>
+
+<section class="seg" id="seg80">
+  <div class="head">
+    <span class="no">第 80 段</span>
+    <span class="tm">第40集·下</span>
+    <h3>真相大白终章</h3>
+  </div>
+  <p>皇帝震怒下令彻查夏江罪行，梅长苏协助调查。夏江自缢身亡，穆青发现夏江与谢玉的关联，靖王悲痛。梅长苏揭露谢玉罪行，谢玉自杀身亡，皇帝震怒。梅长苏提议继续追查，靖王表示支持。皇帝下令严惩谢玉，谢玉自杀谢罪。谢玉的部下被逮捕，朝堂局势动荡。皇帝下令彻查谢玉罪行，靖王表示支持。穆青发现夏江与谢玉的关联，靖王悲痛。皇帝下令彻查。</p>
+  <div class="events"><span class="ev">夏江自缢身亡</span><span class="ev">穆青发现关联</span><span class="ev">梅长苏揭露罪行</span><span class="ev">谢玉自杀谢罪</span></div>
+</section>
+
+<section class="seg" id="seg81">
+  <div class="head">
+    <span class="no">第 81 段</span>
+    <span class="tm">第41集·上</span>
+    <h3>夏江自缢身亡</h3>
+  </div>
+  <p>梅长苏协助调查夏江罪行，夏江无法承受压力，自缢身亡。皇帝下令彻查夏江罪行，靖王悲痛。穆青发现夏江与谢玉的关联，梅长苏揭露谢玉罪行，谢玉自杀身亡，皇帝震怒。梅长苏提议继续追查，靖王表示支持。皇帝下令严惩谢玉，谢玉自杀谢罪，谢玉的部下被逮捕。朝堂局势动荡。</p>
+  <div class="events"><span class="ev">夏江自缢身亡</span><span class="ev">皇帝下令彻查夏江罪行</span><span class="ev">靖王悲痛</span><span class="ev">穆青发现夏江与谢玉的关联</span></div>
+</section>
+
+<section class="seg" id="seg82">
+  <div class="head">
+    <span class="no">第 82 段</span>
+    <span class="tm">第41集·下</span>
+    <h3>夏江伏法</h3>
+  </div>
+  <p>夏江在公开审理中伏法，梅长苏协助皇帝稳定朝局，靖王在朝堂上展示才能，获得更多支持。夏江势力崩溃，朝中大臣纷纷表态支持皇帝。皇帝下令对夏江案进行公开审理，梅长苏在朝堂上揭露夏江罪行，夏江最终认罪。皇帝决定对夏江案进行公开审理，以正视听。朝中大臣对皇帝的决策表示支持，靖王在朝堂上的表现赢得更多赞誉。</p>
+  <div class="events"><span class="ev">夏江伏法</span><span class="ev">梅长苏协助皇帝稳定朝局</span><span class="ev">靖王获得更多支持</span></div>
+</section>
+
+<section class="seg" id="seg83">
+  <div class="head">
+    <span class="no">第 83 段</span>
+    <span class="tm">第42集·上</span>
+    <h3>揭露真相</h3>
+  </div>
+  <p>梅长苏在朝堂上揭露谢玉罪行，皇帝震怒。谢玉自杀身亡，皇帝下令彻查。梅长苏提议继续追查，靖王悲痛。穆青发现夏江与谢玉的关联，梅长苏揭露夏江罪行，夏江自缢身亡。皇帝下令对夏江案进行公开审理，梅长苏协助皇帝稳定朝局。</p>
+  <div class="events"><span class="ev">梅长苏揭露谢玉罪行</span><span class="ev">谢玉自杀身亡</span><span class="ev">皇帝下令彻查</span><span class="ev">夏江自缢身亡</span></div>
+</section>
+
+<section class="seg" id="seg84">
+  <div class="head">
+    <span class="no">第 84 段</span>
+    <span class="tm">第42集·下</span>
+    <h3>赐婚风波</h3>
+  </div>
+  <p>皇帝为靖王赐婚林家女儿，梅长苏与萧景琰商讨对策，防止靖王卷入政治斗争。夏江案审理完毕，皇帝表彰梅长苏。同时，夏江势力残余分子暗中活动，试图破坏靖王婚礼。梅长苏巧妙布局，挫败了敌人的阴谋。</p>
+  <div class="events"><span class="ev">皇帝赐婚靖王</span><span class="ev">梅长苏商讨对策</span><span class="ev">挫败敌人破坏婚礼</span></div>
+</section>
+
+<section class="seg" id="seg85">
+  <div class="head">
+    <span class="no">第 85 段</span>
+    <span class="tm">第43集·上</span>
+    <h3>婚礼筹备</h3>
+  </div>
+  <p>梅长苏协助靖王筹备婚礼，林殊暗中调查夏江势力残余分子，萧景琰提醒梅长苏注意安全，穆青提供情报，婚礼场地布置完成，靖王与林家女儿举行婚礼仪式，夏江势力残余分子被制服，婚礼顺利进行。</p>
+  <div class="events"><span class="ev">婚礼筹备完成</span><span class="ev">林殊调查夏江势力</span><span class="ev">萧景琰提醒梅长苏</span><span class="ev">穆青提供情报</span></div>
+</section>
+
+<section class="seg" id="seg86">
+  <div class="head">
+    <span class="no">第 86 段</span>
+    <span class="tm">第43集·下</span>
+    <h3>婚礼危机</h3>
+  </div>
+  <p>婚礼仪式顺利完成，但夏江势力残余分子趁机发动袭击，靖王受伤，梅长苏紧急救治。穆青和萧景琰联手击退敌人，婚礼得以继续。皇帝震怒，下令彻查事件，梅长苏建议加强皇宫安全。</p>
+  <div class="events"><span class="ev">婚礼仪式完成</span><span class="ev">靖王受伤</span><span class="ev">击退敌人</span><span class="ev">加强皇宫安全</span></div>
+</section>
+
+<section class="seg" id="seg87">
+  <div class="head">
+    <span class="no">第 87 段</span>
+    <span class="tm">第44集·上</span>
+    <h3>婚礼危机解除</h3>
+  </div>
+  <p>皇帝震怒，下令彻查婚礼袭击事件，梅长苏建议加强皇宫安全。穆青和萧景琰联手击退敌人，婚礼得以继续。梅长苏紧急救治受伤的靖王，穆青提供情报协助调查。皇帝表彰梅长苏，夏江势力残余分子被制服。</p>
+  <div class="events"><span class="ev">皇帝下令彻查袭击事件</span><span class="ev">穆青和萧景琰击退敌人</span><span class="ev">梅长苏救治靖王</span><span class="ev">穆青提供情报协助调查</span></div>
+</section>
+
+<section class="seg" id="seg88">
+  <div class="head">
+    <span class="no">第 88 段</span>
+    <span class="tm">第44集·下</span>
+    <h3>婚礼之后</h3>
+  </div>
+  <p>婚礼庆典落幕，夏江势力残余分子趁机发动袭击，靖王受伤。梅长苏紧急救治，穆青和萧景琰联手击退敌人，婚礼得以继续。皇帝震怒，下令彻查事件。梅长苏建议加强皇宫安全，并协助调查。皇帝表彰梅长苏的忠诚与贡献，穆青提供情报协助调查。</p>
+  <div class="events"><span class="ev">靖王婚礼受袭</span><span class="ev">梅长苏救治靖王</span><span class="ev">穆青提供情报协助调查</span></div>
+</section>
+
+<section class="seg" id="seg89">
+  <div class="head">
+    <span class="no">第 89 段</span>
+    <span class="tm">第45集·上</span>
+    <h3>夏江败局初现</h3>
+  </div>
+  <p>梅长苏利用夏江的弱点，设计陷阱使其陷入困境。夏江的亲信开始动摇，夏江的势力开始瓦解。穆青在暗中收集证据，准备揭露夏江的罪行。</p>
+  <div class="events"><span class="ev">梅长苏设计陷阱</span><span class="ev">夏江势力瓦解</span><span class="ev">穆青收集证据</span></div>
+</section>
+
+<section class="seg" id="seg90">
+  <div class="head">
+    <span class="no">第 90 段</span>
+    <span class="tm">第45集·下</span>
+    <h3>夏江败局终现</h3>
+  </div>
+  <p>梅长苏利用夏江的弱点，成功设计陷阱使其陷入绝境。夏江亲信纷纷倒戈，夏江势力彻底瓦解。穆青收集证据，揭露夏江罪行。皇帝震怒，下令彻查。梅长苏建议加强皇宫安全，确保靖王安全。</p>
+  <div class="events"><span class="ev">梅长苏设计陷阱</span><span class="ev">夏江势力瓦解</span><span class="ev">穆青收集证据</span><span class="ev">皇帝下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg91">
+  <div class="head">
+    <span class="no">第 91 段</span>
+    <span class="tm">第46集·上</span>
+    <h3>夏江覆灭</h3>
+  </div>
+  <p>夏江势力彻底瓦解，皇帝震怒下令彻查，梅长苏建议加强皇宫安全。穆青收集证据，揭露夏江罪行。夏江亲信纷纷倒戈，夏江陷入绝境。皇帝下令彻查事件，靖王受伤，梅长苏紧急救治。</p>
+  <div class="events"><span class="ev">夏江势力瓦解</span><span class="ev">揭露夏江罪行</span><span class="ev">皇帝下令彻查</span><span class="ev">靖王受伤救治</span></div>
+</section>
+
+<section class="seg" id="seg92">
+  <div class="head">
+    <span class="no">第 92 段</span>
+    <span class="tm">第46集·下</span>
+    <h3>遗孤安顿</h3>
+  </div>
+  <p>梅长苏和穆青将夏江遗孤秘密安置，确保其安全。萧景琰调查遗孤下落，与梅长苏保持联系。皇帝震怒，下令彻查，朝堂局势紧张。梅长苏与穆青商议对策，确保琅琊榜安全。</p>
+  <div class="events"><span class="ev">遗孤秘密安置</span><span class="ev">皇帝下令彻查</span><span class="ev">梅长苏与穆青商议对策</span></div>
+</section>
+
+<section class="seg" id="seg93">
+  <div class="head">
+    <span class="no">第 93 段</span>
+    <span class="tm">第47集·上</span>
+    <h3>遗孤真相大白</h3>
+  </div>
+  <p>梅长苏和穆青成功安置夏江遗孤，萧景琰找到遗孤并秘密转移。皇帝震怒下令彻查，梅长苏与穆青商议对策，确保琅琊榜安全。同时，萧景琰暗中调查，试图找到夏江遗孤的下落。</p>
+  <div class="events"><span class="ev">梅长苏安置遗孤</span><span class="ev">皇帝下令彻查</span><span class="ev">萧景琰调查遗孤</span></div>
+</section>
+
+<section class="seg" id="seg94">
+  <div class="head">
+    <span class="no">第 94 段</span>
+    <span class="tm">第47集·下</span>
+    <h3>遗孤被保护</h3>
+  </div>
+  <p>梅长苏与穆青成功安置夏江遗孤，确保其安全。萧景琰暗中调查，发现遗孤下落。皇帝震怒，下令彻查，梅长苏与穆青商议对策，确保琅琊榜安全。同时，萧景琰暗中调查，试图找到夏江遗孤的下落。</p>
+  <div class="events"><span class="ev">遗孤被安置</span><span class="ev">萧景琰调查遗孤</span><span class="ev">皇帝下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg95">
+  <div class="head">
+    <span class="no">第 95 段</span>
+    <span class="tm">第48集·上</span>
+    <h3>遗孤真相大白</h3>
+  </div>
+  <p>梅长苏与穆青成功安置夏江遗孤，萧景琰找到遗孤并秘密转移。皇帝震怒下令彻查，梅长苏与穆青商议对策，确保琅琊榜安全。同时，萧景琰暗中调查，试图找到夏江遗孤的下落。梅长苏利用夏江的情报网络，逐步揭开夏江的罪行，为遗孤的安全争取时间。</p>
+  <div class="events"><span class="ev">梅长苏安置遗孤</span><span class="ev">萧景琰转移遗孤</span><span class="ev">皇帝下令彻查</span><span class="ev">梅长苏揭露夏江罪行</span></div>
+</section>
+
+<section class="seg" id="seg96">
+  <div class="head">
+    <span class="no">第 96 段</span>
+    <span class="tm">第48集·下</span>
+    <h3>遗孤真相大白</h3>
+  </div>
+  <p>梅长苏与穆青安置夏江遗孤，萧景琰秘密转移。皇帝震怒下令彻查，梅长苏与穆青商议对策，确保琅琊榜安全。萧景琰暗中调查，试图找到夏江遗孤下落。</p>
+  <div class="events"><span class="ev">梅长苏安置遗孤</span><span class="ev">萧景琰转移遗孤</span><span class="ev">皇帝下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg97">
+  <div class="head">
+    <span class="no">第 97 段</span>
+    <span class="tm">第49集·上</span>
+    <h3>遗孤真相大白</h3>
+  </div>
+  <p>梅长苏与穆青安置夏江遗孤，萧景琰秘密转移。皇帝震怒下令彻查，梅长苏与穆青商议对策，确保琅琊榜安全。萧景琰暗中调查，试图找到夏江遗孤下落。皇帝下令彻查，梅长苏与穆青应对，萧景琰暗中寻找遗孤，发现其下落，梅长苏揭示真相，皇帝下令彻查。</p>
+  <div class="events"><span class="ev">梅长苏揭示真相</span><span class="ev">皇帝下令彻查</span><span class="ev">萧景琰寻找遗孤</span></div>
+</section>
+
+<section class="seg" id="seg98">
+  <div class="head">
+    <span class="no">第 98 段</span>
+    <span class="tm">第49集·下</span>
+    <h3>遗孤安置</h3>
+  </div>
+  <p>梅长苏与穆青成功安置夏江遗孤，萧景琰秘密转移。皇帝震怒下令彻查，梅长苏与穆青商议对策，确保琅琊榜安全。萧景琰暗中调查，试图找到夏江遗孤下落。皇帝下令彻查，梅长苏与穆青巧妙应对，确保遗孤安全。萧景琰发现线索，追踪至一神秘宅院。</p>
+  <div class="events"><span class="ev">梅长苏安置遗孤</span><span class="ev">皇帝下令彻查</span><span class="ev">萧景琰追踪线索</span></div>
+</section>
+
+<section class="seg" id="seg99">
+  <div class="head">
+    <span class="no">第 99 段</span>
+    <span class="tm">第50集·上</span>
+    <h3>遗孤追踪</h3>
+  </div>
+  <p>梅长苏与穆青继续追踪夏江遗孤，萧景琰暗中协助。皇帝下令彻查，梅长苏巧妙应对。穆青在市井中发现线索，梅长苏利用琅琊榜势力布局。萧景琰与梅长苏会面，讨论遗孤安全。</p>
+  <div class="events"><span class="ev">穆青发现线索</span><span class="ev">梅长苏布局</span><span class="ev">萧景琰协助</span></div>
+</section>
+
+<section class="seg" id="seg100">
+  <div class="head">
+    <span class="no">第 100 段</span>
+    <span class="tm">第50集·下</span>
+    <h3>遗孤寻踪</h3>
+  </div>
+  <p>梅长苏与穆青继续追踪夏江遗孤，穆青在市井中发现线索，梅长苏利用琅琊榜势力布局。萧景琰暗中协助，梅长苏巧妙应对皇帝的彻查。最终，他们在一片混乱中找到了夏江遗孤，并将其安全转移。皇帝震怒，下令加强调查，但梅长苏凭借智谋，成功化解了危机。</p>
+  <div class="events"><span class="ev">穆青发现线索</span><span class="ev">梅长苏布局解危</span><span class="ev">夏江遗孤安全转移</span></div>
+</section>
+
+<section class="seg" id="seg101">
+  <div class="head">
+    <span class="no">第 101 段</span>
+    <span class="tm">第51集·上</span>
+    <h3>遗孤危机解除</h3>
+  </div>
+  <p>梅长苏与穆青成功找到夏江遗孤，但皇帝震怒下令彻查，梅长苏巧妙应对，萧景琰暗中协助转移遗孤，确保琅琊榜安全。穆青在市井中发现线索，梅长苏利用琅琊榜势力布局，最终在一片混乱中找到遗孤，并安全转移。皇帝下令彻查，梅长苏与穆青商议对策，确保琅琊榜安全。萧景琰暗中调查，试图找到夏江遗孤下落。皇帝下令彻查，梅长苏巧妙应对。</p>
+  <div class="events"><span class="ev">梅长苏穆青找到遗孤</span><span class="ev">皇帝下令彻查</span><span class="ev">萧景琰协助转移遗孤</span><span class="ev">确保琅琊榜安全</span></div>
+</section>
+
+<section class="seg" id="seg102">
+  <div class="head">
+    <span class="no">第 102 段</span>
+    <span class="tm">第51集·下</span>
+    <h3>遗孤得救</h3>
+  </div>
+  <p>梅长苏与穆青成功找到夏江遗孤，皇帝震怒下令彻查，梅长苏巧妙应对，萧景琰暗中协助转移遗孤，确保琅琊榜安全。穆青在市井中发现线索，梅长苏利用琅琊榜势力布局，最终在混乱中找到遗孤，并成功护送至安全之地。皇帝下令追捕，梅长苏设计迷惑敌人，保护遗孤安全。</p>
+  <div class="events"><span class="ev">遗孤被找到</span><span class="ev">皇帝下令彻查</span><span class="ev">梅长苏设计保护</span></div>
+</section>
+
+<section class="seg" id="seg103">
+  <div class="head">
+    <span class="no">第 103 段</span>
+    <span class="tm">第52集·上</span>
+    <h3>遗孤安顿</h3>
+  </div>
+  <p>梅长苏将夏江遗孤安置于安全之地，同时秘密联络琅琊榜旧部，准备应对可能出现的变故。穆青在市井中继续搜集情报，萧景琰暗中保护遗孤。夏江罪行逐渐浮出水面，梅长苏策划揭露真相。</p>
+  <div class="events"><span class="ev">安置夏江遗孤</span><span class="ev">联络琅琊榜旧部</span><span class="ev">穆青搜集情报</span><span class="ev">萧景琰暗中保护</span></div>
+</section>
+
+<section class="seg" id="seg104">
+  <div class="head">
+    <span class="no">第 104 段</span>
+    <span class="tm">第52集·下</span>
+    <h3>遗孤秘密转移</h3>
+  </div>
+  <p>梅长苏与萧景琰密谋将夏江遗孤秘密转移，避开皇帝追查。穆青继续搜集情报，梅长苏利用琅琊榜势力布局，确保遗孤安全。夏江罪行逐渐浮出水面，梅长苏策划揭露真相。</p>
+  <div class="events"><span class="ev">遗孤秘密转移</span><span class="ev">情报搜集加速</span><span class="ev">揭露真相策划</span></div>
+</section>
+
+<section class="seg" id="seg105">
+  <div class="head">
+    <span class="no">第 105 段</span>
+    <span class="tm">第53集·上</span>
+    <h3>遗孤转危为安</h3>
+  </div>
+  <p>梅长苏与萧景琰成功转移夏江遗孤，避开皇帝追查。穆青继续搜集情报，梅长苏利用琅琊榜势力布局，确保遗孤安全。夏江罪行逐渐浮出水面，梅长苏策划揭露真相。皇帝震怒下令彻查，梅长苏巧妙应对，萧景琰暗中协助转移遗孤，确保琅琊榜安全。穆青在市井中发现线索，梅长苏利用琅琊榜势力布局，最终在混乱中找到夏江遗孤。</p>
+  <div class="events"><span class="ev">遗孤成功转移</span><span class="ev">夏江罪行浮出水面</span><span class="ev">梅长苏策划揭露真相</span></div>
+</section>
+
+<section class="seg" id="seg106">
+  <div class="head">
+    <span class="no">第 106 段</span>
+    <span class="tm">第53集·下</span>
+    <h3>谢玉伏法</h3>
+  </div>
+  <p>谢玉被押至刑场，靖王监刑，谢玉罪行公之于众。谢玉党羽纷纷投降，朝政逐渐稳定。梅长苏与靖王商讨未来计划，决定共同应对新的挑战。蒙挚和穆青暗中调查谢玉余党，确保朝政安全。</p>
+  <div class="events"><span class="ev">谢玉伏法”，“朝政稳定”，“商讨未来计划</span></div>
+</section>
+
+<section class="seg" id="seg107">
+  <div class="head">
+    <span class="no">第 107 段</span>
+    <span class="tm">第54集·上</span>
+    <h3>谢玉伏法</h3>
+  </div>
+  <p>谢玉在刑场上伏法，靖王监刑，谢玉罪行公之于众。朝政逐渐稳定，梅长苏与靖王商讨未来计划，决定共同应对新的挑战。蒙挚和穆青暗中调查谢玉余党，确保朝政稳固。</p>
+  <div class="events"><span class="ev">谢玉伏法</span><span class="ev">靖王监刑</span><span class="ev">朝政稳定</span></div>
+</section>
+
+<section class="seg" id="seg108">
+  <div class="head">
+    <span class="no">第 108 段</span>
+    <span class="tm">第54集·下</span>
+    <h3>谢玉伏法之后</h3>
+  </div>
+  <p>谢玉伏法后，朝政稳定，梅长苏与靖王商讨未来计划。蒙挚和穆青继续调查谢玉余党，确保朝政稳固。梅长苏身体每况愈下，靖王决定亲自前往探望，两人共商对策。夏江秘密派遣手下试图破坏梅长苏的计划，但被蒙挚及时阻止。梅长苏在靖王的陪伴下，继续为国家和百姓谋划。</p>
+  <div class="events"><span class="ev">谢玉伏法，朝政稳定</span><span class="ev">梅长苏与靖王商讨未来计划</span><span class="ev">蒙挚调查谢玉余党</span><span class="ev">夏江派遣手下破坏计划</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第3集</td><td>梅长苏揭露赤焰军案真相</td></tr><tr><td>第10集</td><td>梅长苏与靖王结盟</td></tr><tr><td>第20集</td><td>夏江暴露身份，梅长苏陷入危机</td></tr><tr><td>第30集</td><td>梅长苏设计让谢玉自食恶果</td></tr><tr><td>第40集</td><td>梅长苏揭露夏江罪行，靖王登基</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">权谋斗争</span><span class="theme">复仇正义</span><span class="theme">兄弟情义</span><span class="theme">牺牲与成长</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">梅长苏完成复仇，为保护靖王牺牲，靖王登基，琅琊榜成为传奇</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-28 20:29 · 模型 glm-4-air,glm-4-flash · 共 108 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
