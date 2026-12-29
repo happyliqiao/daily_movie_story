@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我不是药神 · 分段故事梗概 · 2026-12-29</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>我不是药神<span class="year">2018</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-29</span><span class="chip">电影</span><span class="chip">中国</span><span class="chip">剧情/现实</span><span class="chip">2018</span><span class="chip">电影片长约 120 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">2010年代中国</span></div>
+    <div class="logline">药商程勇为救病患，从非法渠道走私廉价药，陷入法律与道德的困境。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">初识困境</a></li>
+<li><a href="#seg2">初涉险境</a></li>
+<li><a href="#seg3">合作筹备</a></li>
+<li><a href="#seg4">药品走私计划</a></li>
+<li><a href="#seg5">高价药真相揭露</a></li>
+<li><a href="#seg6">真相发酵</a></li>
+<li><a href="#seg7">被捕入狱</a></li>
+<li><a href="#seg8">被捕入狱</a></li>
+<li><a href="#seg9">法庭对峙</a></li>
+<li><a href="#seg10">法庭辩论升级</a></li>
+<li><a href="#seg11">法庭审判结束</a></li>
+<li><a href="#seg12">法庭外集会</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">程勇</span><span class="r">主角</span></div><div class="d">药商，为赚钱走私廉价药</div></div>
+<div class="person"><div><span class="n">刘思慧</span><span class="r">关键配角</span></div><div class="d">白血病患者，程勇的病友</div></div>
+<div class="person"><div><span class="n">吕受益</span><span class="r">关键配角</span></div><div class="d">白血病患儿父亲，程勇的合作伙伴</div></div>
+<div class="person"><div><span class="n">警察曹斌</span><span class="r">对手</span></div><div class="d">追查药品走私的警察</div></div>
+<div class="person"><div><span class="n">王传君</span><span class="r">关键配角</span></div><div class="d">病友，因高价药而生活困苦</div></div>
+<div class="person"><div><span class="n">黄毛</span><span class="r">关键配角</span></div><div class="d">程勇的司机，忠诚但冲动</div></div>
+<div class="person"><div><span class="n">孙红雷</span><span class="r">关键配角</span></div><div class="d">黑帮头目，与程勇有冲突</div></div>
+<div class="person"><div><span class="n">张长林</span><span class="r">关键配角</span></div><div class="d">印度药代理商，与程勇有利益冲突</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">发现商机</span><span class="ds">程勇开始走私廉价药，赚取利润</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">陷入困境</span><span class="ds">程勇在利益、法律和良心之间挣扎</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">揭露真相</span><span class="ds">程勇揭露高价药的真相，引起社会关注</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">法律追捕</span><span class="ds">程勇被警察追捕，面临法律制裁</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">牺牲与救赎</span><span class="ds">程勇为救病患，最终选择牺牲自己</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>初识困境</h3>
+  </div>
+  <p>程勇，一位药商，在印度药代理商张长林的介绍下，开始走私廉价药。他起初是为了赚钱，但很快意识到病患对这种药的需求。程勇在药店与病患刘思慧交谈，了解到病友吕受益因高价药生活困苦，决定帮助病友。程勇与司机黄毛讨论走私事宜，黄毛提出担忧。程勇在思考如何帮助病患的同时，也面临着法律与道德的困境。</p>
+  <div class="events"><span class="ev">程勇开始走私廉价药</span><span class="ev">程勇与病患交谈，决定帮助病友</span><span class="ev">程勇与司机讨论走私事宜</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>初涉险境</h3>
+  </div>
+  <p>程勇在印度药代理商张长林的引荐下，开始接触走私廉价药。他前往药店，与病患刘思慧交谈，了解到病友吕受益因高昂药价生活困苦。程勇决定尝试走私印度廉价药，为病友提供帮助。他与吕受益合作，开始进行药品的走私活动，但内心仍对法律有所顾虑。程勇在药店与病友交流，了解到病友吕受益的困境，决定帮助病友。他与吕受益合作，开始尝试走私印度廉价药，但内心仍对法律有所顾虑。</p>
+  <div class="events"><span class="ev">程勇接触病患刘思慧</span><span class="ev">决定走私印度廉价药</span><span class="ev">与吕受益合作</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>合作筹备</h3>
+  </div>
+  <p>程勇与吕受益商议合作，开始筹备药品走私事宜。他们购买药品，联系司机黄毛，并制定走私计划。程勇向张长林购买药品，并计划将药品带回国。同时，程勇意识到病患的困境，开始帮助病友。</p>
+  <div class="events"><span class="ev">程勇与吕受益商议合作</span><span class="ev">购买药品联系黄毛</span><span class="ev">制定走私计划</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>药品走私计划</h3>
+  </div>
+  <p>程勇与吕受益确定走私药品的细节，黄毛加入团队，三人讨论走私路线和时间。程勇向张长林确认药品数量，同时，程勇对走私的风险和可能的后果有所顾虑，但为了帮助病友，他决定冒险一试。</p>
+  <div class="events"><span class="ev">程勇与吕受益确定走私计划</span><span class="ev">黄毛加入走私团队</span><span class="ev">程勇向张长林确认药品数量</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>高价药真相揭露</h3>
+  </div>
+  <p>程勇在药店与病友王传君交流，得知病友因高价药生活困苦，决心揭露高价药的真相。他与王传君一同前往药店，当众揭露高价药的成本远低于售价，引发顾客不满。同时，程勇与黄毛在车上讨论走私药品的利润，黄毛对程勇的决定表示支持。警察曹斌暗中观察，准备采取行动。</p>
+  <div class="events"><span class="ev">程勇揭露高价药真相</span><span class="ev">顾客不满引发骚动</span><span class="ev">程勇与黄毛讨论利润</span><span class="ev">警察曹斌暗中观察</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>真相发酵</h3>
+  </div>
+  <p>程勇在药店揭露高价药真相，引发顾客不满。他与黄毛在街头分发传单，呼吁关注病患困境。同时，警察曹斌开始调查程勇的走私活动。程勇与病友王传君在公园长椅上讨论，王传君表示愿意加入走私团队。</p>
+  <div class="events"><span class="ev">程勇揭露高价药真相</span><span class="ev">程勇与黄毛分发传单</span><span class="ev">警察曹斌开始调查</span><span class="ev">王传君加入走私团队</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>被捕入狱</h3>
+  </div>
+  <p>程勇被捕，被警察曹斌带走。在审讯过程中，程勇坚称自己只是帮助病友，没有故意走私。曹斌对程勇的动机表示怀疑，但程勇的态度坚定。程勇的妻子担心丈夫的安危，前来探望，程勇安慰妻子，表示自己会承担后果。同时，吕受益和黄毛也因涉嫌走私被警方控制。</p>
+  <div class="events"><span class="ev">程勇被捕</span><span class="ev">程勇坚称帮助病友</span><span class="ev">曹斌怀疑程勇动机</span><span class="ev">程勇妻子探望</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>被捕入狱</h3>
+  </div>
+  <p>程勇在审讯中坚称自己帮助病友，曹斌表示怀疑。程勇妻子探望，黄毛街头分发传单。程勇被捕，妻子担忧。程勇与曹斌对峙，曹斌表示程勇行为违法。程勇态度坚定，称自己只是帮助病友。</p>
+  <div class="events"><span class="ev">程勇坚称帮助病友</span><span class="ev">曹斌表示怀疑</span><span class="ev">程勇妻子探望</span><span class="ev">黄毛分发传单</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>法庭对峙</h3>
+  </div>
+  <p>程勇在法庭上与曹斌对峙，曹斌质疑程勇走私药品的动机，程勇坚持自己是为了帮助病友。程勇妻子在旁听席上哭泣，黄毛在法庭外分发传单。程勇被判刑，但社会舆论开始关注药品问题。</p>
+  <div class="events"><span class="ev">程勇法庭对峙曹斌</span><span class="ev">程勇坚持帮助病友</span><span class="ev">程勇妻子旁听席哭泣</span><span class="ev">黄毛法庭外分发传单</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:30–01:40</span>
+    <h3>法庭辩论升级</h3>
+  </div>
+  <p>程勇在法庭上与曹斌展开激烈辩论，程勇强调自己的行为是出于人道主义，曹斌则坚持程勇违法。程勇妻子在旁听席上情绪崩溃，黄毛在法庭外大声呼喊，引发旁听者共鸣。程勇被判刑，但社会舆论开始转向支持程勇。</p>
+  <div class="events"><span class="ev">程勇法庭辩论</span><span class="ev">程勇妻子情绪崩溃</span><span class="ev">黄毛呼吁支持</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:40–01:50</span>
+    <h3>法庭审判结束</h3>
+  </div>
+  <p>法庭审判结束，程勇拒绝与警方合作，坚持自己的立场。曹斌表示会继续调查药品问题，病友们聚集在法院外，高呼程勇的名字，希望他能安全度过难关。程勇走出法庭，面对镜头，坚定地说出了自己的心声，表达了对病友的歉意和对社会的期望。</p>
+  <div class="events"><span class="ev">法庭审判结束</span><span class="ev">病友聚集法院外呼吁</span><span class="ev">程勇拒绝合作</span><span class="ev">曹斌承诺继续调查</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:50–02:00</span>
+    <h3>法庭外集会</h3>
+  </div>
+  <p>病友们聚集在法院外，高呼程勇的名字，希望他能安全度过难关。程勇走出法庭，面对镜头，眼含泪水，向病友们挥手致意。曹斌在远处观察，心中对程勇的勇敢和病友们的坚持感到震撼。程勇的家人在人群中焦急寻找，最终找到了他，紧紧相拥。程勇的律师与警方交涉，希望给予程勇宽大处理。</p>
+  <div class="events"><span class="ev">病友集会支持程勇</span><span class="ev">程勇走出法庭致意</span><span class="ev">曹斌观察程勇和病友</span><span class="ev">程勇家人团聚</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第10分钟</td><td>程勇开始走私廉价药</td></tr><tr><td>约第40分钟</td><td>程勇意识到病患的困境，开始帮助病友</td></tr><tr><td>约第70分钟</td><td>程勇被捕，面临法律制裁</td></tr><tr><td>约第90分钟</td><td>程勇揭露高价药的真相，引起社会关注</td></tr><tr><td>约第110分钟</td><td>程勇为救病患，选择牺牲自己</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">生存困境</span><span class="theme">道德抉择</span><span class="theme">社会正义</span><span class="theme">人性救赎</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">程勇为救病患牺牲，社会关注到药品问题，高价药被取缔，病患得到救助。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-29 17:14 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
