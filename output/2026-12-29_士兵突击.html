@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>士兵突击 · 分段故事梗概 · 2026-12-29</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>士兵突击<span class="year">2006</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-29</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">军旅/成长</span><span class="chip">2006</span><span class="chip">电视剧共 30 集，单集约 45 分钟，每集拆 2 段，全剧共 60 段</span><span class="chip">现代中国军营</span></div>
+    <div class="logline">许三多从农村青年成长为合格军人，挑战自我与命运。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 60 段</h2>
+      <ol><li><a href="#seg1">初入军营</a></li>
+<li><a href="#seg2">初尝军规</a></li>
+<li><a href="#seg3">初识钢七连</a></li>
+<li><a href="#seg4">挑战极限</a></li>
+<li><a href="#seg5">极限挑战</a></li>
+<li><a href="#seg6">夜练磨砺</a></li>
+<li><a href="#seg7">夜行训练</a></li>
+<li><a href="#seg8">深夜救援</a></li>
+<li><a href="#seg9">战术比赛夺冠</a></li>
+<li><a href="#seg10">战术比赛夺冠</a></li>
+<li><a href="#seg11">夜间突袭</a></li>
+<li><a href="#seg12">深夜救援</a></li>
+<li><a href="#seg13">夜袭敌营</a></li>
+<li><a href="#seg14">夜袭敌营后续</a></li>
+<li><a href="#seg15">夜行险境</a></li>
+<li><a href="#seg16">丛林夜行</a></li>
+<li><a href="#seg17">丛林奇遇</a></li>
+<li><a href="#seg18">夜归惊魂</a></li>
+<li><a href="#seg19">新兵训练升级</a></li>
+<li><a href="#seg20">实战演练考验</a></li>
+<li><a href="#seg21">荣誉与责任</a></li>
+<li><a href="#seg22">远程巡逻显英勇</a></li>
+<li><a href="#seg23">远程巡逻再立功</a></li>
+<li><a href="#seg24">远程巡逻总结</a></li>
+<li><a href="#seg25">新兵考核</a></li>
+<li><a href="#seg26">荣誉与压力</a></li>
+<li><a href="#seg27">晋升副班长</a></li>
+<li><a href="#seg28">巩固防御</a></li>
+<li><a href="#seg29">副班长受命</a></li>
+<li><a href="#seg30">副班长挑战</a></li>
+<li><a href="#seg31">新兵训练</a></li>
+<li><a href="#seg32">应对挑战</a></li>
+<li><a href="#seg33">实战考验再临</a></li>
+<li><a href="#seg34">实战考验再续</a></li>
+<li><a href="#seg35">选拔结束，新任副班长诞生</a></li>
+<li><a href="#seg36">新任副班长初试锋芒</a></li>
+<li><a href="#seg37">危机应对</a></li>
+<li><a href="#seg38">危机应对续篇</a></li>
+<li><a href="#seg39">实战考验再起</a></li>
+<li><a href="#seg40">战场再考验</a></li>
+<li><a href="#seg41">临危受命</a></li>
+<li><a href="#seg42">再战敌情</a></li>
+<li><a href="#seg43">临战部署</a></li>
+<li><a href="#seg44">战火洗礼</a></li>
+<li><a href="#seg45">临危受命</a></li>
+<li><a href="#seg46">胜利后的反思</a></li>
+<li><a href="#seg47">战场上的坚守</a></li>
+<li><a href="#seg48">病房中的坚持</a></li>
+<li><a href="#seg49">荣誉与牺牲</a></li>
+<li><a href="#seg50">遗志传承</a></li>
+<li><a href="#seg51">任务再启程</a></li>
+<li><a href="#seg52">任务终章</a></li>
+<li><a href="#seg53">深入敌后</a></li>
+<li><a href="#seg54">归途中的反思</a></li>
+<li><a href="#seg55">重逢与挑战</a></li>
+<li><a href="#seg56">野外生存挑战</a></li>
+<li><a href="#seg57">野外生存挑战升级</a></li>
+<li><a href="#seg58">生死考验</a></li>
+<li><a href="#seg59">绝处逢生</a></li>
+<li><a href="#seg60">勇闯险境</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">许三多</span><span class="r">主角</span></div><div class="d">农村青年，不抛弃不放弃</div></div>
+<div class="person"><div><span class="n">袁朗</span><span class="r">关键配角</span></div><div class="d">老A班长，许三多的引路人</div></div>
+<div class="person"><div><span class="n">高城</span><span class="r">关键配角</span></div><div class="d">钢七连连长，严格要求许三多</div></div>
+<div class="person"><div><span class="n">吴哲</span><span class="r">关键配角</span></div><div class="d">聪明反被聪明误，许三多的战友</div></div>
+<div class="person"><div><span class="n">史今</span><span class="r">关键配角</span></div><div class="d">许三多的班长，关爱有加</div></div>
+<div class="person"><div><span class="n">张译</span><span class="r">关键配角</span></div><div class="d">许三多的战友，性格开朗</div></div>
+<div class="person"><div><span class="n">李梦</span><span class="r">关键配角</span></div><div class="d">许三多的战友，勇敢坚强</div></div>
+<div class="person"><div><span class="n">高城妻子</span><span class="r">关键配角</span></div><div class="d">高城的妻子，支持丈夫</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">新兵训练</span><span class="ds">许三多进入军营，接受严苛训练</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">融入团队</span><span class="ds">许三多与战友们建立深厚友谊，共同成长</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">实战考验</span><span class="ds">许三多在实战中展现勇气和智慧</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">个人成长</span><span class="ds">许三多克服困难，成为优秀军人</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">荣誉归来</span><span class="ds">许三多获得荣誉，完成蜕变</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>初入军营</h3>
+  </div>
+  <p>许三多第一次走进军营，面对严格的训练和班长史今的严厉，他表现出极大的不适应。在一次夜间紧急集合中，许三多因睡过头而迟到，受到高城连长的严厉批评。在班长史今的帮助下，许三多逐渐适应了军营生活，开始接受基础的军事训练。</p>
+  <div class="events"><span class="ev">许三多迟到受批评</span><span class="ev">接受基础军事训练</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>初尝军规</h3>
+  </div>
+  <p>许三多在史今的指导下，学习基本的军事动作，虽然动作生疏，但他认真努力。在一次野外拉练中，许三多因动作不规范被高城连长训斥，但他没有放弃，坚持练习。在一次紧急集合中，许三多因动作迅速，被袁朗班长表扬，这让他对军旅生活有了新的认识。</p>
+  <div class="events"><span class="ev">许三多学习军事动作</span><span class="ev">许三多在拉练中被训斥</span><span class="ev">许三多在紧急集合中表现优异</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>初识钢七连</h3>
+  </div>
+  <p>许三多在史今的指导下，逐渐适应军营生活。他参加紧急集合训练，虽然动作生疏，但努力改正。在一次野外拉练中，许三多表现突出，赢得了高城连长的认可。史今班长对许三多的进步表示欣慰，鼓励他继续努力。</p>
+  <div class="events"><span class="ev">许三多参加紧急集合训练</span><span class="ev">许三多在野外拉练中表现突出</span><span class="ev">史今班长鼓励许三多</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>挑战极限</h3>
+  </div>
+  <p>许三多在班长史今的鼓励下，参加极限训练，克服恐惧，成功完成高难度障碍训练。在夜间紧急集合中，许三多因动作熟练被表扬，赢得战友们的尊重。同时，他帮助新兵克服困难，展现出领导才能。</p>
+  <div class="events"><span class="ev">极限训练克服恐惧</span><span class="ev">紧急集合被表扬</span><span class="ev">帮助新兵克服困难</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>极限挑战</h3>
+  </div>
+  <p>许三多在班长史今的鼓励下，参加极限训练，克服恐惧，成功完成高难度障碍训练。夜间紧急集合中，许三多动作熟练，赢得表扬和战友尊重。同时，他帮助新兵克服困难，加深了与战友之间的友谊。</p>
+  <div class="events"><span class="ev">极限训练克服恐惧</span><span class="ev">夜间集合动作熟练获表扬</span><span class="ev">帮助新兵加深友谊</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>夜练磨砺</h3>
+  </div>
+  <p>许三多在班长史今的指导下，夜以继日地进行体能训练，他的坚韧和毅力逐渐显现。在一次夜间紧急集合中，许三多凭借出色的表现，赢得了连长的表扬。同时，他帮助新兵克服困难，加深了与战友间的友谊。史今班长对许三多的进步感到欣慰，但也提醒他不能骄傲。在艰苦的训练中，许三多不断挑战自我，逐渐成长为一名合格的军人。</p>
+  <div class="events"><span class="ev">许三多夜练体能</span><span class="ev">紧急集合中表现突出</span><span class="ev">帮助新兵克服困难</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>夜行训练</h3>
+  </div>
+  <p>许三多在班长史今的带领下，参加夜间行军训练，克服黑暗和疲劳，成功完成任务。在途中，他意外发现一名受伤的战友，立即施以援手。同时，许三多在训练中展现出的坚韧和勇敢，赢得了连长的赞赏。</p>
+  <div class="events"><span class="ev">许三多参加夜间行军训练</span><span class="ev">许三多发现受伤战友并施以援手</span><span class="ev">许三多在训练中表现突出赢得赞赏</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>深夜救援</h3>
+  </div>
+  <p>许三多夜间行军训练后，发现一名受伤战友，他不顾自身安危，背起战友前进。途中，他们遭遇敌人袭击，许三多勇敢还击，成功保护了战友。同时，连队紧急集合，许三多再次展现出色表现，获得连长和战友们的赞誉。</p>
+  <div class="events"><span class="ev">发现受伤战友</span><span class="ev">勇敢还击敌人</span><span class="ev">紧急集合表现良好</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>战术比赛夺冠</h3>
+  </div>
+  <p>许三多在战术比赛中凭借出色的射击技巧和团队配合，意外获胜，获得班长史今的认可。比赛结束后，史今对许三多的进步表示赞赏，并鼓励他继续努力。同时，许三多的胜利也引起了连长高城的注意，他开始对许三多刮目相看。</p>
+  <div class="events"><span class="ev">许三多战术比赛获胜</span><span class="ev">史今认可许三多</span><span class="ev">高城注意许三多</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>战术比赛夺冠</h3>
+  </div>
+  <p>许三多在战术比赛中凭借出色的射击技巧和团队配合，意外获胜，获得班长史今的认可。比赛结束后，史今对许三多的进步表示赞赏，并鼓励他继续努力。同时，许三多的胜利也引起了其他战友的羡慕和尊重。在庆功晚会上，许三多与战友们欢聚一堂，共同庆祝这一胜利。</p>
+  <div class="events"><span class="ev">许三多战术比赛获胜</span><span class="ev">史今认可许三多</span><span class="ev">战友们庆祝胜利</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>夜间突袭</h3>
+  </div>
+  <p>许三多夜间行军训练后，发现受伤战友，勇敢背起战友前进。途中遭遇敌人袭击，许三多勇敢还击，成功保护战友。连队紧急集合，许三多再次展现勇敢一面，赢得战友们的尊敬。史今班长对许三多的表现给予肯定，鼓励他继续努力。</p>
+  <div class="events"><span class="ev">许三多夜间行军发现战友受伤</span><span class="ev">许三多勇敢还击保护战友</span><span class="ev">连队紧急集合，许三多展现勇敢一面</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>深夜救援</h3>
+  </div>
+  <p>许三多夜间行军训练后，发现受伤战友，勇敢背起战友前进。途中遭遇敌人袭击，许三多勇敢还击，成功保护战友。连队紧急集合，许三多再次展现勇敢一面，赢得战友们的尊敬。史今班长对许三多的勇敢行为表示赞赏，并鼓励他继续保持。</p>
+  <div class="events"><span class="ev">许三多发现受伤战友</span><span class="ev">许三多勇敢还击敌人</span><span class="ev">许三多赢得战友尊敬</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>夜袭敌营</h3>
+  </div>
+  <p>许三多随部队夜间突袭敌营，途中遭遇敌人伏击，他在班长史今的指挥下，勇敢还击，成功掩护战友撤退。战斗结束后，许三多因表现突出，被连长高城表扬，同时他也意识到自己需要进一步提升战斗技能。</p>
+  <div class="events"><span class="ev">夜袭敌营</span><span class="ev">许三多勇敢还击</span><span class="ev">被连长表扬</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>夜袭敌营后续</h3>
+  </div>
+  <p>许三多在班长史今的指挥下，成功掩护战友撤退。战后，高城连长表扬许三多，并要求他总结经验。许三多与战友们分享心得，大家共同进步。夜深人静，许三多躺在床上，思绪万千，对未来的军旅生涯充满期待。</p>
+  <div class="events"><span class="ev">许三多掩护战友撤退</span><span class="ev">高城连长表扬许三多</span><span class="ev">许三多总结经验</span><span class="ev">许三多期待未来</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>夜行险境</h3>
+  </div>
+  <p>许三多随部队执行夜间侦察任务，在茂密的丛林中与敌人遭遇。他机智应对，成功引导战友脱离险境。在撤回途中，许三多不顾个人安危，再次救助一名受伤战友。任务结束后，许三多因表现英勇，受到连长高城的表扬。</p>
+  <div class="events"><span class="ev">遭遇敌人</span><span class="ev">引导战友脱险</span><span class="ev">救助受伤战友</span><span class="ev">受表扬</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>丛林夜行</h3>
+  </div>
+  <p>许三多在夜间侦察任务中，机智应对敌情，成功引导战友脱离险境。撤回途中，他不顾个人安危，再次救助受伤战友。任务结束后，许三多总结经验，与战友们共同进步。</p>
+  <div class="events"><span class="ev">夜行侦察遭遇敌情</span><span class="ev">成功引导战友脱离险境</span><span class="ev">救助受伤战友</span><span class="ev">总结经验共进步</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>丛林奇遇</h3>
+  </div>
+  <p>许三多在夜间侦察任务中，成功引导战友脱离险境。撤回途中，他不顾个人安危，再次救助受伤战友。任务结束后，许三多总结经验，与战友们共同进步。他向高城连长汇报任务情况，连长对他的表现表示赞赏。同时，许三多也向史今班长请教如何提高自己的战术素养。</p>
+  <div class="events"><span class="ev">许三多成功引导战友脱离险境</span><span class="ev">许三多再次救助受伤战友</span><span class="ev">许三多向连长汇报任务情况</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>夜归惊魂</h3>
+  </div>
+  <p>许三多在夜间侦察任务后，与战友们一同返回营地。夜色中，他们遭遇敌军伏击，许三多凭借机智和勇气，再次成功引导战友们躲避敌军火力，安全撤离。任务结束后，许三多因表现突出，受到连长高城的表扬。</p>
+  <div class="events"><span class="ev">遭遇敌军伏击</span><span class="ev">许三多成功引导撤离</span><span class="ev">许三多受表扬</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>新兵训练升级</h3>
+  </div>
+  <p>许三多在班长史今的帮助下，克服恐惧，成功完成障碍训练。他的进步让连长高城刮目相看，高城开始对许三多有了新的期待。同时，许三多在训练中展现出领导才能，开始带领新兵进行训练。</p>
+  <div class="events"><span class="ev">许三多克服恐惧完成障碍训练</span><span class="ev">高城对许三多刮目相看</span><span class="ev">许三多展现领导才能带领新兵训练</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>实战演练考验</h3>
+  </div>
+  <p>许三多在实战演练中勇敢表现，成功完成各项任务，成为连队英雄。他的表现赢得了战友们的尊敬，同时也为自己赢得了荣誉。然而，实战的残酷也让许三多更加深刻地理解了军人的责任。</p>
+  <div class="events"><span class="ev">许三多实战表现勇敢完成任务</span><span class="ev">成为连队英雄获尊敬</span><span class="ev">实战让许三多理解军人责任</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>荣誉与责任</h3>
+  </div>
+  <p>许三多在荣誉面前更加坚定了军人的责任，他主动请缨参加远程巡逻任务，以实战检验自己的能力。在巡逻中，他展现出了出色的侦查能力，成功发现敌情，避免了潜在的危险。同时，他与战友张译、李梦在艰苦的环境中相互扶持，加深了战友情谊。回到连队后，许三多分享了这次巡逻的经历，激励了其他战友。</p>
+  <div class="events"><span class="ev">许三多主动请缨参加巡逻</span><span class="ev">许三多发现敌情避免危险</span><span class="ev">许三多与战友分享巡逻经历</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>远程巡逻显英勇</h3>
+  </div>
+  <p>许三多参加远程巡逻任务，凭借敏锐的侦查能力发现敌情，成功避免危险。在巡逻中，他展现出勇敢和智慧，赢得了连长高城的赞赏。同时，许三多在班长史今的牺牲后，更加坚定了军人的责任，决心继承遗志。</p>
+  <div class="events"><span class="ev">发现敌情</span><span class="ev">避免危险</span><span class="ev">赢得赞赏</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>远程巡逻再立功</h3>
+  </div>
+  <p>许三多在远程巡逻任务中再次展现出出色的侦查能力，成功发现并报告敌情，为部队避免了一次重大损失。巡逻途中，他不顾个人安危，协助战友制服了企图破坏任务的敌特分子，赢得了全体官兵的赞誉。高城连长对许三多的表现给予了高度评价，并鼓励他继续保持。</p>
+  <div class="events"><span class="ev">许三多发现敌情</span><span class="ev">制服敌特分子</span><span class="ev">高城连长赞誉</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>远程巡逻总结</h3>
+  </div>
+  <p>许三多在远程巡逻任务中，凭借出色的侦查能力连续立功，成功避免重大损失。史今班长欣慰地看着他成长，高城连长对许三多的勇敢和智慧印象深刻。巡逻结束后，许三多与战友们分享心得，加深了彼此间的友谊。</p>
+  <div class="events"><span class="ev">许三多远程巡逻立功</span><span class="ev">史今班长欣慰地看着许三多成长</span><span class="ev">高城连长对许三多印象深刻</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>新兵考核</h3>
+  </div>
+  <p>许三多在班长史今的指导下，参加新兵考核，表现出色，各项成绩名列前茅。在障碍训练中，他克服心理障碍，完成得尤为出色，得到了高城的认可。同时，许三多在战术演练中，巧妙运用所学，帮助连队取得胜利。</p>
+  <div class="events"><span class="ev">许三多参加考核，成绩优异</span><span class="ev">克服心理障碍，完成障碍训练</span><span class="ev">战术演练中帮助连队取胜</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>荣誉与压力</h3>
+  </div>
+  <p>许三多因在考核中的出色表现，被提升为副班长。荣誉的到来，让许三多感到压力倍增，他开始更加严格要求自己。在训练中，他不断挑战自我，希望能够不负荣誉。然而，高城妻子的一番话，让他明白了荣誉与责任的关系，他决定勇敢面对。</p>
+  <div class="events"><span class="ev">许三多被提升为副班长</span><span class="ev">面对荣誉感到压力</span><span class="ev">高城妻子的话让他明白荣誉与责任</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>晋升副班长</h3>
+  </div>
+  <p>许三多晋升为副班长，面临新的责任和挑战。他在训练中更加刻苦，带领新兵们提高技能。在一次夜间巡逻中，许三多发现敌人踪迹，成功指挥战友们击退敌人，巩固了连队的防御。同时，他处理与战友的关系，化解了内部矛盾，提升了团队凝聚力。</p>
+  <div class="events"><span class="ev">晋升副班长</span><span class="ev">夜间巡逻发现敌人</span><span class="ev">成功击退敌人</span><span class="ev">化解战友矛盾</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>巩固防御</h3>
+  </div>
+  <p>许三多晋升副班长后，积极带领新兵提升技能。在一次夜间巡逻中，他发现敌人踪迹，迅速指挥战友们击退敌人，巩固了连队的防御。同时，许三多在史今班长的鼓励下，面对新挑战，坚定了继续前行的决心。</p>
+  <div class="events"><span class="ev">许三多晋升副班长</span><span class="ev">夜间巡逻发现敌人</span><span class="ev">成功击退敌人</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>副班长受命</h3>
+  </div>
+  <p>许三多作为副班长，面对新兵的挑战，他耐心指导，帮助他们克服困难。在一次野外生存训练中，许三多带领新兵们成功搭建避难所，并找到了水源。同时，他还在夜间巡逻中发现了敌情，及时发出警报，保护了连队的安宁。</p>
+  <div class="events"><span class="ev">指导新兵</span><span class="ev">搭建避难所</span><span class="ev">发现敌情</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>副班长挑战</h3>
+  </div>
+  <p>许三多作为副班长，面对新兵的挑战，他耐心指导，帮助他们克服困难。在一次野外生存训练中，许三多带领新兵们成功搭建避难所，并找到了水源。同时，他还在夜间巡逻中发现了敌人的踪迹，迅速指挥战友们击退敌人，巩固了连队的防御。在史今班长的鼓励下，许三多勇敢面对新挑战，展现出了出色的领导能力。</p>
+  <div class="events"><span class="ev">新兵训练顺利</span><span class="ev">发现敌人踪迹</span><span class="ev">击退敌人</span></div>
+</section>
+
+<section class="seg" id="seg31">
+  <div class="head">
+    <span class="no">第 31 段</span>
+    <span class="tm">第16集·上</span>
+    <h3>新兵训练</h3>
+  </div>
+  <p>许三多在班长史今的指导下，参加了野外生存训练。他带领新兵们成功搭建避难所，找到了水源。夜间巡逻中，他敏锐地察觉到敌人动向，指挥战友们击退敌人，巩固了连队的防御。新兵们在他的带领下，克服了困难，技能得到提升。</p>
+  <div class="events"><span class="ev">新兵参加生存训练</span><span class="ev">搭建避难所</span><span class="ev">发现敌人踪迹</span><span class="ev">击退敌人</span></div>
+</section>
+
+<section class="seg" id="seg32">
+  <div class="head">
+    <span class="no">第 32 段</span>
+    <span class="tm">第16集·下</span>
+    <h3>应对挑战</h3>
+  </div>
+  <p>在一次紧急集合演练中，许三多带领连队迅速响应，展现了良好的应急能力。然而，演练中出现了一名士兵因操作失误导致演习失败，许三多在冷静分析原因后，及时调整战术，确保后续演习顺利进行。此外，许三多还针对此次失误，对士兵进行个别辅导，帮助其提高操作技能。演练结束后，连队再次获得好评，许三多也更加坚定了自己的带兵之道。</p>
+  <div class="events"><span class="ev">紧急集合演练”，“分析失误调整战术”，“辅导士兵提高技能</span></div>
+</section>
+
+<section class="seg" id="seg33">
+  <div class="head">
+    <span class="no">第 33 段</span>
+    <span class="tm">第17集·上</span>
+    <h3>实战考验再临</h3>
+  </div>
+  <p>许三多在实战演练中再次担任副班长，带领新兵应对复杂地形和突发状况。他凭借敏锐的观察和冷静的指挥，成功化解了危机。同时，袁朗班长对许三多的表现给予高度评价，鼓励他继续努力。事件1：许三多担任副班长；事件2：实战演练中化解危机；事件3：袁朗班长高度评价</p>
+  
+</section>
+
+<section class="seg" id="seg34">
+  <div class="head">
+    <span class="no">第 34 段</span>
+    <span class="tm">第17集·下</span>
+    <h3>实战考验再续</h3>
+  </div>
+  <p>许三多在实战演练中再次担任副班长，带领新兵应对复杂地形和突发状况。他凭借敏锐的观察和冷静的指挥，成功化解了危机。同时，袁朗班长对许三多的表现给予高度评价，鼓励他继续努力。在演练的最后，许三多主动请缨，要求加入特种部队，展现了他对军旅生涯的热爱和追求。</p>
+  <div class="events"><span class="ev">许三多指挥新兵应对危机</span><span class="ev">袁朗高度评价许三多</span><span class="ev">许三多请缨加入特种部队</span></div>
+</section>
+
+<section class="seg" id="seg35">
+  <div class="head">
+    <span class="no">第 35 段</span>
+    <span class="tm">第18集·上</span>
+    <h3>选拔结束，新任副班长诞生</h3>
+  </div>
+  <p>选拔副班长结束后，许三多凭借出色的表现赢得认可，成为新的副班长。他发现张译受伤，亲自为其包扎。同时，他开始思考如何更好地带领团队，提高整体战斗力。袁朗班长对他充满信心，并提醒他要谨慎处理与战友之间的关系。</p>
+  <div class="events"><span class="ev">许三多成为副班长</span><span class="ev">张译受伤，许三多包扎</span><span class="ev">许三多思考团队建设</span></div>
+</section>
+
+<section class="seg" id="seg36">
+  <div class="head">
+    <span class="no">第 36 段</span>
+    <span class="tm">第18集·下</span>
+    <h3>新任副班长初试锋芒</h3>
+  </div>
+  <p>许三多作为新任副班长，首次带领团队执行夜间巡逻任务。在巡逻中，他敏锐地察觉到异常情况，迅速组织队员隐蔽，成功阻止了敌情。同时，他与袁朗班长讨论战术，提出改进建议，得到认可。任务完成后，许三多受到连长高城的表扬，团队士气大增。</p>
+  <div class="events"><span class="ev">夜间巡逻遇敌情</span><span class="ev">提出战术改进建议</span><span class="ev">受到连长表扬</span></div>
+</section>
+
+<section class="seg" id="seg37">
+  <div class="head">
+    <span class="no">第 37 段</span>
+    <span class="tm">第19集·上</span>
+    <h3>危机应对</h3>
+  </div>
+  <p>许三多在实战演练中遭遇突发情况，敌军突然袭击，他迅速组织战友进行抵抗。在激战中，许三多身先士卒，成功击退敌人，保护了战友。然而，他也因此受伤，被紧急送往医院治疗。</p>
+  <div class="events"><span class="ev">敌军袭击</span><span class="ev">许三多受伤</span><span class="ev">成功击退敌人</span></div>
+</section>
+
+<section class="seg" id="seg38">
+  <div class="head">
+    <span class="no">第 38 段</span>
+    <span class="tm">第19集·下</span>
+    <h3>危机应对续篇</h3>
+  </div>
+  <p>许三多在医院休养期间，得知连队面临新的挑战。他坚持出院，返回连队。在袁朗班长的鼓励下，他带领战友们进行紧急战术训练，提高应对突发情况的能力。在一次模拟敌情演练中，许三多凭借敏锐的观察和果断的指挥，成功化解了危机，保护了连队的安全。</p>
+  <div class="events"><span class="ev">许三多坚持出院</span><span class="ev">紧急战术训练</span><span class="ev">模拟敌情演练成功</span></div>
+</section>
+
+<section class="seg" id="seg39">
+  <div class="head">
+    <span class="no">第 39 段</span>
+    <span class="tm">第20集·上</span>
+    <h3>实战考验再起</h3>
+  </div>
+  <p>许三多在实战演练中遭遇敌军袭击，他勇敢指挥战友进行抵抗，成功击退敌人，保护了战友。在激战中，许三多受伤，被紧急送往医院治疗。在医院休养期间，他得知连队面临新的挑战，坚持出院，返回连队。在袁朗班长的鼓励下，他带领战友们进行紧急战术训练，提高应对突发情况的能力。在一次模拟敌情演练中，许三多展现出出色的战术素养和领导能力，赢得了战友们的尊敬。</p>
+  <div class="events"><span class="ev">敌军袭击，许三多指挥抵抗</span><span class="ev">许三多受伤，送往医院</span><span class="ev">许三多坚持出院，返回连队</span><span class="ev">袁朗班长鼓励，进行战术训练</span></div>
+</section>
+
+<section class="seg" id="seg40">
+  <div class="head">
+    <span class="no">第 40 段</span>
+    <span class="tm">第20集·下</span>
+    <h3>战场再考验</h3>
+  </div>
+  <p>许三多在实战演练中再次遭遇敌军袭击，他勇敢指挥战友进行抵抗，成功击退敌人。在激战中，许三多再次受伤，被紧急送往医院治疗。在医院休养期间，他得知连队面临新的挑战，坚持出院，返回连队。在袁朗班长的鼓励下，他带领战友们进行紧急战术训练，提高应对突发情况的能力。在一次模拟敌情演练中，许三多凭借丰富的经验和敏锐的判断，成功化解了危机，赢得了战友们的尊敬。</p>
+  <div class="events"><span class="ev">许三多再次受伤</span><span class="ev">返回连队训练</span><span class="ev">化解模拟敌情危机</span></div>
+</section>
+
+<section class="seg" id="seg41">
+  <div class="head">
+    <span class="no">第 41 段</span>
+    <span class="tm">第21集·上</span>
+    <h3>临危受命</h3>
+  </div>
+  <p>许三多在休养期间得知连队面临敌情，不顾伤病，坚持出院。他带领战友们进行紧急战术训练，提高应对突发情况的能力。在一次模拟敌情演练中，许三多指挥战友成功击退敌人，保护了连队。</p>
+  <div class="events"><span class="ev">许三多坚持出院</span><span class="ev">进行紧急战术训练</span><span class="ev">成功击退敌人</span></div>
+</section>
+
+<section class="seg" id="seg42">
+  <div class="head">
+    <span class="no">第 42 段</span>
+    <span class="tm">第21集·下</span>
+    <h3>再战敌情</h3>
+  </div>
+  <p>许三多带领战友进行紧急战术训练，模拟敌情演练中成功击退敌人，保护了连队安全。他不顾伤病，坚持出院，展现出了强烈的责任感和领导力。在实战中，许三多再次受伤，但他的勇敢和坚持赢得了战友们的敬佩。连长高城对许三多的表现表示赞赏，并鼓励他继续前行。</p>
+  <div class="events"><span class="ev">紧急战术训练</span><span class="ev">模拟敌情演练成功</span><span class="ev">再次受伤，勇敢坚持</span></div>
+</section>
+
+<section class="seg" id="seg43">
+  <div class="head">
+    <span class="no">第 43 段</span>
+    <span class="tm">第22集·上</span>
+    <h3>临战部署</h3>
+  </div>
+  <p>许三多带领队伍进行战前动员，强调战斗纪律和战术要点，同时检查装备，确保万无一失。在战前会议上，高城连长对许三多的表现表示信任，并分配了战斗任务。许三多分配战友们进入各自的战斗位置，并反复叮嘱注意事项。战斗前夕，许三多独自一人进行最后的心理准备，调整呼吸，稳定情绪，为即将到来的战斗做好准备。</p>
+  <div class="events"><span class="ev">战前动员</span><span class="ev">装备检查</span><span class="ev">分配任务</span></div>
+</section>
+
+<section class="seg" id="seg44">
+  <div class="head">
+    <span class="no">第 44 段</span>
+    <span class="tm">第22集·下</span>
+    <h3>战火洗礼</h3>
+  </div>
+  <p>许三多在实战中身先士卒，勇猛作战。面对敌人的猛烈进攻，他带领战友们顽强抵抗，多次击退敌军。在激战中，许三多受伤，但他依然坚持战斗，鼓舞着战友们。战斗结束后，许三多因英勇表现受到嘉奖，但他的心中只有对战友们的愧疚和对自己勇敢表现的肯定。</p>
+  <div class="events"><span class="ev">许三多身先士卒”，“多次击退敌军”，“许三多受伤但坚持战斗”</span></div>
+</section>
+
+<section class="seg" id="seg45">
+  <div class="head">
+    <span class="no">第 45 段</span>
+    <span class="tm">第23集·上</span>
+    <h3>临危受命</h3>
+  </div>
+  <p>许三多在实战中表现英勇，被高城连长任命为临时指挥官。他迅速组织战友，制定战术，成功击退敌军。在战斗中，许三多再次受伤，但他坚持指挥战斗，最终取得胜利。</p>
+  <div class="events"><span class="ev">许三多被任命为临时指挥官</span><span class="ev">制定战术击退敌军</span><span class="ev">许三多再次受伤但坚持指挥</span></div>
+</section>
+
+<section class="seg" id="seg46">
+  <div class="head">
+    <span class="no">第 46 段</span>
+    <span class="tm">第23集·下</span>
+    <h3>胜利后的反思</h3>
+  </div>
+  <p>战斗胜利后，许三多与高城连长进行战后总结，分析战斗中的优点和不足。许三多表示，虽然取得了胜利，但仍有改进空间。高城连长肯定了许三多的勇气和智慧，同时也指出了团队协作的重要性。许三多深感责任重大，决心在今后的训练中更加努力。</p>
+  <div class="events"><span class="ev">战后总结</span><span class="ev">肯定勇气智慧</span><span class="ev">强调团队协作</span></div>
+</section>
+
+<section class="seg" id="seg47">
+  <div class="head">
+    <span class="no">第 47 段</span>
+    <span class="tm">第24集·上</span>
+    <h3>战场上的坚守</h3>
+  </div>
+  <p>许三多在战斗中身负重伤，被紧急送往医院。在病房中，他得知战友张译也受伤，心中担忧。同时，高城连长前来探望，鼓励许三多坚强面对伤病。许三多在病床上坚持锻炼，渴望早日重返战场。</p>
+  <div class="events"><span class="ev">许三多受伤住院</span><span class="ev">得知战友受伤</span><span class="ev">高城探望鼓励</span><span class="ev">许三多坚持锻炼</span></div>
+</section>
+
+<section class="seg" id="seg48">
+  <div class="head">
+    <span class="no">第 48 段</span>
+    <span class="tm">第24集·下</span>
+    <h3>病房中的坚持</h3>
+  </div>
+  <p>许三多在病房中得知张译受伤，心中担忧。高城连长探望许三多，鼓励他坚强面对伤病。许三多在病床上坚持锻炼，渴望早日康复。同时，史今班长的事迹在连队中传颂，激励着许三多。许三多在战友们的鼓励下，逐渐恢复体力，决心继续在军旅生涯中奋斗。</p>
+  <div class="events"><span class="ev">许三多病房中得知张译受伤</span><span class="ev">高城连长鼓励许三多</span><span class="ev">史今班长事迹激励许三多</span><span class="ev">许三多逐渐恢复体力</span></div>
+</section>
+
+<section class="seg" id="seg49">
+  <div class="head">
+    <span class="no">第 49 段</span>
+    <span class="tm">第25集·上</span>
+    <h3>荣誉与牺牲</h3>
+  </div>
+  <p>许三多在史今班长牺牲后，继承遗志，带领战友们完成剩余任务。他勇敢地面对困难，展现出坚定的意志。在任务中，许三多不仅成功完成了任务，还意外地发现了敌人的秘密。他迅速将情报传递给上级，为战斗胜利立下汗马功劳。然而，在庆功会上，许三多却因过度劳累而晕倒，引起了大家的关注。</p>
+  <div class="events"><span class="ev">许三多继承史今遗志</span><span class="ev">完成剩余任务</span><span class="ev">发现敌人秘密</span><span class="ev">传递情报立功</span></div>
+</section>
+
+<section class="seg" id="seg50">
+  <div class="head">
+    <span class="no">第 50 段</span>
+    <span class="tm">第25集·下</span>
+    <h3>遗志传承</h3>
+  </div>
+  <p>许三多继承史今班长遗志，带领战友完成任务。在任务中，他展现出坚定的意志，成功完成目标，并意外发现敌人秘密。高城连长对许三多的表现给予高度评价，鼓励他继续前行。</p>
+  <div class="events"><span class="ev">完成剩余任务</span><span class="ev">发现敌人秘密</span><span class="ev">高城连长高度评价</span></div>
+</section>
+
+<section class="seg" id="seg51">
+  <div class="head">
+    <span class="no">第 51 段</span>
+    <span class="tm">第26集·上</span>
+    <h3>任务再启程</h3>
+  </div>
+  <p>许三多在史今班长牺牲后，带领战友们继续执行任务。他们在复杂的地形中艰难前行，面对突发状况，许三多冷静指挥，成功化解危机。同时，许三多在任务中展现出卓越的战术素养，得到了上级的认可。</p>
+  <div class="events"><span class="ev">许三多带领战友执行任务</span><span class="ev">许三多指挥化解危机</span><span class="ev">许三多展现战术素养获认可</span></div>
+</section>
+
+<section class="seg" id="seg52">
+  <div class="head">
+    <span class="no">第 52 段</span>
+    <span class="tm">第26集·下</span>
+    <h3>任务终章</h3>
+  </div>
+  <p>许三多带领队伍深入敌后，遭遇伏击，他冷静指挥，用战术成功化解危机。在激战中，张译受伤，李梦勇敢地为他包扎。最终，队伍成功完成任务，返回营地。高城连长对许三多的表现给予高度评价，认为他已成为真正的战士。</p>
+  <div class="events"><span class="ev">遭遇伏击</span><span class="ev">张译受伤</span><span class="ev">成功返回营地</span></div>
+</section>
+
+<section class="seg" id="seg53">
+  <div class="head">
+    <span class="no">第 53 段</span>
+    <span class="tm">第27集·上</span>
+    <h3>深入敌后</h3>
+  </div>
+  <p>许三多带领队伍深入敌后，遭遇伏击。他冷静指挥，用战术成功化解危机。张译受伤，李梦勇敢地为他包扎。队伍成功完成任务，返回营地。高城连长对许三多的表现给予高度评价。</p>
+  <div class="events"><span class="ev">遭遇伏击</span><span class="ev">成功化解危机</span><span class="ev">张译受伤</span><span class="ev">完成任务</span></div>
+</section>
+
+<section class="seg" id="seg54">
+  <div class="head">
+    <span class="no">第 54 段</span>
+    <span class="tm">第27集·下</span>
+    <h3>归途中的反思</h3>
+  </div>
+  <p>许三多带领队伍完成任务后，在归途中与战友们进行深刻反思，总结经验教训。他鼓励大家保持警惕，提高警惕性，确保未来任务的顺利进行。同时，许三多对张译的伤势表示关心，李梦则继续照顾他。队伍抵达营地，高城连长对许三多的领导能力表示肯定，并鼓励他继续努力。</p>
+  <div class="events"><span class="ev">队伍完成任务</span><span class="ev">反思经验教训</span><span class="ev">关心战友伤势</span></div>
+</section>
+
+<section class="seg" id="seg55">
+  <div class="head">
+    <span class="no">第 55 段</span>
+    <span class="tm">第28集·上</span>
+    <h3>重逢与挑战</h3>
+  </div>
+  <p>许三多在营地与战友们重逢，高城连长安排他们参加野外生存训练。许三多在训练中展现出色的适应能力，但同时也遇到了前所未有的挑战。在一次夜间行军中，许三多因不熟悉地形而迷路，但他凭借顽强的意志和队友的帮助，最终找到了正确的路线。同时，高城连长对许三多的表现给予了肯定，并鼓励他继续努力。</p>
+  <div class="events"><span class="ev">许三多参加野外生存训练</span><span class="ev">许三多迷路，但找到正确路线</span><span class="ev">高城连长肯定许三多表现</span></div>
+</section>
+
+<section class="seg" id="seg56">
+  <div class="head">
+    <span class="no">第 56 段</span>
+    <span class="tm">第28集·下</span>
+    <h3>野外生存挑战</h3>
+  </div>
+  <p>许三多在野外生存训练中，面对恶劣环境，与战友们共同克服困难。他展现出出色的生存技能，成功带领队伍找到水源和食物。同时，许三多在夜间遭遇野兽袭击，勇敢应对，保护了战友。训练结束后，高城连长对许三多的表现给予高度评价，并宣布他成为队伍的榜样。</p>
+  <div class="events"><span class="ev">许三多展现生存技能</span><span class="ev">夜间遭遇野兽袭击</span><span class="ev">成功保护战友</span></div>
+</section>
+
+<section class="seg" id="seg57">
+  <div class="head">
+    <span class="no">第 57 段</span>
+    <span class="tm">第29集·上</span>
+    <h3>野外生存挑战升级</h3>
+  </div>
+  <p>许三多在野外生存训练中，面对恶劣环境，与战友们共同克服困难。他展现出出色的生存技能，成功带领队伍找到水源和食物。夜间遭遇野兽袭击，许三多勇敢应对，保护了战友。同时，他意识到团队协作的重要性，与战友们更加紧密地合作。</p>
+  <div class="events"><span class="ev">找到水源和食物</span><span class="ev">夜间遭遇野兽袭击</span><span class="ev">强调团队协作</span></div>
+</section>
+
+<section class="seg" id="seg58">
+  <div class="head">
+    <span class="no">第 58 段</span>
+    <span class="tm">第29集·下</span>
+    <h3>生死考验</h3>
+  </div>
+  <p>许三多在野外生存训练的最后阶段，遭遇山洪暴发，他带领队伍迅速寻找高地避难，同时利用所学知识判断洪水走势，成功引导队伍安全撤离。在转移过程中，许三多不顾个人安危，救助了受伤的战友。最终，队伍在雨中艰难前行，成功完成了野外生存训练，赢得了高城的认可。</p>
+  <div class="events"><span class="ev">遭遇山洪暴发</span><span class="ev">寻找高地避难</span><span class="ev">成功撤离</span><span class="ev">救助战友</span></div>
+</section>
+
+<section class="seg" id="seg59">
+  <div class="head">
+    <span class="no">第 59 段</span>
+    <span class="tm">第30集·上</span>
+    <h3>绝处逢生</h3>
+  </div>
+  <p>许三多在野外生存训练的最后阶段，遭遇山洪暴发，他带领队伍迅速寻找高地避难，同时利用所学知识判断洪水走势，成功引导队伍安全撤离。在转移过程中，许三多不顾个人安危，为战友搭建临时避难所，最终队伍全员安全。</p>
+  <div class="events"><span class="ev">遭遇山洪</span><span class="ev">寻找高地</span><span class="ev">判断洪水走势</span><span class="ev">搭建避难所</span></div>
+</section>
+
+<section class="seg" id="seg60">
+  <div class="head">
+    <span class="no">第 60 段</span>
+    <span class="tm">第30集·下</span>
+    <h3>勇闯险境</h3>
+  </div>
+  <p>许三多在野外生存训练的最后阶段，遭遇山洪暴发，他带领队伍迅速寻找高地避难，同时利用所学知识判断洪水走势，成功引导队伍安全撤离。在转移过程中，许三多不顾个人安危，将战友护送至安全地带。随后，他与战友们在避难所中共同研究应对恶劣天气的策略，确保队伍安全度过难关。</p>
+  <div class="events"><span class="ev">许三多引导队伍安全撤离</span><span class="ev">许三多将战友护送至安全地带</span><span class="ev">研究应对恶劣天气策略</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第1集</td><td>许三多进入钢七连，开始新兵训练</td></tr><tr><td>第5集</td><td>许三多在战术比赛中意外获胜，获得班长史今的认可</td></tr><tr><td>第10集</td><td>许三多在班长史今的帮助下，克服恐惧，成功完成障碍训练</td></tr><tr><td>第20集</td><td>许三多在实战中勇敢表现，成为连队英雄</td></tr><tr><td>第25集</td><td>许三多在班长史今的牺牲后，继承遗志，继续前行</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">成长</span><span class="theme">信念</span><span class="theme">友谊</span><span class="theme">牺牲</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">许三多在荣誉与责任中，继续在军旅生涯中奋斗，成为钢七连的骄傲。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-29 08:24 · 模型 glm-4-air,glm-4-flash · 共 60 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
