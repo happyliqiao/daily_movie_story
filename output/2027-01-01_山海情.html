@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山海情 · 分段故事梗概 · 2027-01-01</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>山海情<span class="year">2021</span></h1>
+    <div class="chips"><span class="chip hot">2027-01-01</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">现实/扶贫</span><span class="chip">2021</span><span class="chip">电视剧共 23 集，单集约 45 分钟，每集拆 2 段，全剧共 46 段</span><span class="chip">21世纪初期，宁夏西海固与闽宁镇</span></div>
+    <div class="logline">西海固村民搬迁闽宁镇，在扶贫政策推动下，克服重重困难重建家园。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 46 段</h2>
+      <ol><li><a href="#seg1">搬迁启程</a></li>
+<li><a href="#seg2">搬迁启程受阻</a></li>
+<li><a href="#seg3">适应新居</a></li>
+<li><a href="#seg4">技能培训与市场挑战</a></li>
+<li><a href="#seg5">技能提升与市场挑战</a></li>
+<li><a href="#seg6">项目启动</a></li>
+<li><a href="#seg7">产业转型受阻</a></li>
+<li><a href="#seg8">产业转型困境</a></li>
+<li><a href="#seg9">蘑菇种植风波</a></li>
+<li><a href="#seg10">市场波动下的希望</a></li>
+<li><a href="#seg11">市场困境中的希望</a></li>
+<li><a href="#seg12">市场回暖，蘑菇种植再起航</a></li>
+<li><a href="#seg13">产业培训启航</a></li>
+<li><a href="#seg14">产业培训成效显著</a></li>
+<li><a href="#seg15">教育之光</a></li>
+<li><a href="#seg16">产业之路</a></li>
+<li><a href="#seg17">技术支持到位</a></li>
+<li><a href="#seg18">技术培训成果</a></li>
+<li><a href="#seg19">蘑菇种植成功</a></li>
+<li><a href="#seg20">产业拓展受阻</a></li>
+<li><a href="#seg21">产业困境破局</a></li>
+<li><a href="#seg22">马铃薯种植启动</a></li>
+<li><a href="#seg23">马铃薯丰收</a></li>
+<li><a href="#seg24">马铃薯丰收后的挑战</a></li>
+<li><a href="#seg25">丰收喜悦与产业升级</a></li>
+<li><a href="#seg26">产业升级受阻</a></li>
+<li><a href="#seg27">产业升级受阻</a></li>
+<li><a href="#seg28">产业升级新挑战</a></li>
+<li><a href="#seg29">学校新挑战</a></li>
+<li><a href="#seg30">技能培训启动</a></li>
+<li><a href="#seg31">产业调整再出发</a></li>
+<li><a href="#seg32">产业调整成效显现</a></li>
+<li><a href="#seg33">技能培训成果应用</a></li>
+<li><a href="#seg34">产业拓展之路</a></li>
+<li><a href="#seg35">蘑菇丰收季</a></li>
+<li><a href="#seg36">健康讲座与文艺表演</a></li>
+<li><a href="#seg37">产业拓展成果</a></li>
+<li><a href="#seg38">丰收喜悦与社区凝聚力提升</a></li>
+<li><a href="#seg39">社区庆典</a></li>
+<li><a href="#seg40">草药丰收庆功会</a></li>
+<li><a href="#seg41">学校新挑战</a></li>
+<li><a href="#seg42">产业升级之路</a></li>
+<li><a href="#seg43">教育新举措</a></li>
+<li><a href="#seg44">技能培训成效显现</a></li>
+<li><a href="#seg45">新技术推广</a></li>
+<li><a href="#seg46">技能培训开花结果</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">马得福</span><span class="r">主角</span></div><div class="d">扶贫干部，带领村民脱贫</div></div>
+<div class="person"><div><span class="n">白翠花</span><span class="r">关键配角</span></div><div class="d">村民代表，积极支持扶贫工作</div></div>
+<div class="person"><div><span class="n">马进喜</span><span class="r">关键配角</span></div><div class="d">村民，对扶贫政策持怀疑态度</div></div>
+<div class="person"><div><span class="n">陈书记</span><span class="r">关键配角</span></div><div class="d">闽宁镇党委书记，支持村民发展</div></div>
+<div class="person"><div><span class="n">李老师</span><span class="r">关键配角</span></div><div class="d">支教老师，为村民子女提供教育</div></div>
+<div class="person"><div><span class="n">马小兰</span><span class="r">关键配角</span></div><div class="d">马得福的女儿，见证家庭变化</div></div>
+<div class="person"><div><span class="n">张技术员</span><span class="r">关键配角</span></div><div class="d">技术人员，帮助村民发展产业</div></div>
+<div class="person"><div><span class="n">王医生</span><span class="r">关键配角</span></div><div class="d">医生，改善村民医疗条件</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">搬迁与适应</span><span class="ds">村民搬迁至闽宁镇，适应新环境</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">扶贫政策实施</span><span class="ds">扶贫干部推动政策，村民参与其中</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">产业发展探索</span><span class="ds">村民尝试新产业，克服困难</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">教育改善</span><span class="ds">教育资源改善，村民子女教育得到重视</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">生活重建</span><span class="ds">村民生活逐渐改善，社区和谐发展</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>搬迁启程</h3>
+  </div>
+  <p>西海固村民在扶贫干部马得福的带领下，开始搬迁至闽宁镇。村民马进喜对搬迁持怀疑态度，但在陈书记的鼓励下，逐渐接受。白翠花作为村民代表，积极支持搬迁工作。李老师前来支教，为村民子女提供教育。张技术员到来，帮助村民发展产业。王医生改善村民的医疗条件。</p>
+  <div class="events"><span class="ev">村民开始搬迁</span><span class="ev">马进喜态度转变</span><span class="ev">李老师支教到来</span><span class="ev">张技术员帮助发展产业</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>搬迁启程受阻</h3>
+  </div>
+  <p>村民抵达闽宁镇后，面临生活物资短缺和住房问题。马得福积极协调，为村民争取到临时住所。马进喜因家眷安置问题与马得福发生争执，但最终在陈书记的调解下达成共识。白翠花带领村民开展自救，解决部分生活困难。李老师开始为村民子女授课，教育问题得到初步解决。</p>
+  <div class="events"><span class="ev">村民抵达闽宁镇</span><span class="ev">马得福协调物资</span><span class="ev">马进喜与马得福争执</span><span class="ev">陈书记调解纠纷</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>适应新居</h3>
+  </div>
+  <p>村民在闽宁镇的新居中面临诸多挑战。马得福组织村民清理垃圾，改善居住环境。白翠花带领妇女学习缝纫技能，增加收入。马进喜在陈书记的鼓励下，开始尝试种植蔬菜，尽管起初遭遇困难，但最终取得成功。李老师帮助村民子女适应新学校，王医生为村民提供医疗服务，缓解了村民的病痛。</p>
+  <div class="events"><span class="ev">马得福组织清理垃圾</span><span class="ev">白翠花教授缝纫技能</span><span class="ev">马进喜种植蔬菜成功</span><span class="ev">李老师帮助子女适应学校</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>技能培训与市场挑战</h3>
+  </div>
+  <p>马得福组织村民学习养殖技术，张技术员详细讲解，马进喜尝试养殖却遭遇市场波动；夜校开课，李老师提高村民文化水平，白翠花带头学习，村民对新生活充满期待。张技术员讲解养殖技术，马进喜尝试养殖遭遇市场波动，夜校开课提高村民文化水平，白翠花带头学习。</p>
+  <div class="events"><span class="ev">村民学习养殖技术</span><span class="ev">马进喜养殖遭遇市场波动</span><span class="ev">夜校开课提高村民文化水平</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>技能提升与市场挑战</h3>
+  </div>
+  <p>马得福组织村民学习养殖技术，张技术员详细讲解，马进喜尝试养殖却遭遇市场波动；夜校开课，李老师提高村民文化水平，白翠花带头学习，村民对新生活充满期待。张技术员讲解养殖技术要点，马进喜的养殖计划受市场影响陷入困境，李老师夜校课程受到村民热烈欢迎，白翠花带头学习养殖技术，村民对未来充满希望。</p>
+  <div class="events"><span class="ev">张技术员讲解养殖技术</span><span class="ev">马进喜养殖计划受挫</span><span class="ev">夜校课程受欢迎</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>项目启动</h3>
+  </div>
+  <p>扶贫项目正式启动，陈书记宣布政策，村民积极参与，马得福组织村民学习新技术，张技术员介绍种植技术，马进喜开始种植蘑菇；夜校继续开课，李老师教授村民文化知识，白翠花带头学习；村民对新生活充满期待。</p>
+  <div class="events"><span class="ev">扶贫项目启动</span><span class="ev">村民学习新技术</span><span class="ev">夜校继续开课</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>产业转型受阻</h3>
+  </div>
+  <p>马得福推动村民转型种植蘑菇，张技术员提供技术支持，但马进喜的蘑菇因市场波动亏损；李老师夜校课程继续，白翠花等村民学习积极性提高；陈书记关注村民生活，王医生改善医疗条件。</p>
+  <div class="events"><span class="ev">马得福推动蘑菇种植</span><span class="ev">市场波动致蘑菇亏损</span><span class="ev">夜校课程继续</span><span class="ev">陈书记关注村民生活</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>产业转型困境</h3>
+  </div>
+  <p>马得福推动村民转型种植蘑菇，张技术员提供技术支持，但马进喜的蘑菇因市场波动亏损；李老师夜校课程继续，白翠花等村民学习积极性提高；陈书记关注村民生活，王医生改善医疗条件，村民生活逐渐改善，社区凝聚力增强。马得福与村民共同面对市场挑战，寻求新的发展道路。</p>
+  <div class="events"><span class="ev">马得福推动种植蘑菇</span><span class="ev">市场波动导致亏损</span><span class="ev">夜校课程继续</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>蘑菇种植风波</h3>
+  </div>
+  <p>马得福推动村民种植蘑菇，张技术员提供技术支持，但市场波动导致马进喜亏损；夜校课程继续，白翠花等村民学习积极性提高；陈书记关注村民生活，王医生改善医疗条件。马得福与张技术员商讨应对市场波动的策略，李老师鼓励村民坚持学习，王医生为村民提供医疗服务。</p>
+  <div class="events"><span class="ev">马得福推动种植蘑菇</span><span class="ev">市场波动导致亏损</span><span class="ev">夜校课程继续</span><span class="ev">陈书记关注村民生活</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>市场波动下的希望</h3>
+  </div>
+  <p>马得福和张技术员继续推广蘑菇种植，但市场波动导致马进喜亏损。李老师夜校课程受到村民热烈欢迎，白翠花等人的学习积极性提高。陈书记关注村民生活，王医生改善医疗条件。马得福在困境中寻找新的发展机会。</p>
+  <div class="events"><span class="ev">马进喜蘑菇亏损</span><span class="ev">夜校课程受欢迎</span><span class="ev">陈书记关注村民生活</span><span class="ev">王医生改善医疗条件</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>市场困境中的希望</h3>
+  </div>
+  <p>马得福和张技术员继续推广蘑菇种植，但市场波动导致马进喜亏损。李老师夜校课程受到村民热烈欢迎，白翠花等人的学习积极性提高。陈书记关注村民生活，王医生改善医疗条件。马得福与村民共同探讨市场解决方案，李老师鼓励村民学习新技能，陈书记协调资源支持村民发展。</p>
+  <div class="events"><span class="ev">马得福推广蘑菇种植遇市场波折</span><span class="ev">夜校课程受村民热烈欢迎</span><span class="ev">陈书记关注村民生活改善</span><span class="ev">王医生改善医疗条件</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>市场回暖，蘑菇种植再起航</h3>
+  </div>
+  <p>马得福和张技术员积极应对市场波动，调整种植策略，蘑菇种植再次启动。村民们在夜校学习积极性高涨，白翠花等人的生活技能得到提升。陈书记和王医生继续改善村民生活条件，社区凝聚力增强。</p>
+  <div class="events"><span class="ev">蘑菇种植策略调整</span><span class="ev">夜校学习积极性提高</span><span class="ev">陈书记关注村民生活</span><span class="ev">王医生改善医疗条件</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>产业培训启航</h3>
+  </div>
+  <p>张技术员在村文化室举办养殖技术培训班，村民积极参与。马得福协调资源，确保培训效果。白翠花带头学习，马进喜开始转变态度，对扶贫政策有了新的认识。</p>
+  <div class="events"><span class="ev">张技术员举办养殖培训班</span><span class="ev">村民积极参与学习</span><span class="ev">马进喜转变态度</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>产业培训成效显著</h3>
+  </div>
+  <p>张技术员在村文化室举办养殖技术培训班圆满结束，村民们纷纷表示学习效果良好。白翠花带头尝试养殖新技术，马进喜也加入其中，两人共同克服困难，养殖项目初见成效。马得福与陈书记商讨，决定扩大养殖规模，为村民创造更多就业机会。王医生在村卫生室开展健康讲座，提高村民的健康意识。</p>
+  <div class="events"><span class="ev">张技术员培训圆满结束</span><span class="ev">养殖项目初见成效</span><span class="ev">商讨扩大养殖规模</span><span class="ev">王医生开展健康讲座</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>教育之光</h3>
+  </div>
+  <p>学校建成，李老师开始授课，村民子女纷纷入学。马小兰在新的环境中结识新朋友，努力学习。陈书记和王医生组织村民参与学校建设，王医生为学校提供医疗支持。张技术员协助学校开展农业技术培训，村民对教育改善充满期待。</p>
+  <div class="events"><span class="ev">学校建成，学生入学</span><span class="ev">李老师授课，教育启动</span><span class="ev">陈书记参与学校建设</span><span class="ev">王医生提供医疗支持</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>产业之路</h3>
+  </div>
+  <p>张技术员带领村民学习种植蘑菇，马得福协调资源支持，白翠花和马进喜克服困难成功养殖，村民对扶贫政策态度转变。李老师关注村民子女教育，陈书记支持改善。马小兰开学典礼上感慨万分，王医生为村民提供医疗服务。</p>
+  <div class="events"><span class="ev">张技术员培训种植蘑菇</span><span class="ev">村民克服困难养殖成功</span><span class="ev">李老师关注教育问题</span><span class="ev">陈书记支持改善</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>技术支持到位</h3>
+  </div>
+  <p>张技术员在村文化室举办养殖技术培训班，村民们学习热情高涨。马得福协调资源，确保技术员提供的技术支持到位。白翠花和马进喜克服养殖过程中的困难，初步成功。李老师在学校开展课外辅导，帮助孩子们巩固知识。陈书记关注村民生活，推动社区发展。</p>
+  <div class="events"><span class="ev">技术培训圆满结束</span><span class="ev">养殖项目初见成效</span><span class="ev">课外辅导开展</span><span class="ev">社区发展推进</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>技术培训成果</h3>
+  </div>
+  <p>张技术员在村文化室举办养殖技术培训班，村民们学习热情高涨。马得福协调资源，确保技术员提供的技术支持到位。白翠花和马进喜克服养殖过程中的困难，初步成功。李老师关注村民子女教育，陈书记支持改善。马小兰开学典礼上分享学习心得，激发更多村民子女对知识的渴望。</p>
+  <div class="events"><span class="ev">张技术员培训养殖技术</span><span class="ev">白翠花和马进喜养殖成功</span><span class="ev">李老师关注子女教育</span><span class="ev">陈书记支持教育改善</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>蘑菇种植成功</h3>
+  </div>
+  <p>张技术员在村文化室举办养殖技术培训班，村民们学习热情高涨。马得福协调资源，确保技术员提供的技术支持到位。白翠花和马进喜克服养殖过程中的困难，初步成功。李老师关注村民子女教育，陈书记支持改善。马小兰开学典礼。</p>
+  <div class="events"><span class="ev">张技术员培训养殖技术</span><span class="ev">白翠花和马进喜克服困难养殖成功</span><span class="ev">李老师关注村民子女教育</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>产业拓展受阻</h3>
+  </div>
+  <p>张技术员在村文化室举办养殖技术培训班，村民们学习热情高涨。马得福协调资源，确保技术员提供的技术支持到位。白翠花和马进喜克服养殖过程中的困难，初步成功。然而，蘑菇种植遭遇市场波动，村民收入受影响。李老师关注村民子女教育，组织支教活动，提高教学质量。王医生开展健康讲座，改善村民医疗知识。</p>
+  <div class="events"><span class="ev">蘑菇种植遭遇市场波动</span><span class="ev">李老师组织支教活动</span><span class="ev">王医生开展健康讲座</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>产业困境破局</h3>
+  </div>
+  <p>张技术员举办养殖技术培训班，村民们学习热情高涨。马得福协调资源，确保技术支持到位。白翠花和马进喜养殖初尝成功。但蘑菇种植受阻，陈书记和李老师提出种植马铃薯，村民开始尝试种植马铃薯，希望找到新的产业突破口。</p>
+  <div class="events"><span class="ev">张技术员举办养殖技术培训班</span><span class="ev">村民尝试种植马铃薯</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>马铃薯种植启动</h3>
+  </div>
+  <p>陈书记和李老师提出种植马铃薯的建议，村民们在张技术员的指导下开始试种。马得福协调资金购买种子，村民们积极参与。白翠花和马进喜尝试种植，尽管面临干旱和病虫害的挑战，但他们的努力逐渐取得成效。王医生在村卫生室提供技术支持，帮助村民解决种植过程中的健康问题。</p>
+  <div class="events"><span class="ev">陈书记建议种植马铃薯</span><span class="ev">村民开始试种马铃薯</span><span class="ev">王医生提供种植技术支持</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>马铃薯丰收</h3>
+  </div>
+  <p>张技术员指导村民成功种植马铃薯，收成喜人。陈书记和李老师提出种植马铃薯的建议，村民们积极参与。面对干旱和病虫害，白翠花和马进喜坚持努力，最终迎来了丰收。马得福协调资金购买种子，村民们种植马铃薯，经过努力，成功克服了干旱和病虫害的挑战，迎来了丰收的喜悦。</p>
+  <div class="events"><span class="ev">张技术员指导种植</span><span class="ev">克服干旱病虫害</span><span class="ev">丰收喜人</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>马铃薯丰收后的挑战</h3>
+  </div>
+  <p>张技术员在丰收后指导村民进行马铃薯加工，提高产品附加值。马得福与陈书记商讨如何扩大种植规模。白翠花和马进喜在加工过程中遇到技术难题，寻求李老师的帮助。</p>
+  <div class="events"><span class="ev">张技术员指导加工</span><span class="ev">商讨扩大种植</span><span class="ev">白翠花寻求帮助</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>丰收喜悦与产业升级</h3>
+  </div>
+  <p>张技术员在丰收后指导村民进行马铃薯加工，成功提高产品附加值。马得福与陈书记商讨扩大种植规模。白翠花和马进喜在加工过程中遇到技术难题，李老师及时提供帮助。村民们在喜悦中开始规划新的产业项目。</p>
+  <div class="events"><span class="ev">马铃薯加工成功</span><span class="ev">李老师提供技术支持</span><span class="ev">村民规划新产业</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>产业升级受阻</h3>
+  </div>
+  <p>张技术员在丰收后指导村民进行马铃薯加工，成功提高产品附加值。然而，在扩大种植规模的过程中，村民遇到了资金和技术难题。马得福与陈书记商讨解决方案，同时李老师提供技术支持。白翠花和马进喜在加工过程中遇到技术难题，寻求李老师的帮助。</p>
+  <div class="events"><span class="ev">张技术员指导加工</span><span class="ev">村民面临资金难题</span><span class="ev">李老师提供技术支持</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>产业升级受阻</h3>
+  </div>
+  <p>张技术员在丰收后指导村民进行马铃薯加工，成功提高产品附加值。然而，在扩大种植规模的过程中，村民遇到了资金和技术难题。马得福与陈书记商讨解决方案，同时李老师提供技术支持。白翠花和马进喜在加工过程中遇到技术难题，寻求李老师的帮助。李老师及时提供帮助，解决了加工难题。</p>
+  <div class="events"><span class="ev">张技术员指导加工</span><span class="ev">村民遇资金技术难题</span><span class="ev">李老师提供技术支持</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>产业升级新挑战</h3>
+  </div>
+  <p>张技术员与村民尝试新的农业技术，马得福协助解决资金问题，李老师提供技术支持。白翠花尝试种植新型作物，但初尝失败。陈书记组织村民讨论对策，决定调整种植策略。</p>
+  <div class="events"><span class="ev">张技术员指导新技术</span><span class="ev">马得福协助解决资金问题</span><span class="ev">李老师提供技术支持</span><span class="ev">白翠花种植失败</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>学校新挑战</h3>
+  </div>
+  <p>李老师发现部分学生家庭困难，决定开展家访，了解情况。同时，学校开展技能培训，帮助村民子女掌握实用技能。张技术员在推广养羊产业时，遭遇技术难题，王医生提出利用当地资源发展草药种植，马得福同意尝试。陈书记组织社区活动，庆祝丰收，村民积极参与，社区凝聚力增强。马得福与村民共同解决水利问题，保障灌溉。</p>
+  <div class="events"><span class="ev">李老师家访了解困难</span><span class="ev">学校开展技能培训</span><span class="ev">张技术员推广养羊遇难题</span><span class="ev">王医生建议发展草药种植</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>技能培训启动</h3>
+  </div>
+  <p>李老师发现学生家庭困难，开展家访了解情况。学校举办技能培训，村民子女学习实用技能。张技术员推广养羊产业，王医生提出利用当地资源解决技术难题。陈书记组织讨论调整种植策略。白翠花尝试种植新型作物失败，决定调整种植方向。</p>
+  <div class="events"><span class="ev">李老师开展家访</span><span class="ev">学校举办技能培训</span><span class="ev">张技术员推广养羊产业</span><span class="ev">王医生提出技术解决方案</span></div>
+</section>
+
+<section class="seg" id="seg31">
+  <div class="head">
+    <span class="no">第 31 段</span>
+    <span class="tm">第16集·上</span>
+    <h3>产业调整再出发</h3>
+  </div>
+  <p>张技术员在陈书记的指导下，决定调整种植策略，从失败中吸取教训，尝试新的农业技术。马得福协助解决资金问题，李老师提供技术支持。白翠花带领村民学习新的种植方法。同时，学校技能培训继续进行，村民子女掌握更多实用技能。王医生在村卫生所开展健康知识讲座，提高村民健康意识。</p>
+  <div class="events"><span class="ev">调整种植策略</span><span class="ev">技能培训继续</span><span class="ev">健康知识讲座</span></div>
+</section>
+
+<section class="seg" id="seg32">
+  <div class="head">
+    <span class="no">第 32 段</span>
+    <span class="tm">第16集·下</span>
+    <h3>产业调整成效显现</h3>
+  </div>
+  <p>张技术员在陈书记的指导下，调整种植策略取得成效，村民开始收获新种植的蔬菜。马得福协助解决资金问题，李老师提供技术支持。白翠花带领村民学习新的种植方法，村民积极性提高。王医生在村民中推广健康知识，提高村民健康意识。</p>
+  <div class="events"><span class="ev">张技术员调整种植策略</span><span class="ev">村民开始收获新蔬菜</span><span class="ev">李老师提供技术支持</span><span class="ev">白翠花带领学习种植方法</span></div>
+</section>
+
+<section class="seg" id="seg33">
+  <div class="head">
+    <span class="no">第 33 段</span>
+    <span class="tm">第17集·上</span>
+    <h3>技能培训成果应用</h3>
+  </div>
+  <p>技能培训班结束后，马得福组织村民将所学技能应用于实际生产，马进喜尝试养鸡成功，村民积极性提高。王医生推广的草药种植技术也初见成效，村民收入增加。陈书记组织社区活动，进一步增强了村民的凝聚力。李老师鼓励村民子女发挥所学，为社区发展贡献力量。</p>
+  <div class="events"><span class="ev">村民应用技能养鸡成功</span><span class="ev">草药种植技术初见成效</span><span class="ev">社区凝聚力增强</span></div>
+</section>
+
+<section class="seg" id="seg34">
+  <div class="head">
+    <span class="no">第 34 段</span>
+    <span class="tm">第17集·下</span>
+    <h3>产业拓展之路</h3>
+  </div>
+  <p>马得福带领村民尝试种植蘑菇，克服技术难题，产量逐渐提升。张技术员推广养羊产业，村民积极性高涨。王医生推广草药种植，村民收入增加。陈书记组织社区活动，增强村民凝聚力。马进喜尝试养鸡成功，村民生活改善。</p>
+  <div class="events"><span class="ev">马得福推广蘑菇种植</span><span class="ev">张技术员推广养羊产业</span><span class="ev">王医生推广草药种植</span><span class="ev">陈书记组织社区活动</span></div>
+</section>
+
+<section class="seg" id="seg35">
+  <div class="head">
+    <span class="no">第 35 段</span>
+    <span class="tm">第18集·上</span>
+    <h3>蘑菇丰收季</h3>
+  </div>
+  <p>马得福带领村民种植的蘑菇迎来丰收，张技术员组织市场销售，村民收入大幅增加。王医生在陈书记支持下，开展健康知识讲座，提高村民健康意识。李老师组织村民子女进行文艺表演，展现社区文化活力。马小兰在活动中表现出色，获得李老师的表扬。</p>
+  <div class="events"><span class="ev">蘑菇丰收</span><span class="ev">市场销售成功</span><span class="ev">健康知识讲座</span><span class="ev">文艺表演</span></div>
+</section>
+
+<section class="seg" id="seg36">
+  <div class="head">
+    <span class="no">第 36 段</span>
+    <span class="tm">第18集·下</span>
+    <h3>健康讲座与文艺表演</h3>
+  </div>
+  <p>王医生在陈书记的支持下，举办健康知识讲座，普及医疗保健知识，提高村民健康意识。李老师组织村民子女进行文艺表演，展现学习成果，丰富村民文化生活。同时，张技术员协助马得福解决蘑菇销售问题，拓展市场渠道，增加村民收入。</p>
+  <div class="events"><span class="ev">王医生举办健康讲座</span><span class="ev">李老师组织文艺表演</span><span class="ev">张技术员拓展蘑菇销售市场</span></div>
+</section>
+
+<section class="seg" id="seg37">
+  <div class="head">
+    <span class="no">第 37 段</span>
+    <span class="tm">第19集·上</span>
+    <h3>产业拓展成果</h3>
+  </div>
+  <p>张技术员成功推广养羊产业，村民积极性高涨。王医生推广草药种植，村民收入增加。陈书记组织社区活动，增强村民凝聚力。李老师组织村民子女进行文艺表演，丰富文化生活。马得福与村民共同庆祝产业发展成果，村民对未来充满希望。</p>
+  <div class="events"><span class="ev">张技术员推广养羊产业</span><span class="ev">王医生推广草药种植</span><span class="ev">陈书记组织社区活动</span><span class="ev">李老师组织文艺表演</span></div>
+</section>
+
+<section class="seg" id="seg38">
+  <div class="head">
+    <span class="no">第 38 段</span>
+    <span class="tm">第19集·下</span>
+    <h3>丰收喜悦与社区凝聚力提升</h3>
+  </div>
+  <p>马得福组织村民庆祝蘑菇丰收，村民收入增加，生活改善。王医生在陈书记支持下，开展健康知识讲座，提高村民健康意识。李老师组织村民子女进行文艺表演，展现学习成果。张技术员推广养羊产业，村民积极性高涨。陈书记组织社区活动，增强村民凝聚力。马小兰在学校表现优异，获得表彰。</p>
+  <div class="events"><span class="ev">蘑菇丰收，收入增加</span><span class="ev">健康知识讲座，提高意识</span><span class="ev">文艺表演，展现成果</span><span class="ev">养羊产业推广，积极性高涨</span></div>
+</section>
+
+<section class="seg" id="seg39">
+  <div class="head">
+    <span class="no">第 39 段</span>
+    <span class="tm">第20集·上</span>
+    <h3>社区庆典</h3>
+  </div>
+  <p>村民在马得福的带领下，庆祝蘑菇丰收，收入增加。王医生在陈书记支持下，开展健康讲座，提高村民健康意识。李老师组织村民子女进行文艺表演，展现学习成果。张技术员推广养羊产业，村民收入增加。陈书记组织社区活动，增强村民凝聚力。马小兰在表演中展示才艺，获得村民赞誉。</p>
+  <div class="events"><span class="ev">庆祝蘑菇丰收</span><span class="ev">王医生开展健康讲座</span><span class="ev">李老师组织文艺表演</span><span class="ev">张技术员推广养羊产业</span></div>
+</section>
+
+<section class="seg" id="seg40">
+  <div class="head">
+    <span class="no">第 40 段</span>
+    <span class="tm">第20集·下</span>
+    <h3>草药丰收庆功会</h3>
+  </div>
+  <p>张技术员在社区广场举办草药种植庆功会，展示草药丰收成果。陈书记宣布奖励种植先进的村民，鼓励更多人参与。马得福与李老师讨论扩大种植规模，李老师提出引进新技术。王医生分享健康知识，提高村民健康意识。</p>
+  <div class="events"><span class="ev">草药种植庆功会举办</span><span class="ev">村民获奖励</span><span class="ev">讨论扩大种植规模</span><span class="ev">分享健康知识</span></div>
+</section>
+
+<section class="seg" id="seg41">
+  <div class="head">
+    <span class="no">第 41 段</span>
+    <span class="tm">第21集·上</span>
+    <h3>学校新挑战</h3>
+  </div>
+  <p>李老师发现部分学生家庭困难，决定开展家访，了解情况。学校开展技能培训，帮助村民子女掌握实用技能。马得福关注村民子女教育，与李老师共同探讨改善方案。马进喜对教育改善表示支持，但也担心子女负担加重。</p>
+  <div class="events"><span class="ev">李老师家访困难学生</span><span class="ev">学校开展技能培训</span><span class="ev">马得福关注教育问题</span></div>
+</section>
+
+<section class="seg" id="seg42">
+  <div class="head">
+    <span class="no">第 42 段</span>
+    <span class="tm">第21集·下</span>
+    <h3>产业升级之路</h3>
+  </div>
+  <p>张技术员在庆功会上宣布将引入新的种植技术，提高草药品质。马得福和李老师计划将教育扩展至职业技能培训。陈书记提议建立合作社，统一销售产品。王医生在健康讲座中强调预防疾病的重要性。村民对新的发展方向充满期待。</p>
+  <div class="events"><span class="ev">张技术员宣布引入新技术</span><span class="ev">马得福与李老师探讨教育方案</span><span class="ev">陈书记提议建立合作社</span><span class="ev">王医生强调预防疾病</span></div>
+</section>
+
+<section class="seg" id="seg43">
+  <div class="head">
+    <span class="no">第 43 段</span>
+    <span class="tm">第22集·上</span>
+    <h3>教育新举措</h3>
+  </div>
+  <p>李老师发现学生家庭困难，决定开展家访，了解情况。学校举办技能培训，帮助村民子女掌握实用技能。马得福关注教育，与李老师共同探讨改善方案。张技术员宣布引入新技术，提高草药品质。陈书记提议建立合作社，统一销售产品。王医生在健康讲座中强调预防疾病的重要性。</p>
+  <div class="events"><span class="ev">李老师家访了解情况</span><span class="ev">学校举办技能培训</span><span class="ev">马得福关注教育探讨方案</span><span class="ev">张技术员宣布新技术</span></div>
+</section>
+
+<section class="seg" id="seg44">
+  <div class="head">
+    <span class="no">第 44 段</span>
+    <span class="tm">第22集·下</span>
+    <h3>技能培训成效显现</h3>
+  </div>
+  <p>李老师举办的技能培训班取得了显著成效，张技术员的种植经验分享使村民技能提升。马得福与李老师探讨教育改善方案，马进喜学习新技能，村民对教育态度转变。学校家访深入，发现更多困难家庭，制定针对性帮扶措施。马小兰在父亲的鼓励下，对教育充满信心。</p>
+  <div class="events"><span class="ev">技能培训成果显著</span><span class="ev">村民技能提升</span><span class="ev">教育方案探讨</span><span class="ev">马进喜学习新技能</span></div>
+</section>
+
+<section class="seg" id="seg45">
+  <div class="head">
+    <span class="no">第 45 段</span>
+    <span class="tm">第23集·上</span>
+    <h3>新技术推广</h3>
+  </div>
+  <p>张技术员在庆功会上宣布将引入新的种植技术，提高草药品质。马得福和李老师计划将教育扩展至职业技能培训。陈书记提议建立合作社，统一销售产品。王医生在健康讲座中强调预防疾病的重要性。马得福家访，了解学生家庭困难，探讨改善方案。张技术员分享种植经验，村民技能提升。马进喜学习新技能，村民对教育态度转变。学校家访深入，关注学生生活。</p>
+  <div class="events"><span class="ev">新技术宣布</span><span class="ev">教育扩展计划</span><span class="ev">合作社提议</span><span class="ev">健康讲座</span></div>
+</section>
+
+<section class="seg" id="seg46">
+  <div class="head">
+    <span class="no">第 46 段</span>
+    <span class="tm">第23集·下</span>
+    <h3>技能培训开花结果</h3>
+  </div>
+  <p>李老师举办的技能培训班结出硕果，张技术员分享的种植经验帮助村民技能提升。马得福与李老师商讨教育改善方案，马进喜积极学习新技能。学校家访深入，村民子女参与培训热情高涨。张技术员在田间示范种植技巧，村民们认真观摩。马得福鼓励村民子女继续学习，提升自身素质。李老师家访，关心学生家庭情况，鼓励家长支持子女教育。</p>
+  <div class="events"><span class="ev">技能培训结硕果</span><span class="ev">张技术员示范种植技巧</span><span class="ev">马得福鼓励子女学习</span><span class="ev">李老师家访关心学生</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第3集</td><td>村民开始搬迁至闽宁镇</td></tr><tr><td>第6集</td><td>扶贫项目启动，村民积极参与</td></tr><tr><td>第10集</td><td>村民尝试种植蘑菇，初尝产业成功</td></tr><tr><td>第15集</td><td>学校建成，村民子女接受教育</td></tr><tr><td>第20集</td><td>村民生活条件显著改善，社区凝聚力增强</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">扶贫攻坚</span><span class="theme">民族团结</span><span class="theme">产业发展</span><span class="theme">教育改变命运</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">在扶贫政策的帮助下，闽宁镇成为脱贫示范点，村民生活焕然一新</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2027-01-01 08:18 · 模型 glm-4-air,glm-4-flash · 共 46 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
