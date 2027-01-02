@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开端 · 分段故事梗概 · 2027-01-02</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>开端<span class="year">2022</span></h1>
+    <div class="chips"><span class="chip hot">2027-01-02</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">悬疑/科幻</span><span class="chip">2022</span><span class="chip">电视剧共 15 集，单集约 45 分钟，每集拆 2 段，全剧共 30 段</span><span class="chip">现代，公交车内</span></div>
+    <div class="logline">李诗情和肖鹤云在公交车爆炸时间循环中，揭秘真相，突破循环。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 30 段</h2>
+      <ol><li><a href="#seg1">意外爆炸</a></li>
+<li><a href="#seg2">调查开始</a></li>
+<li><a href="#seg3">真相渐露</a></li>
+<li><a href="#seg4">危机逼近</a></li>
+<li><a href="#seg5">真相追踪</a></li>
+<li><a href="#seg6">真相揭露</a></li>
+<li><a href="#seg7">心理阴影</a></li>
+<li><a href="#seg8">心理分析</a></li>
+<li><a href="#seg9">真相的裂痕</a></li>
+<li><a href="#seg10">危机升级</a></li>
+<li><a href="#seg11">疑云密布</a></li>
+<li><a href="#seg12">背叛与揭露</a></li>
+<li><a href="#seg13">背叛与揭露</a></li>
+<li><a href="#seg14">决战时刻</a></li>
+<li><a href="#seg15">危机四伏</a></li>
+<li><a href="#seg16">证据搜寻</a></li>
+<li><a href="#seg17">真相浮现</a></li>
+<li><a href="#seg18">追击与突破</a></li>
+<li><a href="#seg19">追踪李强</a></li>
+<li><a href="#seg20">真相再揭露</a></li>
+<li><a href="#seg21">深入实验室</a></li>
+<li><a href="#seg22">实验室危机解救</a></li>
+<li><a href="#seg23">实验室解密</a></li>
+<li><a href="#seg24">实验室会合</a></li>
+<li><a href="#seg25">危机逼近</a></li>
+<li><a href="#seg26">危机逼近</a></li>
+<li><a href="#seg27">真相交锋</a></li>
+<li><a href="#seg28">真相揭晓</a></li>
+<li><a href="#seg29">真相边缘</a></li>
+<li><a href="#seg30">真相的尾巴</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">李诗情</span><span class="r">主角</span></div><div class="d">公交车乘客，寻求真相</div></div>
+<div class="person"><div><span class="n">肖鹤云</span><span class="r">主角</span></div><div class="d">公交车司机，卷入循环</div></div>
+<div class="person"><div><span class="n">王警官</span><span class="r">关键配角</span></div><div class="d">警方调查员，协助破案</div></div>
+<div class="person"><div><span class="n">张医生</span><span class="r">关键配角</span></div><div class="d">心理医生，提供专业支持</div></div>
+<div class="person"><div><span class="n">刘女士</span><span class="r">关键配角</span></div><div class="d">乘客，隐藏秘密</div></div>
+<div class="person"><div><span class="n">赵先生</span><span class="r">关键配角</span></div><div class="d">乘客，关键证人</div></div>
+<div class="person"><div><span class="n">李强</span><span class="r">对手</span></div><div class="d">恐怖分子，制造爆炸</div></div>
+<div class="person"><div><span class="n">张敏</span><span class="r">对手</span></div><div class="d">李强的同谋，提供情报</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">爆炸与循环</span><span class="ds">公交车爆炸，两人进入时间循环</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">真相初现</span><span class="ds">逐步揭示乘客的秘密和爆炸原因</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">对抗与牺牲</span><span class="ds">与恐怖分子对抗，有人牺牲</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">真相大白</span><span class="ds">最终揭开李强的阴谋，循环结束</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>意外爆炸</h3>
+  </div>
+  <p>公交车行驶中突然爆炸，李诗情和肖鹤云被困火海，幸存后发现自己身处时间循环，公交车爆炸再次发生。李诗情决定调查真相，肖鹤云则试图阻止循环。李诗情询问肖鹤云爆炸原因，肖鹤云表示不知情。李诗情发现肖鹤云有特殊能力，能预知循环中的事件。事件1：公交车爆炸，事件2：李诗情和肖鹤云幸存，事件3：发现时间循环。</p>
+  
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>调查开始</h3>
+  </div>
+  <p>李诗情和肖鹤云开始调查爆炸原因，肖鹤云回忆起循环中的细节，发现乘客刘女士异常。李诗情询问刘女士，但她拒绝透露信息。王警官介入调查，怀疑恐怖分子李强。肖鹤云在循环中预知李强的袭击，及时阻止。事件1：调查爆炸原因，事件2：发现刘女士异常，事件3：王警官介入调查，事件4：肖鹤云预知袭击并阻止。</p>
+  
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>真相渐露</h3>
+  </div>
+  <p>李诗情和王警官找到乘客赵先生，赵先生回忆起爆炸当晚的细节，但记忆模糊。张医生被卷入调查，提供心理支持。李诗情发现赵先生与刘女士有联系，怀疑他们之间有秘密。肖鹤云在循环中预知李强的下一步行动，警告李诗情。事件1：找到赵先生，事件2：张医生提供心理支持，事件3：怀疑刘女士和赵先生有秘密，事件4：肖鹤云预知李强行动。</p>
+  
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>危机逼近</h3>
+  </div>
+  <p>李强和李敏准备实施新的袭击，肖鹤云在循环中预知并阻止。李诗情和王警官调查李强的背景，发现他与张敏有联系。李诗情怀疑肖鹤云的预知能力是幻觉。王警官发现李强和张敏的行踪，准备抓捕。事件1：李强和李敏准备袭击，事件2：肖鹤云阻止袭击，事件3：调查李强背景，事件4：怀疑肖鹤云能力，事件5：王警官准备抓捕。</p>
+  
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>真相追踪</h3>
+  </div>
+  <p>李诗情和王警官深入调查，发现赵先生与刘女士的联系，怀疑他们有秘密。肖鹤云在循环中预知李强和李敏的新袭击，成功阻止。王警官发现李强与张敏的联系，李诗情开始怀疑肖鹤云的预知能力是否为幻觉。</p>
+  <div class="events"><span class="ev">李诗情调查赵先生与刘女士联系</span><span class="ev">肖鹤云预知并阻止新袭击</span><span class="ev">王警官发现李强与张敏联系</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>李诗情和王警官深入调查，发现赵先生与刘女士的联系，怀疑他们有秘密。肖鹤云在循环中预知李强和李敏的新袭击，成功阻止。王警官发现李强与张敏的联系，李诗情开始怀疑肖鹤云的预知能力是幻觉。刘女士在心理医生的引导下，逐渐透露出隐藏的秘密。</p>
+  <div class="events"><span class="ev">赵先生与刘女士联系调查</span><span class="ev">肖鹤云预知袭击阻止</span><span class="ev">王警官发现李强与张敏联系</span><span class="ev">刘女士透露隐藏秘密</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>心理阴影</h3>
+  </div>
+  <p>张医生被卷入时间循环，李诗情和肖鹤云寻求其帮助。张医生分析肖鹤云的心理状态，认为他可能受到心理创伤。李诗情回忆起肖鹤云的过去，发现他可能曾目睹亲人遇难。王警官调查张敏的背景，发现她与恐怖组织有联系。</p>
+  <div class="events"><span class="ev">张医生卷入循环</span><span class="ev">心理分析肖鹤云</span><span class="ev">回忆肖鹤云过去</span><span class="ev">调查张敏背景</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>心理分析</h3>
+  </div>
+  <p>张医生对肖鹤云进行心理分析，发现其心理创伤，李诗情回忆肖鹤云过去，发现其目睹亲人遇难。王警官调查李强与张敏联系，李诗情怀疑肖鹤云。肖鹤云在循环中预知李强新袭击，成功阻止。</p>
+  <div class="events"><span class="ev">张医生分析肖鹤云心理</span><span class="ev">李诗情回忆肖鹤云过去</span><span class="ev">王警官调查李强与张敏联系</span><span class="ev">肖鹤云预知李强袭击</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>真相的裂痕</h3>
+  </div>
+  <p>李诗情和肖鹤云在循环中继续调查，发现刘女士的过去与爆炸有关，两人试图接近她，但刘女士对他们的信任存疑。王警官在调查中发现了李强和张敏的更多联系，怀疑张敏的忠诚。肖鹤云在循环中意外救下了一名乘客，发现了新的线索。</p>
+  <div class="events"><span class="ev">刘女士的秘密浮现</span><span class="ev">王警官调查李强与张敏的联系</span><span class="ev">肖鹤云救下乘客发现新线索</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>危机升级</h3>
+  </div>
+  <p>李诗情和肖鹤云在调查中发现了刘女士与爆炸有关的过去，试图接近她却遭遇拒绝。王警官发现更多李强与张敏的联系，怀疑张敏的忠诚。张敏在李强的威胁下背叛，向李强透露了李诗情和肖鹤云的计划。李诗情和肖鹤云陷入危机，但他们决定冒险，试图打破循环。刘女士因恐惧和矛盾最终透露关键信息，肖鹤云在关键时刻阻止了爆炸。</p>
+  <div class="events"><span class="ev">刘女士透露关键信息</span><span class="ev">肖鹤云阻止爆炸</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>疑云密布</h3>
+  </div>
+  <p>李诗情和肖鹤云在调查中发现了刘女士与爆炸有关的过去，试图接近她却遭遇拒绝。王警官发现更多李强与张敏的联系，怀疑张敏的忠诚。张敏在李强的威胁下背叛，向李强透露了李诗情和肖鹤云的计划。李诗情和肖鹤云陷入危机，但他们决定冒险，试图打破循环。李诗情和肖鹤云在调查中发现了刘女士的过去与爆炸有关，两人试图接近她，但刘女士对他们的信任存疑。王警官在调查中发现了李强和张敏的更多联系，怀疑张敏的忠诚。张敏在李强的威胁下背叛，向李强透露了李诗情和肖鹤云的计划。李诗情和肖鹤云陷入危机，但他们决定冒险，试图打破循环。</p>
+  <div class="events"><span class="ev">刘女士拒绝合作</span><span class="ev">王警官怀疑张敏</span><span class="ev">张敏背叛透露计划</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>背叛与揭露</h3>
+  </div>
+  <p>张敏在李强的威胁下背叛，向李强透露了李诗情和肖鹤云的位置。李诗情和肖鹤云意识到时间循环即将再次开始，他们决定采取行动阻止李强。王警官在调查中发现了李强和张敏的更多联系，开始怀疑张敏的忠诚。</p>
+  <div class="events"><span class="ev">张敏背叛李强</span><span class="ev">李诗情和肖鹤云准备行动</span><span class="ev">王警官怀疑张敏</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>背叛与揭露</h3>
+  </div>
+  <p>张敏在李强的威胁下背叛，透露了李诗情和肖鹤云的位置，李诗情和肖鹤云决定采取行动阻止李强。王警官在调查中发现李强和张敏的联系，怀疑张敏的忠诚。李诗情和肖鹤云在公交车上布置陷阱，准备阻止李强的下一步行动。</p>
+  <div class="events"><span class="ev">张敏背叛李强</span><span class="ev">李诗情和肖鹤云布置陷阱</span><span class="ev">王警官怀疑张敏</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>决战时刻</h3>
+  </div>
+  <p>李诗情和肖鹤云在时间循环中，与李强展开最终决战。王警官及时赶到，张敏在关键时刻提供支援。李强被制服，时间循环得以打破。李诗情和肖鹤云成功阻止了恐怖分子的计划，但牺牲了张医生，最终找到了打破循环的方法。</p>
+  <div class="events"><span class="ev">李诗情与李强决战</span><span class="ev">王警官及时赶到</span><span class="ev">张敏提供支援</span><span class="ev">李强被制服</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>危机四伏</h3>
+  </div>
+  <p>李诗情和肖鹤云在寻找张敏的过程中，遭遇李强的追击。他们在废弃工厂内与李强展开激烈对峙，肖鹤云负伤，但成功阻止李强破坏证据。同时，王警官根据张敏的线索展开调查，发现更多关于李强同谋的信息。</p>
+  <div class="events"><span class="ev">肖鹤云负伤阻止李强</span><span class="ev">王警官调查同谋信息</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>证据搜寻</h3>
+  </div>
+  <p>李诗情和肖鹤云在废弃工厂内与李强对峙，肖鹤云负伤，但成功阻止李强破坏证据。王警官根据张敏的线索展开调查，发现李强和张敏的通话记录。同时，张敏在医院接受治疗，刘女士前来探望，暗示她可能知道更多秘密。</p>
+  <div class="events"><span class="ev">肖鹤云负伤阻止破坏</span><span class="ev">王警官发现通话记录</span><span class="ev">张敏接受治疗刘女士探望</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>真相浮现</h3>
+  </div>
+  <p>李诗情和肖鹤云在医院询问张敏，张敏回忆起李强的阴谋。王警官找到赵先生，赵先生提供了李强的藏身之处。李诗情和肖鹤云前往李强的藏身地，展开了一场激烈的追逐战。</p>
+  <div class="events"><span class="ev">张敏回忆李强阴谋</span><span class="ev">赵先生提供李强藏身地</span><span class="ev">李诗情和肖鹤云追逐李强</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>追击与突破</h3>
+  </div>
+  <p>李诗情和肖鹤云在废弃工厂内与李强展开追逐战，肖鹤云受伤，但成功阻止李强破坏证据。王警官根据张敏的线索展开调查，发现李强和张敏的通话记录。同时，张敏在医院接受治疗，刘女士向李诗情透露了更多关于李强的信息。李诗情和肖鹤云在医院询问张敏，张敏回忆起李强的阴谋。王警官找到赵先生，赵先生提供了李强的藏身之处。李诗情和肖鹤云前往李强的藏身地，展开了一场激烈的追逐战。</p>
+  <div class="events"><span class="ev">李诗情肖鹤云追击李强</span><span class="ev">王警官调查通话记录</span><span class="ev">张敏回忆李强阴谋</span><span class="ev">赵先生提供藏身地点</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>追踪李强</h3>
+  </div>
+  <p>李诗情和肖鹤云根据赵先生的线索，追踪李强至其藏身地。他们在废弃仓库内与李强展开激战，肖鹤云受伤，但成功阻止李强逃脱。王警官在医院审讯张敏，张敏回忆起李强的阴谋，提供了更多线索。</p>
+  <div class="events"><span class="ev">追踪李强藏身地</span><span class="ev">激战李强</span><span class="ev">张敏回忆阴谋</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>真相再揭露</h3>
+  </div>
+  <p>李诗情和肖鹤云在医院内审讯张敏，张敏在药物作用下回忆起更多细节。王警官根据新线索，找到了李强藏匿的地下实验室。李诗情和肖鹤云潜入实验室，发现了李强的实验记录和恐怖袭击计划。</p>
+  <div class="events"><span class="ev">张敏回忆细节</span><span class="ev">找到李强实验室</span><span class="ev">发现袭击计划</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>深入实验室</h3>
+  </div>
+  <p>李诗情和肖鹤云在地下实验室中深入调查，发现李强的实验记录和恐怖组织结构图。他们尝试破解实验室的安保系统，同时，王警官在医院对张敏进行深入审讯，张敏在药物作用下逐渐回忆起更多关于李强的信息。</p>
+  <div class="events"><span class="ev">发现实验记录</span><span class="ev">破解实验室安保系统</span><span class="ev">王警官审讯张敏</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>实验室危机解救</h3>
+  </div>
+  <p>李诗情和肖鹤云在地下实验室中，发现李强利用时间循环进行恐怖实验。他们破解安保系统，救出被囚禁的张医生。同时，王警官在医院成功阻止了李强同谋的逃亡。李诗情和肖鹤云在实验室中发现李强的实验记录和恐怖组织结构图，为破案提供了关键线索。</p>
+  <div class="events"><span class="ev">救出张医生</span><span class="ev">阻止同谋逃亡</span><span class="ev">发现实验记录</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>实验室解密</h3>
+  </div>
+  <p>李诗情和肖鹤云成功解救张医生，同时破解实验室密码，发现李强的恐怖计划。他们记录下关键信息，准备与警方会合。王警官在医院审讯张敏，张敏透露李强计划袭击的目标。李诗情和肖鹤云紧急制定应对策略，时间紧迫。</p>
+  <div class="events"><span class="ev">解救张医生</span><span class="ev">破解实验室密码</span><span class="ev">记录关键信息</span><span class="ev">审讯张敏透露袭击目标</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>实验室会合</h3>
+  </div>
+  <p>李诗情和肖鹤云与张医生在医院会合，讨论李强的恐怖计划。张医生分析实验记录，指出李强计划利用时间循环制造更多爆炸。王警官在医院外部署警力，防止李强同谋逃脱。李诗情和肖鹤云决定立即行动，阻止李强的计划。</p>
+  <div class="events"><span class="ev">张医生分析实验记录</span><span class="ev">王警官部署警力</span><span class="ev">决定立即行动</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>危机逼近</h3>
+  </div>
+  <p>李诗情和肖鹤云在刘女士家中找到关键证据，揭露她与恐怖分子的勾结。王警官和张医生分析证据，确定爆炸时间。李强得知消息，企图破坏证据。李诗情和肖鹤云紧急转移证据，与李强展开追逐战。</p>
+  <div class="events"><span class="ev">找到关键证据</span><span class="ev">确定爆炸时间</span><span class="ev">李强企图破坏证据</span><span class="ev">转移证据</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>危机逼近</h3>
+  </div>
+  <p>李诗情和肖鹤云在追捕李强的过程中，发现李强企图破坏证据，两人展开激烈的追逐。王警官和张医生分析证据，确定爆炸时间。同时，张敏在逃亡中，试图联系李强，但被李诗情和肖鹤云成功阻止。</p>
+  <div class="events"><span class="ev">李强企图破坏证据</span><span class="ev">王警官和张医生确定爆炸时间</span><span class="ev">张敏试图联系李强</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>真相交锋</h3>
+  </div>
+  <p>李诗情和肖鹤云在医院外与李强展开激烈对峙，王警官率警力支援。李强试图逃跑，但被李诗情和肖鹤云合力制服。张敏在逃亡中，试图联系李强，但被王警官的警力截获。李诗情和肖鹤云从李强口中逼问出关键情报，为最终对抗李强奠定基础。</p>
+  <div class="events"><span class="ev">李诗情与肖鹤云对峙李强</span><span class="ev">王警官率警力支援</span><span class="ev">李强被制服</span><span class="ev">张敏被截获</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>真相揭晓</h3>
+  </div>
+  <p>李诗情和肖鹤云在追捕李强的过程中，发现李强企图破坏证据，两人展开激烈的追逐。王警官和张医生分析证据，确定爆炸时间。同时，张敏在逃亡中，试图联系李强，但被李诗情和肖鹤云成功阻止。最终，张敏在绝望中自首，揭露了李强的全部阴谋。</p>
+  <div class="events"><span class="ev">李强企图破坏证据</span><span class="ev">王警官和张医生确定爆炸时间</span><span class="ev">张敏自首揭露阴谋</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>真相边缘</h3>
+  </div>
+  <p>李诗情和肖鹤云在医院外与李强对峙，王警官率警力支援。李强试图逃跑，但被制服。张敏被截获，供出李强藏身地点。李诗情和肖鹤云迅速行动，发现李强藏身在一废弃工厂，成功将其抓获。</p>
+  <div class="events"><span class="ev">李强被制服</span><span class="ev">张敏供出藏身地点</span><span class="ev">李强被捕</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>真相的尾巴</h3>
+  </div>
+  <p>李诗情和肖鹤云在追捕李强的过程中，发现李强企图破坏证据，两人展开激烈的追逐。王警官和张医生分析证据，确定爆炸时间。同时，张敏在逃亡中，试图联系李强，但被李诗情和肖鹤云阻止。在紧张追逐中，肖鹤云受伤，李诗情不顾一切继续追捕。最终，李诗情成功阻止李强破坏证据，但自己也受伤。王警官根据新证据，重新分析时间线，为打破循环找到关键线索。</p>
+  <div class="events"><span class="ev">李诗情和肖鹤云追捕李强</span><span class="ev">李强破坏证据，李诗情受伤</span><span class="ev">王警官分析证据，找到关键线索</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第1集</td><td>公交车爆炸，两人进入时间循环</td></tr><tr><td>第4集</td><td>发现乘客刘女士的秘密</td></tr><tr><td>第7集</td><td>张医生被卷入，提供心理支持</td></tr><tr><td>第10集</td><td>李强身份曝光，展开对抗</td></tr><tr><td>第13集</td><td>张敏背叛李强，提供关键情报</td></tr><tr><td>第14集</td><td>最终对抗李强，循环结束</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">时间循环之谜</span><span class="theme">人性与选择</span><span class="theme">真相与牺牲</span><span class="theme">命运与抗争</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">李诗情和肖鹤云成功阻止了恐怖分子的计划，但牺牲了张医生，最终找到了打破循环的方法。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2027-01-02 16:16 · 模型 glm-4-air,glm-4-flash · 共 30 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
