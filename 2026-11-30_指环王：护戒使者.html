@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>指环王：护戒使者 · 分段故事梗概 · 2026-11-30</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>指环王：护戒使者<span class="year">2001</span></h1>
+    <div class="chips"><span class="chip hot">2026-11-30</span><span class="chip">电影</span><span class="chip">新西兰/美国</span><span class="chip">奇幻/冒险</span><span class="chip">2001</span><span class="chip">电影片长约 178 分钟，按每 10 分钟一段切分，共 18 段</span><span class="chip">中土世界，奇幻时代</span></div>
+    <div class="logline">霍比特人弗罗多携带至尊魔戒踏上毁灭之路，与同伴对抗黑暗势力。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 18 段</h2>
+      <ol><li><a href="#seg1">魔戒的发现</a></li>
+<li><a href="#seg2">弗罗多的决定</a></li>
+<li><a href="#seg3">告别瑞文戴尔</a></li>
+<li><a href="#seg4">墨瑞亚遇险</a></li>
+<li><a href="#seg5">墨瑞亚重逢</a></li>
+<li><a href="#seg6">墨瑞亚深处的危机</a></li>
+<li><a href="#seg7">墨瑞亚再遇险</a></li>
+<li><a href="#seg8">墨瑞亚深处再遇险</a></li>
+<li><a href="#seg9">艾辛格的夜晚</a></li>
+<li><a href="#seg10">艾辛格的夜晚守候</a></li>
+<li><a href="#seg11">精灵之助</a></li>
+<li><a href="#seg12">咕嚕姆救治</a></li>
+<li><a href="#seg13">魔戒重获自由</a></li>
+<li><a href="#seg14">魔戒重获自由</a></li>
+<li><a href="#seg15">魔戒之影再现</a></li>
+<li><a href="#seg16">黑暗临近</a></li>
+<li><a href="#seg17">黑森林危机</a></li>
+<li><a href="#seg18">黑森林边缘的抉择</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">弗罗多</span><span class="r">主角</span></div><div class="d">霍比特人，承担毁灭魔戒重任</div></div>
+<div class="person"><div><span class="n">山姆</span><span class="r">关键配角</span></div><div class="d">弗罗多的忠诚伙伴，坚定支持</div></div>
+<div class="person"><div><span class="n">亚拉贡</span><span class="r">主角</span></div><div class="d">人类王子，领导护戒小队</div></div>
+<div class="person"><div><span class="n">甘道夫</span><span class="r">关键配角</span></div><div class="d">巫师，指导并协助护戒小队</div></div>
+<div class="person"><div><span class="n">咕嚕姆</span><span class="r">关键配角</span></div><div class="d">咕嚕姆，保护魔戒免受黑暗势力侵害</div></div>
+<div class="person"><div><span class="n">金利</span><span class="r">关键配角</span></div><div class="d">矮人战士，擅长使用长矛</div></div>
+<div class="person"><div><span class="n">莱戈拉斯</span><span class="r">关键配角</span></div><div class="d">精灵弓箭手，擅长射箭和追踪</div></div>
+<div class="person"><div><span class="n">比尔博·巴金斯</span><span class="r">关键配角</span></div><div class="d">霍比特人，魔戒的发现者</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">踏上征程</span><span class="ds">弗罗多与山姆离开家乡，开始旅程</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">团结合作</span><span class="ds">护戒小队成立，成员间建立信任与友情</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">对抗黑暗</span><span class="ds">小队面对诱惑和黑暗势力的威胁，艰难前行</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">最终决战</span><span class="ds">小队抵达魔多，展开生死决战</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>魔戒的发现</h3>
+  </div>
+  <p>霍比特人比尔博·巴金斯在意外中发现至尊魔戒，随后在咕嚕姆的陪伴下逃离洞穴，开始躲避魔戒的邪恶力量。在逃离过程中，咕嚕姆被黑暗势力捕获，比尔博意识到自己必须找到其他伙伴共同承担护送魔戒的重任。</p>
+  <div class="events"><span class="ev">至尊魔戒被发现</span><span class="ev">咕嚕姆被捕获</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>弗罗多的决定</h3>
+  </div>
+  <p>霍比特人弗罗多在得知魔戒真相后，决定承担起毁灭魔戒的重任。他告别了家乡，与忠诚的伙伴山姆一起踏上了前往瑞文戴尔的旅程，准备将魔戒交给精灵。途中，他们遇到了咕嚕姆，咕嚕姆成为了他们的向导和保护者。</p>
+  <div class="events"><span class="ev">弗罗多决定毁灭魔戒</span><span class="ev">告别家乡，与山姆出发</span><span class="ev">遇到咕嚕姆，成为向导</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>告别瑞文戴尔</h3>
+  </div>
+  <p>弗罗多与山姆在瑞文戴尔告别了精灵同伴，开始独自一人前往墨瑞亚。途中，他们遇到了一群矮人，其中包括金利。在墨瑞亚深处，他们遭遇了黑暗势力的袭击，但凭借团结和勇气，他们成功击退了敌人。事件：弗罗多与山姆告别精灵同伴，矮人金利加入队伍，墨瑞亚深处遭遇袭击，成功击退敌人。</p>
+  
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>墨瑞亚遇险</h3>
+  </div>
+  <p>弗罗多和山姆在墨瑞亚深处遭遇黑暗势力的袭击，金利和矮人同伴们前来支援。在一场激战中，他们成功击退敌人，但弗罗多不幸被黑暗势力所伤。甘道夫及时出现，用魔法帮助他们逃离险境，并在途中治疗了弗罗多的伤势。</p>
+  <div class="events"><span class="ev">遭遇黑暗势力袭击</span><span class="ev">金利支援战斗</span><span class="ev">弗罗多受伤</span><span class="ev">甘道夫治疗伤势</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:49</span>
+    <h3>墨瑞亚重逢</h3>
+  </div>
+  <p>弗罗多与山姆在墨瑞亚深处重逢金利，矮人战士们为保护魔戒而战。金利用长矛击退了敌人，但自己身受重伤。甘道夫出现，用魔法治愈了金利，并带领他们继续前进。途中，他们遇到了一群狼人，经过一番激战，再次展现了团结的力量，成功击退狼人。</p>
+  <div class="events"><span class="ev">金利受伤</span><span class="ev">甘道夫治愈金利</span><span class="ev">击退狼人</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:49–00:59</span>
+    <h3>墨瑞亚深处的危机</h3>
+  </div>
+  <p>弗罗多与山姆在墨瑞亚深处遭遇黑暗势力的袭击，金利和矮人同伴们前来支援。在一场激战中，他们成功击退敌人，但弗罗多不幸被黑暗势力所伤。甘道夫及时出现，用魔法帮助他们疗伤，并决定改变路线，绕过墨瑞亚的险地。途中，他们遇到了一群食人魔，金利和莱戈拉斯勇敢地与敌人战斗，最终击退了食人魔。甘道夫带领小队继续前行，寻找安全的道路。</p>
+  <div class="events"><span class="ev">弗罗多受伤</span><span class="ev">甘道夫施法疗伤</span><span class="ev">改变路线绕过险地</span><span class="ev">击退食人魔</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">00:59–01:09</span>
+    <h3>墨瑞亚再遇险</h3>
+  </div>
+  <p>弗罗多与山姆在墨瑞亚深处再次遭遇黑暗势力的袭击，甘道夫用魔法击退敌人，但金利在激战中身受重伤。甘道夫施展魔法治愈金利，小队继续前行。途中，他们发现了一处隐藏的洞穴，决定暂时休息。</p>
+  <div class="events"><span class="ev">黑暗势力袭击</span><span class="ev">甘道夫击退敌人</span><span class="ev">金利身受重伤</span><span class="ev">甘道法治愈金利</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:09–01:19</span>
+    <h3>墨瑞亚深处再遇险</h3>
+  </div>
+  <p>弗罗多与山姆在墨瑞亚深处遭遇黑暗势力的袭击，甘道夫用魔法击退敌人，但金利在激战中身受重伤。甘道夫施展魔法治愈金利，小队继续前行。途中，他们发现了一处隐藏的洞穴，决定在此休息一晚。</p>
+  <div class="events"><span class="ev">黑暗势力袭击</span><span class="ev">甘道夫施展魔法</span><span class="ev">金利身受重伤</span><span class="ev">发现隐藏洞穴</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:19–01:29</span>
+    <h3>艾辛格的夜晚</h3>
+  </div>
+  <p>小队抵达艾辛格，夜幕降临，精灵们为他们提供庇护。弗罗多和山姆轮流守护咕嚕姆，防止其受伤。甘道夫与精灵商讨咕嚕姆的救治，同时亚拉贡与精灵王交谈，寻求支持。夜深人静，小队成员们疲惫不堪，但仍保持警惕，以防黑暗势力的偷袭。</p>
+  <div class="events"><span class="ev">精灵提供庇护</span><span class="ev">弗罗多守护咕嚕姆</span><span class="ev">甘道夫与精灵商讨救治</span><span class="ev">亚拉贡寻求支持</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:29–01:39</span>
+    <h3>艾辛格的夜晚守候</h3>
+  </div>
+  <p>小队抵达艾辛格，夜幕降临，精灵们提供庇护。弗罗多和山姆轮流守护咕嚕姆，防止其受伤。甘道夫与精灵商讨咕嚕姆的救治，亚拉贡与精灵王交谈，寻求支持。夜深人静，小队成员间相互依偎，准备迎接新的挑战。</p>
+  <div class="events"><span class="ev">弗罗多与山姆守护咕嚕姆</span><span class="ev">甘道夫与精灵商讨救治方案</span><span class="ev">亚拉贡与精灵王寻求支持</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:39–01:49</span>
+    <h3>精灵之助</h3>
+  </div>
+  <p>小队抵达艾辛格，精灵王决定协助甘道夫救治咕嚕姆。甘道夫与精灵王商议治疗计划，精灵们提供必要的草药和照料。同时，亚拉贡向精灵王请求支援，以对抗黑暗势力的威胁。小队成员在精灵的庇护下，紧张地等待着治疗的结果。</p>
+  <div class="events"><span class="ev">精灵王协助治疗咕嚕姆</span><span class="ev">亚拉贡请求精灵支援</span><span class="ev">小队成员等待治疗结果</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:49–01:59</span>
+    <h3>咕嚕姆救治</h3>
+  </div>
+  <p>甘道夫与精灵商议救治咕嚕姆的计划，精灵们提供草药和照料。弗罗多和山姆轮流守护，防止咕嚕姆受伤。亚拉贡向精灵王请求支援，以对抗黑暗势力。夜深人静，小队成员各自休息。</p>
+  <div class="events"><span class="ev">精灵提供草药</span><span class="ev">咕嚕姆接受照料</span><span class="ev">亚拉贡请求支援</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">01:59–02:09</span>
+    <h3>魔戒重获自由</h3>
+  </div>
+  <p>甘道夫施展魔法，将咕嚕姆从黑暗势力的控制中解救出来，咕嚕姆恢复了记忆，并带着小队继续前行。途中，弗罗多因为魔戒的力量而感到头晕目眩，亚拉贡和山姆帮助他稳定情绪。他们穿过一片森林，避开了一群狼群的袭击，最终抵达了摩瑞亚山脉的边缘。</p>
+  <div class="events"><span class="ev">咕嚕姆获救</span><span class="ev">弗罗多头晕目眩</span><span class="ev">避开狼群</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">02:09–02:18</span>
+    <h3>魔戒重获自由</h3>
+  </div>
+  <p>甘道夫施展魔法，将咕嚕姆从黑暗势力的控制中解救出来，咕嚕姆恢复了记忆，并带着小队继续前行。途中，弗罗多因为魔戒的力量而感到头晕目眩，亚拉贡和山姆帮助他稳定情绪。他们穿过险恶的山脉，最终抵达了魔戒的故乡。甘道夫警告小队，前方道路充满危险，必须小心谨慎。</p>
+  <div class="events"><span class="ev">咕嚕姆恢复记忆</span><span class="ev">弗罗多头晕目眩</span><span class="ev">甘道夫警告小队</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">02:18–02:28</span>
+    <h3>魔戒之影再现</h3>
+  </div>
+  <p>甘道夫与精灵商议救治咕嚕姆的计划，精灵们提供草药和照料。弗罗多和山姆轮流守护，防止咕嚕姆受伤。亚拉贡向精灵王请求支援，以对抗黑暗势力。夜深人静，小队成员各自休息。甘道夫施展魔法，将咕嚕姆从黑暗势力的控制中解救出来，咕嚕姆恢复了记忆，并带着小队继续前行。途中，弗罗多因为魔戒的力量而感到头晕目眩，亚拉贡和山姆帮助他稳定情绪。小队成员在休息时，魔戒的阴影再次笼罩着他们，他们必须保持警惕。</p>
+  <div class="events"><span class="ev">咕嚕姆恢复记忆</span><span class="ev">甘道夫施展魔法救治咕嚕姆</span><span class="ev">弗罗多头晕目眩，同伴帮助稳定情绪</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">02:28–02:38</span>
+    <h3>黑暗临近</h3>
+  </div>
+  <p>小队穿越了摩瑞亚山脉，来到了黑森林的边缘。他们感受到了魔多的黑暗力量。甘道夫警告小队，魔多即将降临，他们必须尽快完成任务。小队沿着黑暗森林的边缘前进，途中遭遇了更多黑暗势力的袭击。他们小心翼翼地躲避着陷阱和伏击，终于来到了魔多的入口。</p>
+  <div class="events"><span class="ev">穿越摩瑞亚山脉</span><span class="ev">感受到魔多黑暗力量</span><span class="ev">甘道夫警告小队</span><span class="ev">遭遇黑暗势力袭击</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">02:38–02:48</span>
+    <h3>黑森林危机</h3>
+  </div>
+  <p>小队抵达黑森林边缘，遭遇大量树妖袭击。甘道夫施展魔法保护小队，但树妖数量众多，战斗激烈。弗罗多在战斗中受到惊吓，魔戒的力量加剧了他的眩晕。亚拉贡和山姆保护弗罗多，同时与树妖展开激烈的战斗。最终，甘道夫的魔法耗尽，小队被迫撤退。</p>
+  <div class="events"><span class="ev">树妖袭击小队</span><span class="ev">甘道夫施展魔法</span><span class="ev">弗罗多受惊吓</span><span class="ev">亚拉贡和山姆保护弗罗多</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">02:48–02:58</span>
+    <h3>黑森林边缘的抉择</h3>
+  </div>
+  <p>小队抵达黑森林边缘，面临是否绕行的抉择。甘道夫建议绕行，避免树妖的袭击。弗罗多因魔戒力量感到不适，亚拉贡和山姆轮流照顾他。金利和莱戈拉斯在前方侦察，确认安全后，小队决定绕行。途中，他们发现了一处隐藏的洞穴，决定稍作休息。</p>
+  <div class="events"><span class="ev">小队抵达黑森林边缘</span><span class="ev">甘道夫建议绕行</span><span class="ev">弗罗多感到不适</span><span class="ev">金利和莱戈拉斯侦察</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第45分钟</td><td>护戒小队成立，各成员职责明确</td></tr><tr><td>约第80分钟</td><td>咕嚕姆被黑暗势力捕获，小队面临背叛</td></tr><tr><td>约第110分钟</td><td>小队经历艰难考验，关系更加紧密</td></tr><tr><td>约第145分钟</td><td>小队接近魔多，准备最终决战</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">友谊与牺牲</span><span class="theme">善恶较量</span><span class="theme">成长与勇气</span><span class="theme">命运与自由意志</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">弗罗多成功摧毁魔戒，但自身遭受重伤，最终与同伴一同长眠。中土世界迎来和平，但黑暗的阴影依然存在。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-11-30 09:51 · 模型 glm-4-air,glm-4-flash · 共 18 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>甄嬛传 · 分段故事梗概 · 2026-12-31</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>甄嬛传<span class="year">2011</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-31</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">古装/宫廷</span><span class="chip">2011</span><span class="chip">电视剧共 76 集，单集约 45 分钟，每集拆 2 段，全剧共 152 段</span><span class="chip">清朝宫廷</span></div>
+    <div class="logline">甄嬛入宫，历经爱情与权力斗争，终成一代太后。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 152 段</h2>
+      <ol><li><a href="#seg1">选秀入宫</a></li>
+<li><a href="#seg2">宫中生活</a></li>
+<li><a href="#seg3">情感纠葛</a></li>
+<li><a href="#seg4">甄嬛入宫受宠</a></li>
+<li><a href="#seg5">甄嬛受宠与皇后陷害</a></li>
+<li><a href="#seg6">封后之争</a></li>
+<li><a href="#seg7">甄嬛初识宫廷险恶</a></li>
+<li><a href="#seg8">皇后陷害甄嬛</a></li>
+<li><a href="#seg9">甄嬛得宠受宠</a></li>
+<li><a href="#seg10">皇后陷害甄嬛</a></li>
+<li><a href="#seg11">皇后陷害甄嬛升级</a></li>
+<li><a href="#seg12">甄嬛再受陷害</a></li>
+<li><a href="#seg13">甄嬛再遭陷害</a></li>
+<li><a href="#seg14">真相大白</a></li>
+<li><a href="#seg15">皇后陷害甄嬛</a></li>
+<li><a href="#seg16">真相大白</a></li>
+<li><a href="#seg17">甄嬛求情</a></li>
+<li><a href="#seg18">真相大白</a></li>
+<li><a href="#seg19">甄嬛再次求情</a></li>
+<li><a href="#seg20">皇后陷害甄嬛失败</a></li>
+<li><a href="#seg21">甄嬛得宠</a></li>
+<li><a href="#seg22">皇后陷害甄嬛失败</a></li>
+<li><a href="#seg23">皇后再施计</a></li>
+<li><a href="#seg24">皇后陷害升级</a></li>
+<li><a href="#seg25">甄嬛揭露真相</a></li>
+<li><a href="#seg26">皇后阴谋败露</a></li>
+<li><a href="#seg27">甄嬛被贬为答应</a></li>
+<li><a href="#seg28">皇后失宠</a></li>
+<li><a href="#seg29">甄嬛揭露陷害</a></li>
+<li><a href="#seg30">皇后陷害沈眉庄</a></li>
+<li><a href="#seg31">皇后失宠再施计</a></li>
+<li><a href="#seg32">皇后再施毒计</a></li>
+<li><a href="#seg33">皇后策划反击</a></li>
+<li><a href="#seg34">皇后再施毒计</a></li>
+<li><a href="#seg35">皇后政变</a></li>
+<li><a href="#seg36">皇后阴谋败露</a></li>
+<li><a href="#seg37">甄嬛揭露真相</a></li>
+<li><a href="#seg38">揭露真相</a></li>
+<li><a href="#seg39">真相大白</a></li>
+<li><a href="#seg40">真相大白</a></li>
+<li><a href="#seg41">甄嬛揭露真相</a></li>
+<li><a href="#seg42">皇后陷害甄嬛</a></li>
+<li><a href="#seg43">甄嬛揭露安陵容陷害</a></li>
+<li><a href="#seg44">皇后布局反击</a></li>
+<li><a href="#seg45">皇后陷害升级</a></li>
+<li><a href="#seg46">皇后陷害甄嬛</a></li>
+<li><a href="#seg47">皇后阴谋败露</a></li>
+<li><a href="#seg48">皇后被废</a></li>
+<li><a href="#seg49">皇后复辟阴谋</a></li>
+<li><a href="#seg50">皇后阴谋败露</a></li>
+<li><a href="#seg51">皇后复辟失败</a></li>
+<li><a href="#seg52">皇后丧命，后宫安宁</a></li>
+<li><a href="#seg53">皇后再施计谋</a></li>
+<li><a href="#seg54">皇后再施毒计</a></li>
+<li><a href="#seg55">皇后再施毒计</a></li>
+<li><a href="#seg56">皇后败露</a></li>
+<li><a href="#seg57">皇后被废之谜</a></li>
+<li><a href="#seg58">皇后被废真相大白</a></li>
+<li><a href="#seg59">甄嬛晋升答应</a></li>
+<li><a href="#seg60">皇后被废之后</a></li>
+<li><a href="#seg61">皇后的绝望与甄嬛的权势巩固</a></li>
+<li><a href="#seg62">太后之威</a></li>
+<li><a href="#seg63">太后之宠</a></li>
+<li><a href="#seg64">太后之威显威严</a></li>
+<li><a href="#seg65">皇帝猜疑深</a></li>
+<li><a href="#seg66">皇帝试探甄嬛</a></li>
+<li><a href="#seg67">皇帝试探</a></li>
+<li><a href="#seg68">皇后陷害甄嬛</a></li>
+<li><a href="#seg69">皇后谋反败露</a></li>
+<li><a href="#seg70">皇后谋反败露</a></li>
+<li><a href="#seg71">甄嬛封妃大典</a></li>
+<li><a href="#seg72">甄嬛封后风波平息</a></li>
+<li><a href="#seg73">甄嬛反击皇后</a></li>
+<li><a href="#seg74">皇后失势</a></li>
+<li><a href="#seg75">皇后余党活动</a></li>
+<li><a href="#seg76">皇后余党覆灭</a></li>
+<li><a href="#seg77">甄嬛智除余党</a></li>
+<li><a href="#seg78">甄嬛巩固地位</a></li>
+<li><a href="#seg79">甄嬛获赏</a></li>
+<li><a href="#seg80">宴请后宫</a></li>
+<li><a href="#seg81">甄嬛智斗安陵容</a></li>
+<li><a href="#seg82">甄嬛晋升嫔位</a></li>
+<li><a href="#seg83">甄嬛晋升嫔位</a></li>
+<li><a href="#seg84">甄嬛被囚冷宫</a></li>
+<li><a href="#seg85">甄嬛冷宫受难</a></li>
+<li><a href="#seg86">血书传情</a></li>
+<li><a href="#seg87">血书诉冤情</a></li>
+<li><a href="#seg88">冷宫中的坚持</a></li>
+<li><a href="#seg89">甄嬛生疑</a></li>
+<li><a href="#seg90">甄嬛探望沈眉庄</a></li>
+<li><a href="#seg91">甄嬛揭露真相</a></li>
+<li><a href="#seg92">皇后反击</a></li>
+<li><a href="#seg93">皇后策划反击</a></li>
+<li><a href="#seg94">皇后陷害甄嬛</a></li>
+<li><a href="#seg95">真相与复仇</a></li>
+<li><a href="#seg96">真相与后果</a></li>
+<li><a href="#seg97">真相与复仇之路</a></li>
+<li><a href="#seg98">真相大白</a></li>
+<li><a href="#seg99">真相与复仇的阴影</a></li>
+<li><a href="#seg100">真相与权力斗争</a></li>
+<li><a href="#seg101">甄嬛揭露皇后阴谋</a></li>
+<li><a href="#seg102">真相大白</a></li>
+<li><a href="#seg103">真相与权力再起波澜</a></li>
+<li><a href="#seg104">后宫权力斗争加剧</a></li>
+<li><a href="#seg105">皇后之死真相大白</a></li>
+<li><a href="#seg106">真相与权力再起波澜</a></li>
+<li><a href="#seg107">甄嬛揭露真相</a></li>
+<li><a href="#seg108">真相大白，甄嬛稳固地位</a></li>
+<li><a href="#seg109">真相后的宫斗再起</a></li>
+<li><a href="#seg110">甄嬛求助苏培盛</a></li>
+<li><a href="#seg111">甄嬛揭露真相</a></li>
+<li><a href="#seg112">真相大白</a></li>
+<li><a href="#seg113">真相大白</a></li>
+<li><a href="#seg114">真相大白</a></li>
+<li><a href="#seg115">真相与反思</a></li>
+<li><a href="#seg116">真相大白</a></li>
+<li><a href="#seg117">皇后失宠</a></li>
+<li><a href="#seg118">皇后丧命，甄嬛晋升皇贵妃</a></li>
+<li><a href="#seg119">皇贵妃升迁之路</a></li>
+<li><a href="#seg120">太后加冕</a></li>
+<li><a href="#seg121">太后宴请</a></li>
+<li><a href="#seg122">太后寿辰</a></li>
+<li><a href="#seg123">皇后阴谋败露</a></li>
+<li><a href="#seg124">皇后被废皇后被废</a></li>
+<li><a href="#seg125">甄嬛晋升嫔位</a></li>
+<li><a href="#seg126">甄嬛晋升嫔位</a></li>
+<li><a href="#seg127">甄嬛病重，雍正关怀</a></li>
+<li><a href="#seg128">甄嬛病愈回宫</a></li>
+<li><a href="#seg129">甄嬛病愈回宫</a></li>
+<li><a href="#seg130">甄嬛病愈回宫</a></li>
+<li><a href="#seg131">皇后陷害甄嬛</a></li>
+<li><a href="#seg132">皇后陷害甄嬛升级</a></li>
+<li><a href="#seg133">御花园再遇陷害</a></li>
+<li><a href="#seg134">御花园再陷危机</a></li>
+<li><a href="#seg135">御花园再陷危机</a></li>
+<li><a href="#seg136">皇后陷害甄嬛</a></li>
+<li><a href="#seg137">甄嬛反击</a></li>
+<li><a href="#seg138">甄嬛怀孕风波</a></li>
+<li><a href="#seg139">甄嬛稳固地位</a></li>
+<li><a href="#seg140">皇后谋害甄嬛失败</a></li>
+<li><a href="#seg141">甄嬛母子受宠</a></li>
+<li><a href="#seg142">甄嬛母子再受宠爱</a></li>
+<li><a href="#seg143">甄嬛再遭陷害</a></li>
+<li><a href="#seg144">皇后阴谋再起</a></li>
+<li><a href="#seg145">甄嬛揭露皇后陷害</a></li>
+<li><a href="#seg146">皇后谋反败露</a></li>
+<li><a href="#seg147">皇后阴谋再起</a></li>
+<li><a href="#seg148">皇后自尽未遂</a></li>
+<li><a href="#seg149">皇后策划反击</a></li>
+<li><a href="#seg150">皇后阴谋败露</a></li>
+<li><a href="#seg151">皇后策划败露</a></li>
+<li><a href="#seg152">皇后谋反败露</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">甄嬛</span><span class="r">主角</span></div><div class="d">纯真宫女，后成太后</div></div>
+<div class="person"><div><span class="n">雍正</span><span class="r">对手</span></div><div class="d">冷酷皇帝，甄嬛命运转折点</div></div>
+<div class="person"><div><span class="n">皇后</span><span class="r">对手</span></div><div class="d">心狠手辣，后宫之首</div></div>
+<div class="person"><div><span class="n">苏培盛</span><span class="r">关键配角</span></div><div class="d">太监总管，宫中实权者</div></div>
+<div class="person"><div><span class="n">安陵容</span><span class="r">对手</span></div><div class="d">心机深沉，嫉妒成性</div></div>
+<div class="person"><div><span class="n">曹贵人</span><span class="r">关键配角</span></div><div class="d">野心勃勃，后宫争斗高手</div></div>
+<div class="person"><div><span class="n">沈眉庄</span><span class="r">关键配角</span></div><div class="d">温柔贤淑，遭人陷害</div></div>
+<div class="person"><div><span class="n">果郡王</span><span class="r">关键配角</span></div><div class="d">风流倜傥，情感纠葛</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">初入宫</span><span class="ds">甄嬛谨慎入宫，初识宫廷规则</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">爱情与背叛</span><span class="ds">甄嬛与雍正感情升温，遭皇后陷害</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">权谋斗争</span><span class="ds">甄嬛逐渐卷入后宫权力斗争</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">权力巅峰</span><span class="ds">甄嬛成为太后，巩固权力</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">情感纠葛</span><span class="ds">甄嬛与果郡王、沈眉庄的情感纠葛</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>选秀入宫</h3>
+  </div>
+  <p>甄嬛因家道中落，被选入宫为秀女。选秀过程中，她凭借美貌和才智脱颖而出，被雍正皇帝选中。入宫后，甄嬛与皇后、安陵容等后宫妃嫔展开竞争。皇后心生嫉妒，设计陷害甄嬛，但甄嬛机智应对，化解危机。甄嬛在宫中结识了苏培盛，逐渐了解宫廷的复杂关系。</p>
+  <div class="events"><span class="ev">甄嬛选秀入宫</span><span class="ev">甄嬛被雍正选中</span><span class="ev">皇后设计陷害甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>宫中生活</h3>
+  </div>
+  <p>甄嬛在宫中生活，与皇后、安陵容等后宫女子产生矛盾。皇后心狠手辣，对甄嬛百般刁难。甄嬛在宫中结识了沈眉庄，两人情同姐妹。甄嬛在宫中的日子并不好过，但她始终保持着乐观的心态。</p>
+  <div class="events"><span class="ev">甄嬛与皇后矛盾</span><span class="ev">结识沈眉庄</span><span class="ev">皇后刁难甄嬛</span><span class="ev">保持乐观心态</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>情感纠葛</h3>
+  </div>
+  <p>甄嬛与雍正皇帝的感情逐渐升温，但同时也卷入了后宫的权力斗争。皇后为了巩固自己的地位，对甄嬛和雍正的感情进行陷害。甄嬛在宫中的处境愈发艰难，但她依然坚定地守护着自己的爱情。</p>
+  <div class="events"><span class="ev">甄嬛与雍正感情升温</span><span class="ev">卷入权力斗争</span><span class="ev">皇后陷害</span><span class="ev">守护爱情</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>甄嬛入宫受宠</h3>
+  </div>
+  <p>甄嬛因家道中落被选入宫，凭借美貌和才智脱颖而出，被雍正皇帝选中。入宫后，甄嬛与皇后、安陵容等后宫妃嫔展开竞争。皇后心生嫉妒，设计陷害甄嬛，甄嬛在宫中生活艰难，但始终保持着乐观的心态。甄嬛在宫中结识了沈眉庄，两人情同姐妹。甄嬛在宫中的日子并不好过，但她依然坚定地守护着自己的信念。</p>
+  <div class="events"><span class="ev">甄嬛入宫”，“皇后陷害甄嬛”，“甄嬛结识沈眉庄</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>甄嬛受宠与皇后陷害</h3>
+  </div>
+  <p>甄嬛因才艺出众被雍正召见，深受宠爱，被封为答应。皇后心生嫉妒，设计陷害甄嬛，污蔑她与侍卫有染。雍正下令彻查，甄嬛虽被冤枉，但幸得苏培盛相救，得以保住性命。沈眉庄为甄嬛分忧，两人关系更加紧密。甄嬛在宫中的地位因此更加稳固，但也引来了更多的嫉妒与陷害。</p>
+  <div class="events"><span class="ev">甄嬛被封答应</span><span class="ev">皇后陷害甄嬛</span><span class="ev">雍正下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>封后之争</h3>
+  </div>
+  <p>甄嬛被封为答应，皇后设计陷害，污蔑她与侍卫有染。雍正下令彻查，甄嬛幸得苏培盛相救，得以保住性命。沈眉庄为甄嬛求情，雍正对甄嬛更加宠爱。皇后心生嫉妒，对沈眉庄和甄嬛的友谊产生怀疑。</p>
+  <div class="events"><span class="ev">甄嬛被封答应</span><span class="ev">皇后陷害甄嬛</span><span class="ev">雍正下令彻查</span><span class="ev">苏培盛相救甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>甄嬛初识宫廷险恶</h3>
+  </div>
+  <p>甄嬛被封为答应，皇后陷害甄嬛，污蔑她与侍卫有染。雍正下令彻查，甄嬛幸得苏培盛相救，得以保住性命。沈眉庄为甄嬛求情，雍正对甄嬛更加宠爱。皇后心生嫉妒，对沈眉庄和甄嬛展开新一轮的陷害。甄嬛在宫中愈发谨慎，开始了解宫廷的险恶。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">雍正下令彻查</span><span class="ev">苏培盛相救甄嬛</span><span class="ev">沈眉庄求情</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>甄嬛被封为答应后，皇后心生嫉妒，设计陷害甄嬛，污蔑她与侍卫有染。雍正下令彻查，甄嬛幸得苏培盛相救，得以保住性命。沈眉庄为甄嬛求情，雍正对甄嬛更加宠爱。皇后心生嫉妒，对沈眉庄和甄嬛的友情产生怀疑。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">雍正下令彻查</span><span class="ev">苏培盛相救甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>甄嬛得宠受宠</h3>
+  </div>
+  <p>甄嬛被封为答应后，深受雍正宠爱。皇后嫉妒，暗中陷害。甄嬛在沈眉庄帮助下，揭露皇后阴谋，雍正更加信任甄嬛。甄嬛在宫中逐渐站稳脚跟，开始卷入后宫的权力斗争。苏培盛为甄嬛提供保护，后宫势力对比发生微妙变化。</p>
+  <div class="events"><span class="ev">甄嬛受雍正宠爱</span><span class="ev">皇后陷害甄嬛</span><span class="ev">揭露皇后阴谋</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>甄嬛被贬为贵人后，皇后设计陷害甄嬛，甄嬛巧妙化解危机，雍正对皇后产生怀疑。甄嬛在苏培盛的帮助下，逐渐稳固地位。沈眉庄病情好转，甄嬛与雍正的感情继续升温。皇后心生嫉妒，设计陷害甄嬛，但甄嬛凭借智慧和勇气，成功化解危机。雍正对皇后的行为产生怀疑，甄嬛在宫中的影响力逐渐增强。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛化解危机</span><span class="ev">雍正怀疑皇后</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>皇后陷害甄嬛升级</h3>
+  </div>
+  <p>甄嬛被封为答应后，皇后陷害升级，设计陷害甄嬛与侍卫有染，雍正下令彻查。甄嬛幸得苏培盛相救，沈眉庄为甄嬛求情，雍正更加宠爱甄嬛。皇后心生嫉妒，暗中陷害甄嬛，甄嬛巧妙化解危机，雍正对皇后产生怀疑。甄嬛在苏培盛的帮助下，稳固地位。沈眉庄病情好转，甄嬛与雍正的感情继续升温。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛与侍卫有染</span><span class="ev">雍正下令彻查</span><span class="ev">甄嬛得苏培盛相救</span><span class="ev">雍正宠爱甄嬛升温</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>甄嬛再受陷害</h3>
+  </div>
+  <p>甄嬛被封为答应后，皇后陷害升级，设计陷害甄嬛与侍卫有染，雍正下令彻查。甄嬛幸得苏培盛相救，沈眉庄为甄嬛求情，雍正更加宠爱甄嬛。皇后心生嫉妒，暗中陷害甄嬛，甄嬛巧妙化解。甄嬛在苏培盛的帮助下，稳固地位。沈眉庄病情好转，甄嬛与雍正的感情继续升温。皇后心生嫉妒，暗中陷害甄嬛，甄嬛巧</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛升级</span><span class="ev">雍正下令彻查</span><span class="ev">苏培盛相救</span><span class="ev">沈眉庄求情</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>甄嬛再遭陷害</h3>
+  </div>
+  <p>甄嬛因被贬为贵人，再次受到皇后和安陵容的陷害，皇后诬陷甄嬛与侍卫私通，雍正下令严查。甄嬛在苏培盛的帮助下，证明清白。沈眉庄为救甄嬛，自请侍卫之职。雍正皇帝下旨调查真相。皇后心生嫉妒，陷害甄嬛，甄嬛巧用计谋化解危机，雍正对皇后产生怀疑。沈眉庄为救甄嬛，自请侍卫之职，雍正皇帝下令严查真相。</p>
+  <div class="events"><span class="ev">甄嬛再遭陷害</span><span class="ev">皇后陷害甄嬛与侍卫私通</span><span class="ev">沈眉庄自请侍卫之职</span><span class="ev">雍正下令严查真相</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛在苏培盛和沈眉庄的帮助下，证明与侍卫私通之冤。雍正皇帝调查后，皇后和安陵容的阴谋败露。沈眉庄因自请侍卫之职，被皇后陷害，最终病倒。甄嬛为沈眉庄求情，雍正皇帝同意沈眉庄休息，皇后心生怨恨。</p>
+  <div class="events"><span class="ev">甄嬛证明清白</span><span class="ev">沈眉庄自请侍卫之职</span><span class="ev">皇后阴谋败露</span><span class="ev">沈眉庄病倒</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>甄嬛因被贬为贵人，再次受到皇后和安陵容的陷害，皇后诬陷甄嬛与侍卫私通，雍正下令严查。甄嬛在苏培盛的帮助下，证明清白。沈眉庄为救甄嬛，自请侍卫之职。雍正皇帝调查后，皇后和安陵容的阴谋败露。沈眉庄因自请侍卫之职，被皇后陷害，最终病倒。甄嬛为沈眉庄求情，雍正皇帝答应调查真相。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">雍正下令严查</span><span class="ev">甄嬛证明清白</span><span class="ev">沈眉庄自请侍卫</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>皇后陷害甄嬛失败，雍正皇帝调查真相，沈眉庄病倒，甄嬛求情雍正皇帝释放沈眉庄，雍正皇帝同意释放沈眉庄。皇后和安陵容阴谋败露，甄嬛与雍正感情升温，甄嬛再次成为贵人。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛失败</span><span class="ev">雍正皇帝调查真相</span><span class="ev">沈眉庄病倒</span><span class="ev">甄嬛求情释放沈眉庄</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>甄嬛求情</h3>
+  </div>
+  <p>甄嬛为沈眉庄求情，雍正皇帝同意释放沈眉庄。皇后和安陵容阴谋败露，甄嬛与雍正感情升温，甄嬛再次成为贵人。皇后设计陷害甄嬛，诬陷其与侍卫私通，苏培盛协助甄嬛证明清白。沈眉庄病倒，甄嬛自请侍卫之职，雍正皇帝调查真相，最终释放沈眉庄。</p>
+  <div class="events"><span class="ev">甄嬛求情释放沈眉庄</span><span class="ev">皇后陷害甄嬛失败</span><span class="ev">苏培盛协助甄嬛证明清白</span><span class="ev">沈眉庄病倒，自请侍卫之职</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>皇后陷害甄嬛失败，雍正皇帝调查真相，沈眉庄病倒，甄嬛求情雍正皇帝释放沈眉庄，雍正皇帝同意释放沈眉庄。皇后和安陵容阴谋败露，甄嬛与雍正感情升温，甄嬛再次成为贵人。皇后设计陷害甄嬛，诬陷其与侍卫私通，苏培盛协助甄嬛证明清白。沈眉庄为救甄嬛，自请侍卫之职，雍正皇帝同意。皇后与安陵容阴谋败露，甄嬛地位稳固。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛失败</span><span class="ev">雍正皇帝调查真相</span><span class="ev">沈眉庄病倒求情释放</span><span class="ev">皇后阴谋败露，甄嬛地位稳固</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>甄嬛再次求情</h3>
+  </div>
+  <p>甄嬛为沈眉庄病情再次求情，雍正皇帝同意治疗。皇后心生嫉妒，设计陷害甄嬛，诬陷其与侍卫私通。苏培盛协助甄嬛证明清白，皇后阴谋败露。甄嬛与雍正感情升温，甄嬛再次成为贵人。</p>
+  <div class="events"><span class="ev">甄嬛求情雍正治疗沈眉庄</span><span class="ev">皇后陷害甄嬛诬陷私通</span><span class="ev">苏培盛协助甄嬛证明清白</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>皇后陷害甄嬛失败</h3>
+  </div>
+  <p>甄嬛产子后，皇后对甄嬛心生嫉妒，与安陵容密谋陷害甄嬛，但雍正皇帝的怀疑使计划失败。甄嬛因产子身体虚弱，但依然坚强应对。沈眉庄病情恶化，甄嬛悲痛不已，但仍关心沈眉庄。曹贵人因失宠心生嫉妒，陷害沈眉庄病情加重，但未能得逞。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">雍正怀疑计划失败</span><span class="ev">沈眉庄病情恶化</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>甄嬛得宠</h3>
+  </div>
+  <p>甄嬛因才情出众，被雍正帝赏识，封为答应。皇后心生嫉妒，暗中设计陷害甄嬛。甄嬛机智应对，雍正帝对甄嬛更加宠爱。苏培盛暗中保护甄嬛，揭露皇后陷害。</p>
+  <div class="events"><span class="ev">甄嬛封为答应</span><span class="ev">皇后设计陷害</span><span class="ev">甄嬛机智应对</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>皇后陷害甄嬛失败</h3>
+  </div>
+  <p>甄嬛产子后，皇后与安陵容密谋陷害甄嬛，计划被雍正皇帝的怀疑打破。甄嬛坚强应对产子后的虚弱，同时关心沈眉庄的病情。皇后陷害失败，苏培盛揭露阴谋。甄嬛因才情被封为答应，皇后心生嫉妒，暗中设计陷害。甄嬛机智应对，雍正帝更加宠爱她。沈眉庄病情恶化，甄嬛悲痛不已，但依然坚强面对。苏培盛暗中保护甄嬛，揭露皇后陷害。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛失败</span><span class="ev">甄嬛坚强应对产子虚弱</span><span class="ev">沈眉庄病情恶化</span><span class="ev">苏培盛揭露皇后阴谋</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>皇后再施计</h3>
+  </div>
+  <p>皇后见陷害甄嬛不成，心生一计，指使安陵容在甄嬛的汤药中下毒，甄嬛中毒后昏迷不醒。雍正帝得知后，怒斥皇后，下令严查此事。甄嬛被紧急送医，幸得苏培盛及时救治，才得以转危为安。沈眉庄得知甄嬛中毒，悲痛欲绝，却因自己身体虚弱无法前往探望。皇后见阴谋再次失败，心生恐慌，暗中派人监视甄嬛。</p>
+  <div class="events"><span class="ev">皇后指使安陵容下毒</span><span class="ev">甄嬛中毒昏迷</span><span class="ev">雍正帝下令严查</span><span class="ev">苏培盛救治甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>皇后陷害升级</h3>
+  </div>
+  <p>皇后陷害甄嬛，设计让甄嬛误穿礼服，雍正帝误以为甄嬛失德。甄嬛巧妙化解，皇后计谋落空。沈眉庄病情恶化，甄嬛悲痛，但坚持照顾。皇后心生恶计，暗中指使安陵容陷害沈眉庄。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛巧妙化解危机</span><span class="ev">沈眉庄病情恶化</span><span class="ev">皇后指使安陵容陷害沈眉庄</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>甄嬛揭露真相</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害，雍正帝震怒，皇后失宠。沈眉庄病情恶化，甄嬛悲痛，但仍坚持照顾。苏培盛协助甄嬛，揭露皇后阴谋。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后陷害</span><span class="ev">皇后失宠</span><span class="ev">沈眉庄病情恶化</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>皇后阴谋败露</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害，雍正责罚皇后，甄嬛地位稳固。沈眉庄病情恶化，甄嬛悲痛，坚持照顾。皇后指使安陵容陷害沈眉庄，计谋失败。甄嬛因受宠被安陵容陷害，被贬为答应，苏培盛暗中保护，揭露皇后陷害。沈眉庄病情恶化，甄嬛深感悲痛。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后陷害</span><span class="ev">雍正责罚皇后</span><span class="ev">沈眉庄病情恶化</span><span class="ev">皇后陷害沈眉庄失败</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>甄嬛被贬为答应</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害，雍正帝震怒，皇后失宠。沈眉庄病情恶化，甄嬛悲痛，坚持照顾。皇后指使安陵容陷害沈眉庄，计谋失败。甄嬛因受宠被安陵容陷害，被贬为答应，苏培盛协助甄嬛，揭露皇后阴谋。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后陷害</span><span class="ev">皇后失宠</span><span class="ev">沈眉庄病情恶化</span><span class="ev">甄嬛被贬为答应</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>皇后失宠</h3>
+  </div>
+  <p>皇后因陷害甄嬛失败，雍正帝责罚皇后，甄嬛地位稳固。沈眉庄病情恶化，甄嬛悉心照料。皇后指使安陵容再次陷害沈眉庄，用毒药害其流产。甄嬛发现真相，怒斥皇后。雍正帝得知后，责罚安陵容。沈眉庄病情加重，甄嬛悉心照料。皇后失宠，后宫势力动摇。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛失败</span><span class="ev">沈眉庄被毒害流产</span><span class="ev">雍正帝责罚安陵容</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>甄嬛揭露陷害</h3>
+  </div>
+  <p>甄嬛发现皇后陷害沈眉庄的真相，怒斥皇后。雍正帝得知后，责罚安陵容。沈眉庄病情恶化，甄嬛悉心照料。皇后指使安陵容再次陷害沈眉庄，用毒药害其流产。甄嬛发现真相，怒斥皇后。雍正帝得知真相后，责罚皇后。</p>
+  <div class="events"><span class="ev">甄嬛揭露陷害真相</span><span class="ev">雍正责罚安陵容</span><span class="ev">沈眉庄病情恶化</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>皇后陷害沈眉庄</h3>
+  </div>
+  <p>皇后指使安陵容再次陷害沈眉庄，用毒药害其流产。甄嬛发现真相，怒斥皇后。雍正帝得知后，责罚安陵容。沈眉庄病情恶化，甄嬛悉心照料。苏培盛协助甄嬛揭露陷害，皇后被雍正帝责罚。</p>
+  <div class="events"><span class="ev">皇后陷害沈眉庄</span><span class="ev">雍正责罚安陵容</span><span class="ev">沈眉庄病情恶化</span></div>
+</section>
+
+<section class="seg" id="seg31">
+  <div class="head">
+    <span class="no">第 31 段</span>
+    <span class="tm">第16集·上</span>
+    <h3>皇后失宠再施计</h3>
+  </div>
+  <p>皇后因陷害甄嬛失败，雍正帝责罚皇后，甄嬛地位稳固。沈眉庄病情恶化，甄嬛悉心照料。皇后指使安陵容再次陷害沈眉庄，用毒药害其流产。甄嬛揭露真相，怒斥皇后。雍正帝责罚安陵容。沈眉庄病情恶化，甄嬛悉心照料。皇后地位动摇，心生恐慌。</p>
+  <div class="events"><span class="ev">皇后再次陷害沈眉庄</span><span class="ev">甄嬛揭露陷害真相</span><span class="ev">雍正帝责罚安陵容</span></div>
+</section>
+
+<section class="seg" id="seg32">
+  <div class="head">
+    <span class="no">第 32 段</span>
+    <span class="tm">第16集·下</span>
+    <h3>皇后再施毒计</h3>
+  </div>
+  <p>皇后指使安陵容用毒药陷害沈眉庄，甄嬛揭露真相，雍正帝责罚安陵容。沈眉庄病情恶化，甄嬛悉心照料。皇后地位动摇，心生恐慌。皇后心生一计，企图陷害甄嬛，但被甄嬛识破。雍正帝对皇后失望，甄嬛地位更加稳固。</p>
+  <div class="events"><span class="ev">皇后陷害沈眉庄</span><span class="ev">甄嬛揭露真相</span><span class="ev">雍正帝责罚安陵容</span></div>
+</section>
+
+<section class="seg" id="seg33">
+  <div class="head">
+    <span class="no">第 33 段</span>
+    <span class="tm">第17集·上</span>
+    <h3>皇后策划反击</h3>
+  </div>
+  <p>皇后为稳固地位，指使安陵容设计陷害甄嬛，欲让其失宠于雍正。甄嬛察觉异常，暗中调查。同时，雍正帝察觉皇后的异常举动，开始怀疑。曹贵人趁机进言，建议雍正帝加强对后宫的监控。沈眉庄病情好转，甄嬛与沈眉庄共同商议对策。</p>
+  <div class="events"><span class="ev">皇后指使安陵容陷害甄嬛</span><span class="ev">雍正帝开始怀疑皇后</span><span class="ev">曹贵人进言加强后宫监控</span><span class="ev">甄嬛与沈眉庄商议对策</span></div>
+</section>
+
+<section class="seg" id="seg34">
+  <div class="head">
+    <span class="no">第 34 段</span>
+    <span class="tm">第17集·下</span>
+    <h3>皇后再施毒计</h3>
+  </div>
+  <p>皇后为稳固地位，指使安陵容用毒药陷害甄嬛，甄嬛察觉异常，暗中调查。雍正帝察觉皇后的异常举动，开始怀疑。曹贵人趁机进言，建议雍正帝加强对后宫的监管。皇后心生一计，企图陷害甄嬛，但被甄嬛识破。皇后策划反击，指使安陵容设计陷害甄嬛，欲让其失宠于雍正。甄嬛察觉异常，暗中调查。雍正帝察觉皇后的异常举动，开始怀疑。曹贵人趁机进言，建议雍正帝加强对后宫的监管。皇后心生一计，企图陷害甄嬛，但被甄嬛识破。</p>
+  <div class="events"><span class="ev">皇后指使安陵容陷害甄嬛</span><span class="ev">甄嬛察觉异常，暗中调查</span><span class="ev">雍正帝开始怀疑皇后</span><span class="ev">曹贵人建议加强监管</span></div>
+</section>
+
+<section class="seg" id="seg35">
+  <div class="head">
+    <span class="no">第 35 段</span>
+    <span class="tm">第18集·上</span>
+    <h3>皇后政变</h3>
+  </div>
+  <p>皇后发动政变，甄嬛险些丧命。皇后利用安陵容和曹贵人，设计陷害甄嬛，使其失宠。甄嬛在苏培盛的提醒下，及时躲避，但仍然受到惊吓。雍正帝对皇后的行为产生怀疑，开始调查真相。</p>
+  <div class="events"><span class="ev">皇后发动政变</span><span class="ev">甄嬛险些丧命</span><span class="ev">雍正帝怀疑皇后</span></div>
+</section>
+
+<section class="seg" id="seg36">
+  <div class="head">
+    <span class="no">第 36 段</span>
+    <span class="tm">第18集·下</span>
+    <h3>皇后阴谋败露</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害自己的阴谋，雍正帝震怒，下令彻查。皇后试图逃脱，但被侍卫捕获。甄嬛因苏培盛的掩护逃离皇宫，途中遭遇刺客，果郡王及时出现相救。甄嬛返回宫中，雍正帝对皇后之恶行震怒，下令严惩。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后阴谋</span><span class="ev">皇后被侍卫捕获</span><span class="ev">甄嬛逃离皇宫遇刺</span><span class="ev">果郡王相救</span></div>
+</section>
+
+<section class="seg" id="seg37">
+  <div class="head">
+    <span class="no">第 37 段</span>
+    <span class="tm">第19集·上</span>
+    <h3>甄嬛揭露真相</h3>
+  </div>
+  <p>甄嬛在苏培盛的掩护下逃离皇宫，途中遭遇刺客，果郡王及时出现相救。甄嬛返回宫中，揭露皇后陷害自己的阴谋，雍正帝震怒，下令彻查。皇后试图逃脱，但被侍卫捕获。甄嬛因苏培盛的掩护逃离皇宫，途中遭遇刺客，果郡王及时出现相救。甄嬛返回宫中，雍正帝下令彻查。皇后试图逃脱，但被侍卫捕获。</p>
+  <div class="events"><span class="ev">甄嬛逃离皇宫</span><span class="ev">遭遇刺客</span><span class="ev">果郡王相救</span><span class="ev">揭露皇后阴谋</span></div>
+</section>
+
+<section class="seg" id="seg38">
+  <div class="head">
+    <span class="no">第 38 段</span>
+    <span class="tm">第19集·下</span>
+    <h3>揭露真相</h3>
+  </div>
+  <p>甄嬛在苏培盛的帮助下，搜集证据揭露安陵容陷害沈眉庄的真相，雍正帝震怒，下令严惩安陵容。同时，甄嬛意识到自己必须加强自身实力，以防皇后再次发动政变。沈眉庄在甄嬛的庇护下逐渐康复，两人关系更加深厚。果郡王对甄嬛的关心也日益明显，甄嬛在情感与权力之间陷入纠结。</p>
+  <div class="events"><span class="ev">甄嬛揭露安陵容陷害沈眉庄</span><span class="ev">雍正下令严惩安陵容</span><span class="ev">甄嬛加强自身实力</span><span class="ev">沈眉庄康复，与甄嬛关系加深</span></div>
+</section>
+
+<section class="seg" id="seg39">
+  <div class="head">
+    <span class="no">第 39 段</span>
+    <span class="tm">第20集·上</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害自己的阴谋，雍正震怒下令彻查。皇后试图逃脱但被侍卫捕获。甄嬛逃离皇宫途中遇刺，果郡王相救。甄嬛返回宫中揭露真相，雍正下令严惩安陵容。甄嬛加强自身实力以防皇后再次政变。沈眉庄在甄嬛帮助下揭露安陵容陷害。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后陷害</span><span class="ev">皇后被侍卫捕获</span><span class="ev">甄嬛逃离皇宫遇刺</span><span class="ev">果郡王相救</span></div>
+</section>
+
+<section class="seg" id="seg40">
+  <div class="head">
+    <span class="no">第 40 段</span>
+    <span class="tm">第20集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害，雍正震怒，下令彻查。皇后逃脱失败被捕获。甄嬛逃离皇宫途中遇刺，果郡王相救。甄嬛返回宫中揭露真相，雍正下令严惩安陵容。甄嬛加强自身实力，防皇后再起。沈眉庄恢复健康，甄嬛与其和解。皇后被废，甄嬛地位稳固。</p>
+  <div class="events"><span class="ev">甄嬛揭露真相</span><span class="ev">皇后被捕获</span><span class="ev">甄嬛遇刺获救</span><span class="ev">雍正下令严惩</span></div>
+</section>
+
+<section class="seg" id="seg41">
+  <div class="head">
+    <span class="no">第 41 段</span>
+    <span class="tm">第21集·上</span>
+    <h3>甄嬛揭露真相</h3>
+  </div>
+  <p>甄嬛发现安陵容陷害沈眉庄，揭露真相。沈眉庄病重，甄嬛和雍正共同照顾，雍正对甄嬛更加宠爱。皇后得知陷害失败，心生嫉妒，暗中布局对付甄嬛。</p>
+  <div class="events"><span class="ev">甄嬛揭露安陵容陷害沈眉庄</span><span class="ev">沈眉庄病重，甄嬛和雍正共同照顾</span><span class="ev">皇后心生嫉妒，暗中布局</span></div>
+</section>
+
+<section class="seg" id="seg42">
+  <div class="head">
+    <span class="no">第 42 段</span>
+    <span class="tm">第21集·下</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>皇后得知陷害失败，心生嫉妒，暗中布局对付甄嬛。她利用曹贵人，陷害甄嬛与沈眉庄关系恶化，雍正帝对甄嬛产生疑虑。甄嬛察觉到皇后阴谋，决定采取措施保护自己。同时，果郡王对甄嬛的关心让皇后更加嫉妒，她开始策划陷害果郡王。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛与沈眉庄</span><span class="ev">雍正帝对甄嬛产生疑虑</span><span class="ev">甄嬛采取措施保护自己</span></div>
+</section>
+
+<section class="seg" id="seg43">
+  <div class="head">
+    <span class="no">第 43 段</span>
+    <span class="tm">第22集·上</span>
+    <h3>甄嬛揭露安陵容陷害</h3>
+  </div>
+  <p>甄嬛揭露安陵容陷害沈眉庄的真相，雍正震怒下令严惩安陵容。皇后心生嫉妒，暗中布局对付甄嬛。甄嬛察觉阴谋，决定采取措施保护自己。沈眉庄病重，甄嬛与雍正共同照顾，雍正对甄嬛更加宠爱。</p>
+  <div class="events"><span class="ev">甄嬛揭露陷害</span><span class="ev">雍正震怒严惩安陵容</span><span class="ev">皇后暗中布局</span><span class="ev">甄嬛采取措施保护自己</span></div>
+</section>
+
+<section class="seg" id="seg44">
+  <div class="head">
+    <span class="no">第 44 段</span>
+    <span class="tm">第22集·下</span>
+    <h3>皇后布局反击</h3>
+  </div>
+  <p>皇后得知陷害甄嬛失败，心生嫉妒，暗中布局反击。她联合曹贵人陷害甄嬛，雍正帝对甄嬛产生疑虑。甄嬛察觉阴谋，决定采取措施保护自己。沈眉庄病情加重，甄嬛与雍正共同照顾，雍正对甄嬛更加宠爱。</p>
+  <div class="events"><span class="ev">皇后联合曹贵人陷害甄嬛</span><span class="ev">雍正对甄嬛产生疑虑</span><span class="ev">甄嬛采取措施保护自己</span></div>
+</section>
+
+<section class="seg" id="seg45">
+  <div class="head">
+    <span class="no">第 45 段</span>
+    <span class="tm">第23集·上</span>
+    <h3>皇后陷害升级</h3>
+  </div>
+  <p>皇后得知陷害甄嬛失败，心生嫉妒，暗中布局反击。她联合曹贵人陷害甄嬛，雍正帝对甄嬛产生疑虑。甄嬛察觉阴谋，决定采取措施保护自己。皇后派人在甄嬛的食物中下毒，甄嬛幸免于难，但沈眉庄中毒病重。雍正帝察觉皇后的阴谋，下令彻查。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛升级</span><span class="ev">雍正帝对甄嬛产生疑虑</span><span class="ev">甄嬛幸免于难沈眉庄中毒</span></div>
+</section>
+
+<section class="seg" id="seg46">
+  <div class="head">
+    <span class="no">第 46 段</span>
+    <span class="tm">第23集·下</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>皇后联合曹贵人再次陷害甄嬛，雍正帝对甄嬛产生疑虑。甄嬛在沈眉庄病重之际，发现皇后在食物中下毒，幸免于难。甄嬛决定反击，揭露皇后罪行，雍正帝震怒，下令严惩皇后。沈眉庄病情恶化，甄嬛与雍正共同照顾，雍正帝对甄嬛的关心加深。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">雍正帝产生疑虑</span><span class="ev">甄嬛揭露皇后罪行</span><span class="ev">雍正帝震怒下令严惩皇后</span></div>
+</section>
+
+<section class="seg" id="seg47">
+  <div class="head">
+    <span class="no">第 47 段</span>
+    <span class="tm">第24集·上</span>
+    <h3>皇后阴谋败露</h3>
+  </div>
+  <p>甄嬛在沈眉庄病重之际，发现皇后在食物中下毒，幸免于难。甄嬛决定反击，揭露皇后罪行，雍正帝震怒，下令严惩皇后。沈眉庄病情恶化，甄嬛与雍正共同照顾。皇后阴谋败露，曹贵人被处死，皇后被废。甄嬛巩固地位，后宫局势稳定。</p>
+  <div class="events"><span class="ev">甄嬛发现食物中毒</span><span class="ev">皇后阴谋败露</span><span class="ev">雍正震怒严惩皇后</span></div>
+</section>
+
+<section class="seg" id="seg48">
+  <div class="head">
+    <span class="no">第 48 段</span>
+    <span class="tm">第24集·下</span>
+    <h3>皇后被废</h3>
+  </div>
+  <p>甄嬛揭露皇后罪行，雍正震怒，下令严惩皇后。皇后阴谋败露，曹贵人自尽。沈眉庄病情恶化，甄嬛与雍正共同照顾。皇后被废，后宫局势动荡。果郡王为救甄嬛，与皇后发生冲突。</p>
+  <div class="events"><span class="ev">皇后罪行被揭露</span><span class="ev">曹贵人自尽</span><span class="ev">沈眉庄病情恶化</span><span class="ev">皇后被废</span></div>
+</section>
+
+<section class="seg" id="seg49">
+  <div class="head">
+    <span class="no">第 49 段</span>
+    <span class="tm">第25集·上</span>
+    <h3>皇后复辟阴谋</h3>
+  </div>
+  <p>皇后被废后，暗中策划复辟，联合安陵容设计陷害甄嬛。甄嬛察觉皇后阴谋，与沈眉庄商议对策。沈眉庄病重，甄嬛照顾无微不至。皇后派安陵容送毒药，甄嬛识破并反击，揭露皇后罪行。雍正帝震怒，下令彻查。</p>
+  <div class="events"><span class="ev">皇后策划复辟</span><span class="ev">甄嬛识破阴谋</span><span class="ev">沈眉庄病重</span><span class="ev">皇后派安陵容送毒药</span></div>
+</section>
+
+<section class="seg" id="seg50">
+  <div class="head">
+    <span class="no">第 50 段</span>
+    <span class="tm">第25集·下</span>
+    <h3>皇后阴谋败露</h3>
+  </div>
+  <p>甄嬛揭露皇后罪行，雍正震怒，下令严惩皇后。皇后阴谋败露，曹贵人自尽。沈眉庄病情恶化，甄嬛与雍正共同照顾。皇后被废，后宫局势动荡。果郡王为救甄嬛，与皇后发生冲突。甄嬛察觉皇后阴谋，与沈眉庄商议对策。沈眉庄病重，甄嬛照顾无微不至。皇后派安陵容送毒药，甄嬛识破并反击，揭露皇后阴谋。雍正下令查办，皇后势力削弱。甄嬛巩固地位，后宫局势稳定。</p>
+  <div class="events"><span class="ev">皇后罪行被揭露</span><span class="ev">雍正震怒下令严惩</span><span class="ev">皇后势力削弱</span></div>
+</section>
+
+<section class="seg" id="seg51">
+  <div class="head">
+    <span class="no">第 51 段</span>
+    <span class="tm">第26集·上</span>
+    <h3>皇后复辟失败</h3>
+  </div>
+  <p>甄嬛与沈眉庄商议对策，皇后派安陵容送毒药，甄嬛识破并反击，揭露皇后罪行。雍正震怒，下令严惩皇后。沈眉庄病情恶化，甄嬛与雍正共同照顾。果郡王为救甄嬛，与皇后发生冲突。</p>
+  <div class="events"><span class="ev">甄嬛识破毒药</span><span class="ev">皇后阴谋败露</span><span class="ev">沈眉庄病情恶化</span></div>
+</section>
+
+<section class="seg" id="seg52">
+  <div class="head">
+    <span class="no">第 52 段</span>
+    <span class="tm">第26集·下</span>
+    <h3>皇后丧命，后宫安宁</h3>
+  </div>
+  <p>甄嬛揭露皇后罪行，雍正震怒，下令严惩皇后。皇后被废，后宫局势动荡。果郡王为救甄嬛，与皇后发生冲突。皇后丧命，后宫安宁。甄嬛与雍正共同照顾病重的沈眉庄。曹贵人自尽，后宫势力重组。</p>
+  <div class="events"><span class="ev">皇后被废</span><span class="ev">果郡王冲突</span><span class="ev">皇后丧命</span><span class="ev">后宫势力重组</span></div>
+</section>
+
+<section class="seg" id="seg53">
+  <div class="head">
+    <span class="no">第 53 段</span>
+    <span class="tm">第27集·上</span>
+    <h3>皇后再施计谋</h3>
+  </div>
+  <p>皇后为夺回宠爱，再次设计陷害甄嬛，指使安陵容向甄嬛下药，甄嬛幸得苏培盛相救；同时，皇后利用沈眉庄的病假，安排其侍女假扮，企图陷害沈眉庄。雍正帝察觉皇后阴谋，下令彻查。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛被救</span><span class="ev">皇后陷害沈眉庄</span><span class="ev">雍正帝下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg54">
+  <div class="head">
+    <span class="no">第 54 段</span>
+    <span class="tm">第27集·下</span>
+    <h3>皇后再施毒计</h3>
+  </div>
+  <p>皇后指使安陵容向甄嬛下药，甄嬛幸得苏培盛相救；皇后利用沈眉庄病假，安排侍女假扮陷害，雍正帝察觉阴谋，下令彻查；安陵容因嫉妒心愈发强烈，陷害沈眉庄被罚。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛救甄嬛</span><span class="ev">雍正帝下令彻查</span><span class="ev">安陵容陷害沈眉庄被罚</span></div>
+</section>
+
+<section class="seg" id="seg55">
+  <div class="head">
+    <span class="no">第 55 段</span>
+    <span class="tm">第28集·上</span>
+    <h3>皇后再施毒计</h3>
+  </div>
+  <p>皇后指使安陵容向甄嬛下药，甄嬛幸得苏培盛相救；皇后利用沈眉庄病假，安排侍女假扮陷害，雍正帝察觉阴谋，下令彻查；安陵容因嫉妒心愈发强烈，陷害沈眉庄被罚。甄嬛地位更加稳固，皇后宠爱受损。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛救甄嬛</span><span class="ev">雍正帝下令彻查</span><span class="ev">安陵容陷害沈眉庄被罚</span></div>
+</section>
+
+<section class="seg" id="seg56">
+  <div class="head">
+    <span class="no">第 56 段</span>
+    <span class="tm">第28集·下</span>
+    <h3>皇后败露</h3>
+  </div>
+  <p>皇后陷害甄嬛和沈眉庄的阴谋被雍正帝识破，下令彻查。皇后慌乱中指使安陵容投毒，甄嬛再次被救。安陵容因嫉妒心强，陷害沈眉庄被罚。皇后最终败露，雍正帝下令废黜皇后，甄嬛地位更加稳固。</p>
+  <div class="events"><span class="ev">皇后阴谋败露</span><span class="ev">雍正帝下令彻查</span><span class="ev">安陵容投毒未遂</span></div>
+</section>
+
+<section class="seg" id="seg57">
+  <div class="head">
+    <span class="no">第 57 段</span>
+    <span class="tm">第29集·上</span>
+    <h3>皇后被废之谜</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害沈眉庄的真相，雍正帝下令彻查，皇后阴谋败露。安陵容因嫉妒心作祟，陷害沈眉庄被罚。皇后失去宠爱，最终被废。甄嬛地位更加稳固。苏培盛暗中协助甄嬛，揭露皇后真面目。皇后被迫自尽，宫廷格局发生变化。甄嬛稳固后宫地位，开始布局未来。</p>
+  <div class="events"><span class="ev">皇后陷害沈眉庄</span><span class="ev">雍正帝下令彻查</span><span class="ev">皇后阴谋败露</span><span class="ev">皇后被迫自尽</span></div>
+</section>
+
+<section class="seg" id="seg58">
+  <div class="head">
+    <span class="no">第 58 段</span>
+    <span class="tm">第29集·下</span>
+    <h3>皇后被废真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害沈眉庄的真相，雍正帝下令彻查，皇后阴谋败露。安陵容因嫉妒心作祟，陷害沈眉庄被罚。皇后失去宠爱，最终被废。甄嬛地位更加稳固。苏培盛暗中协助甄嬛，揭露皇后罪行。雍正帝对甄嬛更加信任。</p>
+  <div class="events"><span class="ev">皇后阴谋败露</span><span class="ev">安陵容被罚</span><span class="ev">皇后被废</span><span class="ev">甄嬛地位稳固</span></div>
+</section>
+
+<section class="seg" id="seg59">
+  <div class="head">
+    <span class="no">第 59 段</span>
+    <span class="tm">第30集·上</span>
+    <h3>甄嬛晋升答应</h3>
+  </div>
+  <p>甄嬛因皇后被废，地位提升，被封为答应。她开始在后宫中崭露头角，引起其他妃嫔的嫉妒。甄嬛在宫中巧妙应对，避免引起雍正的注意。安陵容因嫉妒甄嬛，再次设计陷害，但被甄嬛识破。沈眉庄因甄嬛的提拔，地位也有所提升。</p>
+  <div class="events"><span class="ev">甄嬛晋升答应</span><span class="ev">安陵容再次陷害</span><span class="ev">沈眉庄地位提升</span></div>
+</section>
+
+<section class="seg" id="seg60">
+  <div class="head">
+    <span class="no">第 60 段</span>
+    <span class="tm">第30集·下</span>
+    <h3>皇后被废之后</h3>
+  </div>
+  <p>甄嬛成为太后，雍正帝正式册封甄嬛为皇太后，后宫大权在握。甄嬛与果郡王、沈眉庄的情感纠葛愈发复杂。沈眉庄因身体抱恙，甄嬛亲自照顾，两人关系更加深厚。果郡王因爱生恨，与甄嬛产生隔阂。雍正帝察觉甄嬛与果郡王关系异样，心生疑虑。安陵容趁机陷害甄嬛，果郡王为保护甄嬛，与安陵容对峙。皇后被废后，后宫势力重新洗牌，甄嬛稳固地位。</p>
+  <div class="events"><span class="ev">甄嬛被封为皇太后</span><span class="ev">雍正帝疑虑甄嬛与果郡王关系</span><span class="ev">安陵容陷害甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg61">
+  <div class="head">
+    <span class="no">第 61 段</span>
+    <span class="tm">第31集·上</span>
+    <h3>皇后的绝望与甄嬛的权势巩固</h3>
+  </div>
+  <p>皇后被废后，陷入绝望，试图通过安陵容东山再起。甄嬛成为太后，巩固权力，雍正帝更加宠爱甄嬛。苏培盛揭露皇后阴谋，皇后失去宠爱。甄嬛与沈眉庄关系加深，果郡王对甄嬛的宠爱引发后宫动荡。</p>
+  <div class="events"><span class="ev">皇后试图东山再起</span><span class="ev">甄嬛巩固太后之位</span><span class="ev">苏培盛揭露皇后阴谋</span></div>
+</section>
+
+<section class="seg" id="seg62">
+  <div class="head">
+    <span class="no">第 62 段</span>
+    <span class="tm">第31集·下</span>
+    <h3>太后之威</h3>
+  </div>
+  <p>甄嬛成为太后后，后宫局势稳定。沈眉庄病情好转，甄嬛亲自照料，两人关系更加深厚。果郡王对甄嬛的宠爱加深，但雍正帝对甄嬛的猜疑也日益加重。苏培盛提醒甄嬛注意皇帝的态度，甄嬛意识到权力斗争的残酷。</p>
+  <div class="events"><span class="ev">甄嬛巩固太后地位</span><span class="ev">沈眉庄病情好转</span><span class="ev">果郡王对甄嬛宠爱加深</span><span class="ev">雍正帝对甄嬛猜疑加深</span></div>
+</section>
+
+<section class="seg" id="seg63">
+  <div class="head">
+    <span class="no">第 63 段</span>
+    <span class="tm">第32集·上</span>
+    <h3>太后之宠</h3>
+  </div>
+  <p>甄嬛被封为太后，雍正帝对她宠爱有加。沈眉庄病情好转，甄嬛亲自照料，两人关系更加深厚。果郡王对甄嬛的宠爱加深，但雍正帝对甄嬛的猜疑也日益加重。苏培盛提醒甄嬛注意皇帝的态度。安陵容因嫉妒甄嬛，暗中策划陷害。</p>
+  <div class="events"><span class="ev">甄嬛被封为太后</span><span class="ev">雍正帝宠爱甄嬛</span><span class="ev">沈眉庄病情好转</span><span class="ev">果郡王加深宠爱</span></div>
+</section>
+
+<section class="seg" id="seg64">
+  <div class="head">
+    <span class="no">第 64 段</span>
+    <span class="tm">第32集·下</span>
+    <h3>太后之威显威严</h3>
+  </div>
+  <p>甄嬛被封为太后，巩固权力，后宫局势稳定。沈眉庄病情好转，甄嬛亲自照料，关系加深。果郡王宠爱甄嬛，雍正帝猜疑加重。苏培盛提醒甄嬛注意皇帝的态度。皇后陷入绝望，试图东山再起。安陵容密谋陷害甄嬛，但被甄嬛识破。甄嬛与沈眉庄共商对策，稳固地位。</p>
+  <div class="events"><span class="ev">甄嬛巩固太后之位</span><span class="ev">沈眉庄病情好转</span><span class="ev">果郡王宠爱甄嬛</span><span class="ev">雍正帝猜疑加重</span></div>
+</section>
+
+<section class="seg" id="seg65">
+  <div class="head">
+    <span class="no">第 65 段</span>
+    <span class="tm">第33集·上</span>
+    <h3>皇帝猜疑深</h3>
+  </div>
+  <p>雍正帝因甄嬛宠爱果郡王，心生疑虑，暗中派人调查果郡王；甄嬛察觉皇帝态度，向沈眉庄请教应对之策，两人商议对策。皇后得知雍正帝对甄嬛的猜疑，心生恐慌，决定采取行动。苏培盛提醒甄嬛注意皇帝的疑心，甄嬛表示会小心应对。</p>
+  <div class="events"><span class="ev">雍正帝调查果郡王</span><span class="ev">甄嬛与沈眉庄商议对策</span><span class="ev">皇后心生恐慌</span></div>
+</section>
+
+<section class="seg" id="seg66">
+  <div class="head">
+    <span class="no">第 66 段</span>
+    <span class="tm">第33集·下</span>
+    <h3>皇帝试探甄嬛</h3>
+  </div>
+  <p>雍正帝试探甄嬛是否真心，以探亲为由，要求甄嬛陪同前往。甄嬛为了证明清白，毅然答应。途中，皇帝对甄嬛的忠诚进行考验，甄嬛机智应对，成功化解危机。皇后得知此事后，心生嫉妒，暗中策划陷害甄嬛。沈眉庄得知甄嬛即将前往，特地准备了礼物相送，表达对她的支持。</p>
+  <div class="events"><span class="ev">雍正试探甄嬛忠诚</span><span class="ev">甄嬛陪同皇帝探亲</span><span class="ev">皇后嫉妒陷害甄嬛</span><span class="ev">沈眉庄支持甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg67">
+  <div class="head">
+    <span class="no">第 67 段</span>
+    <span class="tm">第34集·上</span>
+    <h3>皇帝试探</h3>
+  </div>
+  <p>雍正帝试探甄嬛是否真心，以探亲为由，要求甄嬛陪同前往。甄嬛为了证明清白，毅然答应。途中，皇帝对甄嬛的忠诚进行考验，甄嬛机智应对，成功化解危机。皇后得知此事后，心生恐慌，决定采取行动。苏培盛提醒甄嬛注意皇帝的态度，甄嬛表示会谨慎行事。沈眉庄病情好转，甄嬛亲自照料，两人关系更加深厚。果郡王对甄嬛的关心让雍正帝更加猜疑，皇帝决定亲自调查果郡王的真实情况。</p>
+  <div class="events"><span class="ev">皇帝试探甄嬛忠诚</span><span class="ev">皇后得知皇帝猜疑恐慌</span><span class="ev">苏培盛提醒甄嬛谨慎行事</span></div>
+</section>
+
+<section class="seg" id="seg68">
+  <div class="head">
+    <span class="no">第 68 段</span>
+    <span class="tm">第34集·下</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>皇后得知皇帝对甄嬛的猜疑，心生恐慌，决定采取行动。她暗中指使手下陷害甄嬛，甄嬛被陷害中毒，幸得苏培盛相救。皇帝得知真相，怒斥皇后，皇后心生怨恨，更加坚定陷害甄嬛的决心。甄嬛在苏培盛的照顾下逐渐康复，但她对皇帝的信任开始动摇。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛中毒得救</span><span class="ev">皇帝怒斥皇后</span></div>
+</section>
+
+<section class="seg" id="seg69">
+  <div class="head">
+    <span class="no">第 69 段</span>
+    <span class="tm">第35集·上</span>
+    <h3>皇后谋反败露</h3>
+  </div>
+  <p>皇后因谋反事败，被雍正帝下令废黜，甄嬛在太后帮助下揭露皇后罪行，雍正震怒，下令废后。甄嬛被封为皇贵妃，安陵容被囚禁。皇后自杀，后宫局势稳定。雍正帝对甄嬛的忠诚和智慧表示赞赏，两人的关系更加亲密。</p>
+  <div class="events"><span class="ev">皇后谋反事败</span><span class="ev">雍正帝下令废后</span><span class="ev">甄嬛被封为皇贵妃</span></div>
+</section>
+
+<section class="seg" id="seg70">
+  <div class="head">
+    <span class="no">第 70 段</span>
+    <span class="tm">第35集·下</span>
+    <h3>皇后谋反败露</h3>
+  </div>
+  <p>皇后谋反失败，被雍正帝下令废黜。甄嬛揭露皇后罪行，雍正震怒，下令废后。甄嬛被封为皇贵妃，安陵容被囚禁。皇后自杀，后宫局势稳定。雍正帝对甄嬛的忠诚和信任加深，两人关系更加紧密。太后暗中观察，对甄嬛的未来充满期待。</p>
+  <div class="events"><span class="ev">皇后谋反失败</span><span class="ev">雍正帝下令废后</span><span class="ev">甄嬛被封为皇贵妃</span></div>
+</section>
+
+<section class="seg" id="seg71">
+  <div class="head">
+    <span class="no">第 71 段</span>
+    <span class="tm">第36集·上</span>
+    <h3>甄嬛封妃大典</h3>
+  </div>
+  <p>甄嬛被封为皇贵妃，举行盛大封妃大典。安陵容因囚禁生活心生怨恨，暗地里策划报复。沈眉庄被陷害，陷入困境。果郡王对甄嬛的关心被皇后察觉，引起后宫新一轮的争斗。雍正帝对甄嬛的信任加深，两人关系更加紧密。</p>
+  <div class="events"><span class="ev">甄嬛被封为皇贵妃</span><span class="ev">安陵容策划报复</span><span class="ev">沈眉庄被陷害</span><span class="ev">果郡王关心甄嬛被察觉</span></div>
+</section>
+
+<section class="seg" id="seg72">
+  <div class="head">
+    <span class="no">第 72 段</span>
+    <span class="tm">第36集·下</span>
+    <h3>甄嬛封后风波平息</h3>
+  </div>
+  <p>甄嬛被封为皇贵妃，举行盛大封妃大典。安陵容囚禁中，心生怨恨，暗中策划报复。沈眉庄陷入困境，果郡王关心甄嬛被皇后察觉，引发后宫争斗。雍正帝对甄嬛更加信任，后宫局势暂时稳定。安陵容设计陷害沈眉庄，但被甄嬛识破，安陵容被囚禁。果郡王因关心甄嬛被皇后怀疑，被召见，果郡王解释清楚，皇后暂时未采取行动。甄嬛与雍正帝关系更加亲密，甄嬛建议雍正帝加强后宫管理，雍正帝采纳。</p>
+  <div class="events"><span class="ev">甄嬛被封为皇贵妃</span><span class="ev">安陵容策划报复</span><span class="ev">沈眉庄陷入困境</span><span class="ev">果郡王被怀疑</span></div>
+</section>
+
+<section class="seg" id="seg73">
+  <div class="head">
+    <span class="no">第 73 段</span>
+    <span class="tm">第37集·上</span>
+    <h3>甄嬛反击皇后</h3>
+  </div>
+  <p>甄嬛在庶人身份下，暗中策划反击。她利用皇后留下的线索，揭露了皇后与安陵容的罪行。雍正帝对甄嬛的智慧和勇气刮目相看。皇后被贬，安陵容失宠。沈眉庄为救甄嬛，自请入宫，揭露皇后罪行。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后罪行</span><span class="ev">皇后被贬，安陵容失宠</span><span class="ev">沈眉庄自请入宫</span></div>
+</section>
+
+<section class="seg" id="seg74">
+  <div class="head">
+    <span class="no">第 74 段</span>
+    <span class="tm">第37集·下</span>
+    <h3>皇后失势</h3>
+  </div>
+  <p>皇后失势后，后宫势力重新洗牌。甄嬛在雍正帝的支持下，开始处理后宫事务。苏培盛提醒甄嬛小心皇后余党。甄嬛意识到自己需要巩固地位，开始着手布局。皇后余党暗中活动，试图反击。</p>
+  <div class="events"><span class="ev">皇后失势，后宫势力洗牌</span><span class="ev">苏培盛提醒甄嬛小心皇后余党</span><span class="ev">皇后余党暗中活动</span></div>
+</section>
+
+<section class="seg" id="seg75">
+  <div class="head">
+    <span class="no">第 75 段</span>
+    <span class="tm">第38集·上</span>
+    <h3>皇后余党活动</h3>
+  </div>
+  <p>皇后余党暗中活动，试图颠覆甄嬛地位，苏培盛提醒甄嬛小心。甄嬛布下陷阱，揭露皇后余党罪行。皇后余党首领被擒，后宫局势暂时稳定。雍正帝对甄嬛更加信任，赏赐甄嬛珍贵宝物。沈眉庄病情加重，甄嬛亲自照料，两人关系更加亲密。</p>
+  <div class="events"><span class="ev">皇后余党活动</span><span class="ev">甄嬛布下陷阱</span><span class="ev">皇后余党首领被擒</span></div>
+</section>
+
+<section class="seg" id="seg76">
+  <div class="head">
+    <span class="no">第 76 段</span>
+    <span class="tm">第38集·下</span>
+    <h3>皇后余党覆灭</h3>
+  </div>
+  <p>甄嬛在苏培盛的协助下，成功捕获皇后余党首领，彻底消除皇后余党的威胁。甄嬛的智谋和勇气得到雍正帝的认可，后宫局势稳定。皇后余党活动被一一揭露，后宫势力重新洗牌。甄嬛巩固了自己在后宫的地位，雍正帝对她的信任更加深厚。</p>
+  <div class="events"><span class="ev">皇后余党首领被擒获</span><span class="ev">甄嬛巩固后宫地位</span><span class="ev">雍正帝对甄嬛更加信任</span></div>
+</section>
+
+<section class="seg" id="seg77">
+  <div class="head">
+    <span class="no">第 77 段</span>
+    <span class="tm">第39集·上</span>
+    <h3>甄嬛智除余党</h3>
+  </div>
+  <p>甄嬛在苏培盛的协助下，布下陷阱，成功捕获皇后余党首领，彻底消除皇后余党的威胁。甄嬛的智谋和勇气得到雍正帝的认可，后宫局势稳定。甄嬛开始着手巩固自己的地位，与苏培盛商讨未来对策。皇后余党活动被一一揭露，后宫势力重新洗牌。雍正帝对甄嬛更加信任，赏赐甄嬛珍贵宝物以示奖励。</p>
+  <div class="events"><span class="ev">皇后余党首领被捕</span><span class="ev">甄嬛巩固地位</span><span class="ev">雍正帝赏赐宝物</span></div>
+</section>
+
+<section class="seg" id="seg78">
+  <div class="head">
+    <span class="no">第 78 段</span>
+    <span class="tm">第39集·下</span>
+    <h3>甄嬛巩固地位</h3>
+  </div>
+  <p>甄嬛在苏培盛的协助下，成功捕获皇后余党首领，巩固了自己的地位。雍正帝对甄嬛的智谋和勇气更加信任，赏赐甄嬛珍贵宝物。后宫势力重新洗牌，甄嬛开始着手巩固自己的地位，与苏培盛商讨策略。皇后余党活动被一一揭露，后宫局势暂时稳定。</p>
+  <div class="events"><span class="ev">捕获皇后余党首领</span><span class="ev">雍正帝赏赐宝物</span><span class="ev">后宫势力重新洗牌</span></div>
+</section>
+
+<section class="seg" id="seg79">
+  <div class="head">
+    <span class="no">第 79 段</span>
+    <span class="tm">第40集·上</span>
+    <h3>甄嬛获赏</h3>
+  </div>
+  <p>甄嬛因智除皇后余党，深受雍正帝赏识，雍正帝赐予甄嬛珍贵宝物，甄嬛地位更加稳固。甄嬛在宫中举办宴会，邀请后宫妃嫔共聚，展示自己的地位。甄嬛与沈眉庄、安陵容等人关系微妙，甄嬛巧妙应对后宫争斗。</p>
+  <div class="events"><span class="ev">甄嬛智除皇后余党</span><span class="ev">雍正帝赏赐甄嬛珍贵宝物</span><span class="ev">甄嬛举办宴会邀请后宫妃嫔</span></div>
+</section>
+
+<section class="seg" id="seg80">
+  <div class="head">
+    <span class="no">第 80 段</span>
+    <span class="tm">第40集·下</span>
+    <h3>宴请后宫</h3>
+  </div>
+  <p>甄嬛举办宴会，邀请后宫妃嫔共聚，展示地位。沈眉庄因病缺席，安陵容嫉妒甄嬛，暗中陷害。雍正帝对甄嬛更加宠爱，赏赐珍宝。宴会中，甄嬛巧妙化解安陵容的陷害，巩固了自己在后宫的地位。</p>
+  <div class="events"><span class="ev">甄嬛宴请后宫</span><span class="ev">安陵容陷害甄嬛</span><span class="ev">雍正帝宠爱甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg81">
+  <div class="head">
+    <span class="no">第 81 段</span>
+    <span class="tm">第41集·上</span>
+    <h3>甄嬛智斗安陵容</h3>
+  </div>
+  <p>甄嬛在宴会上巧妙化解安陵容的陷害，稳固地位。安陵容因嫉妒甄嬛，暗中陷害，但被甄嬛识破。雍正帝对甄嬛更加宠爱，赏赐珍宝。甄嬛与沈眉庄关系密切，但沈眉庄因病缺席宴会。后宫势力重新洗牌，甄嬛地位更加稳固。</p>
+  <div class="events"><span class="ev">甄嬛化解安陵容陷害</span><span class="ev">雍正帝宠爱甄嬛</span><span class="ev">沈眉庄因病缺席宴会</span></div>
+</section>
+
+<section class="seg" id="seg82">
+  <div class="head">
+    <span class="no">第 82 段</span>
+    <span class="tm">第41集·下</span>
+    <h3>甄嬛晋升嫔位</h3>
+  </div>
+  <p>甄嬛因照顾雍正帝有功，被晋升为嫔位，地位更加稳固。皇后心生嫉妒，暗中布局陷害甄嬛。苏培盛提醒甄嬛小心皇后，甄嬛意识到危机四伏。甄嬛与果郡王关系升温，但皇后派人监视，试图破坏二人关系。甄嬛巧妙应对，暂时化解危机。</p>
+  <div class="events"><span class="ev">甄嬛晋升嫔位</span><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛提醒甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg83">
+  <div class="head">
+    <span class="no">第 83 段</span>
+    <span class="tm">第42集·上</span>
+    <h3>甄嬛晋升嫔位</h3>
+  </div>
+  <p>甄嬛因照顾雍正帝有功，被晋升为嫔位，地位更加稳固。皇后心生嫉妒，暗中布局陷害甄嬛。苏培盛提醒甄嬛小心皇后，甄嬛意识到危机四伏。甄嬛与果郡王关系升温，但皇后派人监视。甄嬛巧妙应对，稳固了自己在后宫的地位。</p>
+  <div class="events"><span class="ev">甄嬛晋升嫔位</span><span class="ev">皇后暗中陷害</span><span class="ev">苏培盛提醒甄嬛</span><span class="ev">甄嬛与果郡王关系升温</span></div>
+</section>
+
+<section class="seg" id="seg84">
+  <div class="head">
+    <span class="no">第 84 段</span>
+    <span class="tm">第42集·下</span>
+    <h3>甄嬛被囚冷宫</h3>
+  </div>
+  <p>甄嬛因被皇后陷害被指控私通，雍正帝信以为真，下令将其打入冷宫。甄嬛在冷宫中受尽折磨，但坚强不屈。苏培盛暗中提供食物，果郡王探望安慰，甄嬛情绪稍有缓解。皇后得志忘形，与曹贵人等人庆祝甄嬛失宠。</p>
+  <div class="events"><span class="ev">甄嬛被囚冷宫</span><span class="ev">苏培盛暗中相助</span><span class="ev">果郡王探望安慰</span></div>
+</section>
+
+<section class="seg" id="seg85">
+  <div class="head">
+    <span class="no">第 85 段</span>
+    <span class="tm">第43集·上</span>
+    <h3>甄嬛冷宫受难</h3>
+  </div>
+  <p>甄嬛被贬入冷宫，身心受尽折磨，但她坚强不屈。苏培盛暗中提供食物，果郡王探望安慰，甄嬛情绪稍有缓解。皇后得志忘形，与安陵容密谋进一步陷害甄嬛。甄嬛在冷宫中写下血书，揭露皇后罪行。</p>
+  <div class="events"><span class="ev">甄嬛被贬冷宫</span><span class="ev">苏培盛暗中相助</span><span class="ev">果郡王探望安慰</span><span class="ev">皇后密谋陷害</span></div>
+</section>
+
+<section class="seg" id="seg86">
+  <div class="head">
+    <span class="no">第 86 段</span>
+    <span class="tm">第43集·下</span>
+    <h3>血书传情</h3>
+  </div>
+  <p>甄嬛在冷宫中忍辱负重，写下血书诉冤情，苏培盛将其呈递雍正帝，雍正帝有所动摇，甄嬛得以暂缓刑罚。皇后得知后，心生恐慌，与安陵容密谋陷害甄嬛。果郡王得知甄嬛困境，心生怜悯，多次探望安慰。</p>
+  <div class="events"><span class="ev">甄嬛写血书诉冤情</span><span class="ev">雍正帝动摇，暂缓刑罚</span><span class="ev">皇后恐慌，密谋陷害</span><span class="ev">果郡王探望安慰</span></div>
+</section>
+
+<section class="seg" id="seg87">
+  <div class="head">
+    <span class="no">第 87 段</span>
+    <span class="tm">第44集·上</span>
+    <h3>血书诉冤情</h3>
+  </div>
+  <p>甄嬛在冷宫中忍辱负重，写下血书诉冤情，苏培盛将其呈递雍正帝，雍正帝有所动摇，甄嬛得以暂缓刑罚。皇后得知后，心生恐慌，与安陵容密谋陷害甄嬛。果郡王得知甄嬛困境，心中愧疚，决定帮助甄嬛。甄嬛在冷宫中得知沈眉庄病重，心中担忧。皇后与安陵容设计陷害甄嬛，但甄嬛机智应对，暂时化解危机。</p>
+  <div class="events"><span class="ev">甄嬛写血书诉冤情</span><span class="ev">雍正帝动摇，暂缓刑罚</span><span class="ev">皇后恐慌，密谋陷害</span><span class="ev">果郡王决定帮助甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg88">
+  <div class="head">
+    <span class="no">第 88 段</span>
+    <span class="tm">第44集·下</span>
+    <h3>冷宫中的坚持</h3>
+  </div>
+  <p>甄嬛在冷宫中坚持写下血书诉冤情，苏培盛将其呈递雍正帝，雍正帝动摇，甄嬛刑罚暂缓。皇后恐慌，与安陵容密谋陷害。果郡王探望，甄嬛情绪缓解。</p>
+  <div class="events"><span class="ev">甄嬛写血书诉冤情</span><span class="ev">苏培盛呈递血书给雍正帝</span><span class="ev">雍正帝动摇，甄嬛刑罚暂缓</span><span class="ev">皇后与安陵容密谋陷害</span></div>
+</section>
+
+<section class="seg" id="seg89">
+  <div class="head">
+    <span class="no">第 89 段</span>
+    <span class="tm">第45集·上</span>
+    <h3>甄嬛生疑</h3>
+  </div>
+  <p>甄嬛发现皇后送来的糕点异常，心生怀疑。她暗中调查，发现糕点中藏有毒物，意识到皇后对她有敌意。同时，甄嬛得知沈眉庄因皇后陷害而病情加重，决定亲自探望，以示关心。雍正帝对甄嬛的细心和忠诚表示赞赏。</p>
+  <div class="events"><span class="ev">甄嬛发现糕点有毒</span><span class="ev">甄嬛调查皇后陷害</span><span class="ev">沈眉庄病情加重</span><span class="ev">雍正帝赞赏甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg90">
+  <div class="head">
+    <span class="no">第 90 段</span>
+    <span class="tm">第45集·下</span>
+    <h3>甄嬛探望沈眉庄</h3>
+  </div>
+  <p>甄嬛亲自探望病重的沈眉庄，表达关心。在沈眉庄病榻前，甄嬛揭露了皇后陷害她的真相，沈眉庄康复有望。甄嬛与沈眉庄共同商议对策，稳固后宫地位。皇后得知后，心生恐慌，开始策划新的阴谋。</p>
+  <div class="events"><span class="ev">甄嬛探望沈眉庄</span><span class="ev">揭露陷害真相</span><span class="ev">皇后恐慌</span></div>
+</section>
+
+<section class="seg" id="seg91">
+  <div class="head">
+    <span class="no">第 91 段</span>
+    <span class="tm">第46集·上</span>
+    <h3>甄嬛揭露真相</h3>
+  </div>
+  <p>甄嬛发现皇后陷害她的糕点中藏有毒物，揭露皇后陷害沈眉庄的真相。雍正帝下令废黜皇后，甄嬛被封为贵妃。皇后得知真相后心生恐慌，开始暗中策划反击。甄嬛与沈眉庄商议对策，稳固后宫地位。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后陷害真相</span><span class="ev">雍正帝废黜皇后</span><span class="ev">甄嬛被封为贵妃</span></div>
+</section>
+
+<section class="seg" id="seg92">
+  <div class="head">
+    <span class="no">第 92 段</span>
+    <span class="tm">第46集·下</span>
+    <h3>皇后反击</h3>
+  </div>
+  <p>皇后得知甄嬛揭露真相，心生恐慌，开始暗中策划反击。她联合安陵容和曹贵人，设计陷害甄嬛。甄嬛察觉到异常，与沈眉庄商议对策，同时寻求雍正帝的支持。皇后在宫中布下陷阱，甄嬛险些中计，最终在沈眉庄和果郡王的帮助下化险为夷。雍正帝对皇后的行为感到愤怒，下令严查此事。</p>
+  <div class="events"><span class="ev">皇后策划反击</span><span class="ev">甄嬛险些中计</span><span class="ev">雍正帝下令严查</span></div>
+</section>
+
+<section class="seg" id="seg93">
+  <div class="head">
+    <span class="no">第 93 段</span>
+    <span class="tm">第47集·上</span>
+    <h3>皇后策划反击</h3>
+  </div>
+  <p>皇后得知甄嬛揭露真相后，心生恐慌，联合安陵容和曹贵人，设计陷害甄嬛。甄嬛察觉异常，与沈眉庄商议对策，同时寻求雍正帝支持。皇后在宫中布下陷阱，准备对甄嬛进行致命一击。甄嬛在沈眉庄帮助下，巧妙避开陷阱，皇后计划失败。雍正帝察觉皇后阴谋，下令彻查。</p>
+  <div class="events"><span class="ev">皇后策划陷害甄嬛</span><span class="ev">甄嬛与沈眉庄商议对策</span><span class="ev">皇后布下陷阱</span><span class="ev">甄嬛巧妙避开陷阱</span></div>
+</section>
+
+<section class="seg" id="seg94">
+  <div class="head">
+    <span class="no">第 94 段</span>
+    <span class="tm">第47集·下</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>皇后联合安陵容和曹贵人，设计陷害甄嬛。甄嬛在花园中遭遇暗算，被毒蛇咬伤。沈眉庄及时赶到，救下甄嬛。雍正帝得知此事，怒斥皇后，皇后被迫承认罪行，被罚入冷宫。甄嬛因中毒而昏迷，沈眉庄日夜守护。曹贵人见状，心生怜悯，暗中帮助甄嬛恢复。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛被毒蛇咬伤</span><span class="ev">雍正帝怒斥皇后</span><span class="ev">皇后被罚入冷宫</span></div>
+</section>
+
+<section class="seg" id="seg95">
+  <div class="head">
+    <span class="no">第 95 段</span>
+    <span class="tm">第48集·上</span>
+    <h3>真相与复仇</h3>
+  </div>
+  <p>甄嬛得知皇后自尽真相，悲痛不已。雍正帝下令严查，确认皇后自杀。安陵容因嫉妒自食恶果。沈眉庄病重，甄嬛与苏培盛全力救治。甄嬛决定为皇后复仇，开始暗中调查皇后死因。</p>
+  <div class="events"><span class="ev">皇后自尽真相大白</span><span class="ev">雍正帝下令严查皇后死因</span><span class="ev">安陵容自食恶果</span><span class="ev">沈眉庄病重救治</span></div>
+</section>
+
+<section class="seg" id="seg96">
+  <div class="head">
+    <span class="no">第 96 段</span>
+    <span class="tm">第48集·下</span>
+    <h3>真相与后果</h3>
+  </div>
+  <p>甄嬛得知皇后自杀真相，悲痛不已。雍正帝下令严查，确认皇后自杀。安陵容因嫉妒自食恶果。沈眉庄病重，甄嬛与苏培盛全力救治。甄嬛决定为皇后复仇，开始暗中调查皇后死因。安陵容因嫉妒甄嬛，导致自己的计划失败，陷入绝望。沈眉庄病情恶化，甄嬛亲自照顾，但最终不治身亡。甄嬛悲痛欲绝，决心为沈眉庄报仇。</p>
+  <div class="events"><span class="ev">皇后自杀真相大白</span><span class="ev">安陵容因嫉妒自食恶果</span><span class="ev">沈眉庄病重不治身亡</span><span class="ev">甄嬛决心为皇后报仇</span></div>
+</section>
+
+<section class="seg" id="seg97">
+  <div class="head">
+    <span class="no">第 97 段</span>
+    <span class="tm">第49集·上</span>
+    <h3>真相与复仇之路</h3>
+  </div>
+  <p>甄嬛为皇后复仇，暗中调查死因。苏培盛提供线索，甄嬛发现皇后遗物。安陵容因嫉妒陷害沈眉庄，甄嬛揭露真相。雍正帝下令彻查，安陵容自食恶果。沈眉庄病情好转，甄嬛心生感激。</p>
+  <div class="events"><span class="ev">甄嬛调查皇后死因</span><span class="ev">苏培盛提供线索</span><span class="ev">揭露安陵容陷害沈眉庄</span><span class="ev">雍正帝下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg98">
+  <div class="head">
+    <span class="no">第 98 段</span>
+    <span class="tm">第49集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正帝震怒，下令彻查。安陵容自食其果，被贬为庶人。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。</p>
+  <div class="events"><span class="ev">皇后死因真相揭露</span><span class="ev">安陵容被贬为庶人</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg99">
+  <div class="head">
+    <span class="no">第 99 段</span>
+    <span class="tm">第50集·上</span>
+    <h3>真相与复仇的阴影</h3>
+  </div>
+  <p>甄嬛继续调查皇后死因，苏培盛提供关键线索。她在皇后遗物中发现重要证据，揭露了皇后自杀的真相。雍正帝震怒，下令彻查。安陵容因嫉妒陷害沈眉庄，最终自食其果。沈眉庄病情好转，甄嬛感慨万分。苏培盛提醒甄嬛需小心行事，甄嬛决定暂时收敛锋芒。</p>
+  <div class="events"><span class="ev">甄嬛调查皇后死因</span><span class="ev">苏培盛提供关键线索</span><span class="ev">揭露皇后自杀真相</span><span class="ev">安陵容自食其果</span></div>
+</section>
+
+<section class="seg" id="seg100">
+  <div class="head">
+    <span class="no">第 100 段</span>
+    <span class="tm">第50集·下</span>
+    <h3>真相与权力斗争</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒，下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，后宫局势动荡，甄嬛与雍正关系紧张。</p>
+  <div class="events"><span class="ev">皇后死因真相大白</span><span class="ev">安陵容自食其果</span><span class="ev">甄嬛决定隐藏锋芒</span></div>
+</section>
+
+<section class="seg" id="seg101">
+  <div class="head">
+    <span class="no">第 101 段</span>
+    <span class="tm">第51集·上</span>
+    <h3>甄嬛揭露皇后阴谋</h3>
+  </div>
+  <p>甄嬛在苏培盛的帮助下，找到皇后遗书，揭露皇后陷害她的真相。雍正帝震怒，下令彻查。甄嬛悲痛欲绝，决心为皇后正名。沈眉庄病情加重，甄嬛亲自探望，承诺保护她。安陵容野心勃勃，暗中勾结外臣，策划政变。甄嬛察觉后，设法阻止政变。</p>
+  <div class="events"><span class="ev">甄嬛找到皇后遗书</span><span class="ev">雍正震怒下令彻查</span><span class="ev">甄嬛承诺保护沈眉庄</span><span class="ev">安陵容策划政变</span></div>
+</section>
+
+<section class="seg" id="seg102">
+  <div class="head">
+    <span class="no">第 102 段</span>
+    <span class="tm">第51集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害真相，雍正震怒，下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，甄嬛悲痛欲绝，决心为皇后正名。沈眉庄病情加重，甄嬛亲自探望，承诺保护她。安陵容野心勃勃，意图报复，甄嬛暗中布局。</p>
+  <div class="events"><span class="ev">皇后陷害真相揭露</span><span class="ev">安陵容自食其果被贬</span><span class="ev">沈眉庄病情好转</span><span class="ev">苏培盛提醒甄嬛小心</span></div>
+</section>
+
+<section class="seg" id="seg103">
+  <div class="head">
+    <span class="no">第 103 段</span>
+    <span class="tm">第52集·上</span>
+    <h3>真相与权力再起波澜</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒，下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，甄嬛悲痛欲绝，决心为皇后正名。沈眉庄病情加重，甄嬛亲自探望，承诺保护她。安陵容野心勃勃，后宫争斗再起。</p>
+  <div class="events"><span class="ev">皇后死因真相大白</span><span class="ev">安陵容自食其果被贬</span><span class="ev">沈眉庄病情加重，甄嬛探望承诺保护</span></div>
+</section>
+
+<section class="seg" id="seg104">
+  <div class="head">
+    <span class="no">第 104 段</span>
+    <span class="tm">第52集·下</span>
+    <h3>后宫权力斗争加剧</h3>
+  </div>
+  <p>甄嬛与雍正的感情越发深厚，后宫权力斗争加剧。安陵容野心勃勃，暗中勾结外臣，策划政变。甄嬛设法阻止政变。雍正帝对甄嬛的忠诚和智慧深感敬佩。沈眉庄病情恶化，甄嬛日夜守护。后宫局势紧张，甄嬛和雍正帝共同应对挑战。</p>
+  <div class="events"><span class="ev">后宫权力斗争加剧</span><span class="ev">安陵容策划政变</span><span class="ev">雍正帝敬佩甄嬛</span><span class="ev">沈眉庄病情恶化</span></div>
+</section>
+
+<section class="seg" id="seg105">
+  <div class="head">
+    <span class="no">第 105 段</span>
+    <span class="tm">第53集·上</span>
+    <h3>皇后之死真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒，下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，后宫局势再起波澜。</p>
+  <div class="events"><span class="ev">皇后死因真相大白</span><span class="ev">安陵容自食其果被贬</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg106">
+  <div class="head">
+    <span class="no">第 106 段</span>
+    <span class="tm">第53集·下</span>
+    <h3>真相与权力再起波澜</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒，下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，后宫局势紧张。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后死因</span><span class="ev">雍正下令彻查</span><span class="ev">安陵容自食其果被贬</span></div>
+</section>
+
+<section class="seg" id="seg107">
+  <div class="head">
+    <span class="no">第 107 段</span>
+    <span class="tm">第54集·上</span>
+    <h3>甄嬛揭露真相</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒，下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，后宫局势再生变数。</p>
+  <div class="events"><span class="ev">甄嬛揭露真相</span><span class="ev">雍正震怒彻查</span><span class="ev">安陵容自食其果</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg108">
+  <div class="head">
+    <span class="no">第 108 段</span>
+    <span class="tm">第54集·下</span>
+    <h3>真相大白，甄嬛稳固地位</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，甄嬛稳固地位。</p>
+  <div class="events"><span class="ev">皇后死因真相大白</span><span class="ev">安陵容自食其果被贬</span><span class="ev">甄嬛稳固地位</span></div>
+</section>
+
+<section class="seg" id="seg109">
+  <div class="head">
+    <span class="no">第 109 段</span>
+    <span class="tm">第55集·上</span>
+    <h3>真相后的宫斗再起</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，甄嬛稳固地位。</p>
+  <div class="events"><span class="ev">皇后死因真相大白</span><span class="ev">安陵容自食其果被贬</span><span class="ev">甄嬛稳固地位</span></div>
+</section>
+
+<section class="seg" id="seg110">
+  <div class="head">
+    <span class="no">第 110 段</span>
+    <span class="tm">第55集·下</span>
+    <h3>甄嬛求助苏培盛</h3>
+  </div>
+  <p>甄嬛向苏培盛求助，苏培盛暗示甄嬛可以利用雍正对她的信任，暗中调查真相。甄嬛开始收集证据，准备反击。雍正帝对甄嬛的态度有所缓和，但仍然对她的清白表示怀疑。沈眉庄病情恶化，甄嬛焦虑不安。</p>
+  <div class="events"><span class="ev">甄嬛求助苏培盛</span><span class="ev">甄嬛收集证据</span><span class="ev">雍正帝态度缓和</span></div>
+</section>
+
+<section class="seg" id="seg111">
+  <div class="head">
+    <span class="no">第 111 段</span>
+    <span class="tm">第56集·上</span>
+    <h3>甄嬛揭露真相</h3>
+  </div>
+  <p>甄嬛向雍正揭露皇后死因真相，雍正震怒下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相逐渐明朗，甄嬛的地位得到巩固，但内心对皇后的死感到惋惜。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后死因</span><span class="ev">雍正震怒下令彻查</span><span class="ev">安陵容被贬</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg112">
+  <div class="head">
+    <span class="no">第 112 段</span>
+    <span class="tm">第56集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，甄嬛收集证据，准备反击。雍正对甄嬛态度缓和，但仍有疑虑。沈眉庄病情好转，甄嬛感慨万千。苏培盛提醒甄嬛需谨慎行事。甄嬛决定暂时收敛锋芒，皇后死因真相大白，甄嬛收集证据，准备反击。雍正对甄嬛态度缓和，但仍有疑虑。沈眉庄病情好转，甄嬛感慨万千。苏培盛提醒甄嬛需谨慎行事。甄嬛决定暂时收敛锋芒。</p>
+  <div class="events"><span class="ev">皇后死因揭露</span><span class="ev">安陵容被贬</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg113">
+  <div class="head">
+    <span class="no">第 113 段</span>
+    <span class="tm">第57集·上</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒下令彻查。安陵容因嫉妒陷害沈眉庄，自食其果被贬。沈眉庄病情好转，甄嬛心生感慨。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，后宫局势暂时稳定。</p>
+  <div class="events"><span class="ev">甄嬛揭露真相</span><span class="ev">雍正震怒彻查</span><span class="ev">安陵容自食其果</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg114">
+  <div class="head">
+    <span class="no">第 114 段</span>
+    <span class="tm">第57集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>雍正震怒彻查皇后死因，甄嬛揭露真相。安陵容因嫉妒陷害沈眉庄被贬，沈眉庄病情好转。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，雍正下令彻查。</p>
+  <div class="events"><span class="ev">雍正震怒彻查皇后死因</span><span class="ev">甄嬛揭露真相</span><span class="ev">安陵容被贬</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg115">
+  <div class="head">
+    <span class="no">第 115 段</span>
+    <span class="tm">第58集·上</span>
+    <h3>真相与反思</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒彻查。安陵容因嫉妒陷害沈眉庄被贬，沈眉庄病情好转。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，雍正下令彻查。甄嬛反思自身处境，决定谨慎行事。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后死因</span><span class="ev">雍正震怒彻查</span><span class="ev">安陵容被贬</span><span class="ev">沈眉庄病情好转</span></div>
+</section>
+
+<section class="seg" id="seg116">
+  <div class="head">
+    <span class="no">第 116 段</span>
+    <span class="tm">第58集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>甄嬛揭露皇后死因真相，雍正震怒下令彻查。安陵容因嫉妒陷害沈眉庄被贬，沈眉庄病情好转。苏培盛提醒甄嬛小心，甄嬛决定暂时隐藏锋芒。皇后死因真相大白，雍正下令彻查。</p>
+  <div class="events"><span class="ev">皇后死因真相大白</span><span class="ev">雍正下令彻查</span></div>
+</section>
+
+<section class="seg" id="seg117">
+  <div class="head">
+    <span class="no">第 117 段</span>
+    <span class="tm">第59集·上</span>
+    <h3>皇后失宠</h3>
+  </div>
+  <p>皇后因失宠而心生怨恨，暗中指使手下陷害甄嬛，甄嬛巧妙应对，揭露皇后阴谋，雍正帝对皇后失望，下令彻查。沈眉庄病重，甄嬛悉心照料，后宫局势因沈眉庄病逝而更加动荡。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛揭露真相</span><span class="ev">雍正帝失望</span><span class="ev">沈眉庄病逝</span></div>
+</section>
+
+<section class="seg" id="seg118">
+  <div class="head">
+    <span class="no">第 118 段</span>
+    <span class="tm">第59集·下</span>
+    <h3>皇后丧命，甄嬛晋升皇贵妃</h3>
+  </div>
+  <p>皇后因阴谋败露被雍正帝赐死，甄嬛因功晋升为皇贵妃，后宫权力再次重组。沈眉庄病逝，甄嬛悲痛不已。雍正帝对甄嬛更加宠爱，后宫中的其他妃子对甄嬛的晋升感到嫉妒。甄嬛在宫中巧妙处理人际关系，稳固自己的地位。</p>
+  <div class="events"><span class="ev">皇后被赐死</span><span class="ev">甄嬛晋升皇贵妃</span><span class="ev">沈眉庄病逝</span></div>
+</section>
+
+<section class="seg" id="seg119">
+  <div class="head">
+    <span class="no">第 119 段</span>
+    <span class="tm">第60集·上</span>
+    <h3>皇贵妃升迁之路</h3>
+  </div>
+  <p>甄嬛晋升为皇贵妃，雍正帝大赦天下，甄嬛被封为太后，皇后被废。甄嬛与沈眉庄的友情加深，后宫中的其他妃子对甄嬛的晋升感到嫉妒。甄嬛在宫中设宴庆祝，众妃子纷纷献上贺礼，雍正帝对甄嬛的才华和智慧赞不绝口。沈眉庄病逝，甄嬛悲痛不已，但仍然坚强地面对后宫的纷争。</p>
+  <div class="events"><span class="ev">甄嬛晋升为皇贵妃</span><span class="ev">雍正帝大赦天下</span><span class="ev">皇后被废</span><span class="ev">设宴庆祝晋升</span></div>
+</section>
+
+<section class="seg" id="seg120">
+  <div class="head">
+    <span class="no">第 120 段</span>
+    <span class="tm">第60集·下</span>
+    <h3>太后加冕</h3>
+  </div>
+  <p>甄嬛被封为太后，举行隆重加冕仪式，后宫众妃子纷纷跪拜。雍正帝亲自主持，对甄嬛表示信任与宠爱。沈眉庄病逝后，甄嬛悲痛欲绝，雍正帝安慰甄嬛，表示会好好照顾后宫。甄嬛与果郡王、沈眉庄的情感纠葛也在此刻告一段落。</p>
+  <div class="events"><span class="ev">甄嬛被封为太后</span><span class="ev">举行加冕仪式</span><span class="ev">雍正帝表示信任与宠爱</span><span class="ev">沈眉庄病逝，甄嬛悲痛</span></div>
+</section>
+
+<section class="seg" id="seg121">
+  <div class="head">
+    <span class="no">第 121 段</span>
+    <span class="tm">第61集·上</span>
+    <h3>太后宴请</h3>
+  </div>
+  <p>甄嬛作为太后举办宴会，邀请后宫妃嫔参加，众人献上贺礼，曹贵人献上金丝绣球，甄嬛收下。雍正帝赏赐甄嬛玉如意，众人祝贺。沈眉庄的灵位被抬入太后的居所，甄嬛悲痛不已。安陵容因嫉妒甄嬛，暗中在玉如意中下毒，甄嬛中毒昏迷。</p>
+  <div class="events"><span class="ev">甄嬛宴请后宫</span><span class="ev">曹贵人献金丝绣球</span><span class="ev">雍正帝赏赐玉如意</span><span class="ev">沈眉庄灵位入居所</span></div>
+</section>
+
+<section class="seg" id="seg122">
+  <div class="head">
+    <span class="no">第 122 段</span>
+    <span class="tm">第61集·下</span>
+    <h3>太后寿辰</h3>
+  </div>
+  <p>太后寿辰之际，后宫妃嫔齐聚，曹贵人献上金丝绣球，甄嬛收下。雍正帝赏赐玉如意，众妃子祝贺。沈眉庄灵位被抬入太后居所，甄嬛悲痛不已。安陵容趁机挑拨皇后与甄嬛关系，皇后心生疑虑。果郡王送来贺礼，甄嬛对果郡王的深情更加坚定。太后寿宴结束，后宫局势微妙变动。</p>
+  <div class="events"><span class="ev">太后寿辰举行</span><span class="ev">曹贵人献上金丝绣球</span><span class="ev">雍正帝赏赐玉如意</span><span class="ev">沈眉庄灵位被抬入太后居所</span></div>
+</section>
+
+<section class="seg" id="seg123">
+  <div class="head">
+    <span class="no">第 123 段</span>
+    <span class="tm">第62集·上</span>
+    <h3>皇后阴谋败露</h3>
+  </div>
+  <p>皇后指使手下陷害甄嬛，甄嬛揭露皇后阴谋，雍正帝下令彻查。皇后反遭陷害，被贬为庶人。甄嬛悉心照料病重的沈眉庄，后宫局势因沈眉庄病逝而更加动荡。甄嬛与雍正帝的关系更加紧密，共同应对后宫危机。皇后被贬后，后宫势力重新洗牌，甄嬛逐渐巩固地位。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">皇后阴谋败露</span><span class="ev">皇后被贬为庶人</span></div>
+</section>
+
+<section class="seg" id="seg124">
+  <div class="head">
+    <span class="no">第 124 段</span>
+    <span class="tm">第62集·下</span>
+    <h3>皇后被废皇后被废</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害沈眉庄的真相，雍正帝震怒，下令废黜皇后。皇后被贬为庶人，甄嬛悉心照料病重的沈眉庄，后宫局势因沈眉庄病逝而更加动荡。甄嬛与雍正帝的关系更加紧密，甄嬛成为后宫中的实际领导者。安陵容趁机挑拨皇后与甄嬛关系，但被甄嬛识破。</p>
+  <div class="events"><span class="ev">皇后被废黜</span><span class="ev">沈眉庄病逝</span><span class="ev">甄嬛成为后宫领导者</span></div>
+</section>
+
+<section class="seg" id="seg125">
+  <div class="head">
+    <span class="no">第 125 段</span>
+    <span class="tm">第63集·上</span>
+    <h3>甄嬛晋升嫔位</h3>
+  </div>
+  <p>甄嬛因揭露皇后谋反有功，被雍正帝晋升为嫔。甄嬛悲痛沈眉庄病逝，雍正帝安慰并承诺会照顾甄嬛。苏培盛提醒甄嬛小心皇后余党，甄嬛表示会谨记。甄嬛与雍正帝共进晚餐，气氛融洽。</p>
+  <div class="events"><span class="ev">甄嬛晋升为嫔</span><span class="ev">雍正帝安慰甄嬛</span><span class="ev">苏培盛提醒甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg126">
+  <div class="head">
+    <span class="no">第 126 段</span>
+    <span class="tm">第63集·下</span>
+    <h3>甄嬛晋升嫔位</h3>
+  </div>
+  <p>甄嬛因揭露皇后谋反有功，被晋升为嫔，雍正帝更加宠爱她。沈眉庄病逝，甄嬛悲痛欲绝。苏培盛提醒甄嬛注意皇后余党，甄嬛表示会谨慎行事。甄嬛与雍正帝共进晚餐，气氛融洽。雍正帝承诺会照顾甄嬛，甄嬛感激涕零。</p>
+  <div class="events"><span class="ev">甄嬛晋升为嫔</span><span class="ev">沈眉庄病逝</span><span class="ev">苏培盛提醒甄嬛注意皇后余党</span></div>
+</section>
+
+<section class="seg" id="seg127">
+  <div class="head">
+    <span class="no">第 127 段</span>
+    <span class="tm">第64集·上</span>
+    <h3>甄嬛病重，雍正关怀</h3>
+  </div>
+  <p>甄嬛因悲伤过度病重，雍正帝亲自探望，关怀备至。甄嬛病情稳定，但雍正帝对后宫局势担忧。苏培盛提醒雍正帝注意朝中动向，雍正帝表示会处理好。甄嬛病愈后，雍正帝安排她居住在宫中一处宁静之地，以静养身体。</p>
+  <div class="events"><span class="ev">甄嬛病重</span><span class="ev">雍正探望</span><span class="ev">苏培盛提醒朝中动向</span></div>
+</section>
+
+<section class="seg" id="seg128">
+  <div class="head">
+    <span class="no">第 128 段</span>
+    <span class="tm">第64集·下</span>
+    <h3>甄嬛病愈回宫</h3>
+  </div>
+  <p>甄嬛病愈后，雍正帝安排她居住在御花园，两人共同欣赏花园美景，甄嬛感慨万分。皇后得知甄嬛病愈，心生嫉妒，暗中指使手下陷害甄嬛。苏培盛察觉到皇后异常，提醒甄嬛小心。甄嬛在花园中遇到安陵容，安陵容假装关心，实则暗中设计陷害甄嬛。甄嬛虽受委屈，但依然保持冷静，并未中计。</p>
+  <div class="events"><span class="ev">甄嬛病愈回宫</span><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛提醒甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg129">
+  <div class="head">
+    <span class="no">第 129 段</span>
+    <span class="tm">第65集·上</span>
+    <h3>甄嬛病愈回宫</h3>
+  </div>
+  <p>甄嬛病愈后回到御花园，与雍正帝共赏美景，两人感情升温。皇后心生嫉妒，暗中指使手下陷害甄嬛。苏培盛提醒甄嬛小心，甄嬛表示会谨慎行事。雍正帝对后宫局势担忧，苏培盛提醒注意朝中动向。甄嬛与雍正帝共进晚餐，气氛融洽。</p>
+  <div class="events"><span class="ev">甄嬛病愈回宫</span><span class="ev">皇后暗中陷害</span><span class="ev">苏培盛提醒甄嬛小心</span></div>
+</section>
+
+<section class="seg" id="seg130">
+  <div class="head">
+    <span class="no">第 130 段</span>
+    <span class="tm">第65集·下</span>
+    <h3>甄嬛病愈回宫</h3>
+  </div>
+  <p>甄嬛病愈后回到御花园，与雍正帝共赏美景，两人感情升温。皇后心生嫉妒，暗中指使手下陷害甄嬛。苏培盛提醒甄嬛小心，甄嬛表示会谨慎行事。雍正帝对后宫局势担忧，苏培盛提醒雍正帝注意朝中动向。皇后派手下送来毒酒，甄嬛识破并告知雍正，雍正帝下令严查。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛告知雍正帝毒酒之事</span><span class="ev">雍正帝下令严查</span></div>
+</section>
+
+<section class="seg" id="seg131">
+  <div class="head">
+    <span class="no">第 131 段</span>
+    <span class="tm">第66集·上</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>甄嬛病愈后，雍正帝安排她在御花园居住，皇后嫉妒甄嬛，暗中指使手下陷害。苏培盛提醒甄嬛，甄嬛表示会谨慎行事。雍正帝对后宫局势担忧，苏培盛提出警告。皇后心生一计，企图让甄嬛失去雍正的宠爱。甄嬛得知后，心生警惕，暗中加强防范。皇后与手下密谋陷害甄嬛，准备实施计划。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛提醒甄嬛</span><span class="ev">皇后与手下密谋陷害</span></div>
+</section>
+
+<section class="seg" id="seg132">
+  <div class="head">
+    <span class="no">第 132 段</span>
+    <span class="tm">第66集·下</span>
+    <h3>皇后陷害甄嬛升级</h3>
+  </div>
+  <p>皇后指使手下陷害甄嬛，苏培盛提醒甄嬛小心。甄嬛表示会谨慎行事。雍正帝对后宫局势担忧，苏培盛提出警告。皇后心生一计，企图陷害甄嬛。甄嬛在御花园中意外发现皇后陷害的证据，心中更加警惕。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛提醒甄嬛</span><span class="ev">雍正帝担忧后宫局势</span></div>
+</section>
+
+<section class="seg" id="seg133">
+  <div class="head">
+    <span class="no">第 133 段</span>
+    <span class="tm">第67集·上</span>
+    <h3>御花园再遇陷害</h3>
+  </div>
+  <p>甄嬛在御花园中与雍正帝共赏美景，皇后嫉妒，暗中指使手下陷害甄嬛。苏培盛提醒甄嬛小心，甄嬛表示会谨慎行事。雍正帝对后宫局势担忧，苏培盛提出警告。皇后心生一计，企图陷害甄嬛。甄嬛在御花园中意外发现皇后陷害的证据，情绪激动。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛提醒甄嬛</span><span class="ev">甄嬛发现陷害证据</span></div>
+</section>
+
+<section class="seg" id="seg134">
+  <div class="head">
+    <span class="no">第 134 段</span>
+    <span class="tm">第67集·下</span>
+    <h3>御花园再陷危机</h3>
+  </div>
+  <p>甄嬛在御花园中再次遭遇陷害，皇后派手下偷换药物，苏培盛及时发现并阻止。甄嬛意识到皇后意图，雍正帝对皇后行为感到愤怒。苏培盛警告甄嬛需更加小心，甄嬛决定不再示弱，开始反击。皇后计划败露，后宫局势更加紧张。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛阻止陷害</span><span class="ev">甄嬛决定反击</span></div>
+</section>
+
+<section class="seg" id="seg135">
+  <div class="head">
+    <span class="no">第 135 段</span>
+    <span class="tm">第68集·上</span>
+    <h3>御花园再陷危机</h3>
+  </div>
+  <p>甄嬛在御花园中再次遭遇陷害，皇后派手下偷换药物，苏培盛及时发现并阻止。甄嬛意识到皇后意图，雍正帝对皇后行为感到愤怒。苏培盛警告甄嬛需更加小心，甄嬛决定不再示弱，开始反击。皇后心生一计，企图陷害甄嬛，但甄嬛在御花园中巧妙避开，皇后计划落空。雍正帝对甄嬛的智慧和勇气表示赞赏。</p>
+  <div class="events"><span class="ev">甄嬛御花园再遇陷害</span><span class="ev">苏培盛阻止偷换药物</span><span class="ev">甄嬛开始反击</span><span class="ev">皇后计划落空</span></div>
+</section>
+
+<section class="seg" id="seg136">
+  <div class="head">
+    <span class="no">第 136 段</span>
+    <span class="tm">第68集·下</span>
+    <h3>皇后陷害甄嬛</h3>
+  </div>
+  <p>皇后派手下偷换药物陷害甄嬛，苏培盛及时发现并阻止。甄嬛意识到皇后意图，雍正帝对皇后行为感到愤怒。苏培盛警告甄嬛需更加小心，甄嬛决定不再示弱，开始反击。皇后心生一计，企图陷害甄嬛。甄嬛与皇后之间的斗争愈发激烈。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">苏培盛阻止陷害</span><span class="ev">甄嬛开始反击</span></div>
+</section>
+
+<section class="seg" id="seg137">
+  <div class="head">
+    <span class="no">第 137 段</span>
+    <span class="tm">第69集·上</span>
+    <h3>甄嬛反击</h3>
+  </div>
+  <p>甄嬛在苏培盛的帮助下揭露皇后陷害，雍正帝震怒，甄嬛决定反击。皇后心生一计，派安陵容陷害甄嬛。甄嬛察觉到安陵容的阴谋，提前防范。皇后设计陷害甄嬛，但甄嬛机智应对，化解危机。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后陷害</span><span class="ev">皇后派安陵容陷害甄嬛</span><span class="ev">甄嬛提前防范</span></div>
+</section>
+
+<section class="seg" id="seg138">
+  <div class="head">
+    <span class="no">第 138 段</span>
+    <span class="tm">第69集·下</span>
+    <h3>甄嬛怀孕风波</h3>
+  </div>
+  <p>甄嬛再次怀孕，后宫中有人暗中陷害，沈眉庄和安陵容协助甄嬛化解危机，雍正帝对甄嬛宠爱有加，封甄嬛之子为太子，皇后被废，甄嬛地位稳固。</p>
+  <div class="events"><span class="ev">甄嬛再次怀孕</span><span class="ev">后宫陷害甄嬛</span><span class="ev">沈眉庄安陵容协助甄嬛</span><span class="ev">甄嬛之子封为太子</span></div>
+</section>
+
+<section class="seg" id="seg139">
+  <div class="head">
+    <span class="no">第 139 段</span>
+    <span class="tm">第70集·上</span>
+    <h3>甄嬛稳固地位</h3>
+  </div>
+  <p>甄嬛怀孕风波后，地位稳固。皇后被废，甄嬛之子被封为太子。甄嬛与雍正感情越发深厚，雍正帝对甄嬛宠爱有加。甄嬛在宫中逐渐展现出自己的智慧与手段，赢得了更多人的尊敬。沈眉庄和安陵容协助甄嬛化解危机，后宫中势力平衡。</p>
+  <div class="events"><span class="ev">皇后被废”，“甄嬛之子封太子”，“甄嬛地位稳固”，“雍正宠爱</span></div>
+</section>
+
+<section class="seg" id="seg140">
+  <div class="head">
+    <span class="no">第 140 段</span>
+    <span class="tm">第70集·下</span>
+    <h3>皇后谋害甄嬛失败</h3>
+  </div>
+  <p>皇后派安陵容陷害甄嬛，甄嬛提前防范，皇后设计失败。甄嬛与雍正感情加深，雍正帝宠爱甄嬛，封甄嬛之子为太子。皇后被废，甄嬛地位稳固。甄嬛在宫中展现出智慧与手段，赢得更多尊敬。沈眉庄和安陵容协助甄嬛化解危机。</p>
+  <div class="events"><span class="ev">皇后派安陵容陷害甄嬛</span><span class="ev">甄嬛提前防范，皇后设计失败</span><span class="ev">雍正帝宠爱甄嬛，封甄嬛之子为太子</span><span class="ev">皇后被废，甄嬛地位稳固</span></div>
+</section>
+
+<section class="seg" id="seg141">
+  <div class="head">
+    <span class="no">第 141 段</span>
+    <span class="tm">第71集·上</span>
+    <h3>甄嬛母子受宠</h3>
+  </div>
+  <p>甄嬛再次怀孕，雍正帝对其宠爱有加，封甄嬛之子为太子。皇后心生嫉妒，暗中策划陷害甄嬛。甄嬛母子在宫中备受宠爱，甄嬛展现出过人的智慧，成功化解皇后设计的陷害。雍正帝对甄嬛更加宠爱，甄嬛地位更加稳固。</p>
+  <div class="events"><span class="ev">甄嬛再次怀孕</span><span class="ev">雍正帝封甄嬛之子为太子</span><span class="ev">皇后策划陷害甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg142">
+  <div class="head">
+    <span class="no">第 142 段</span>
+    <span class="tm">第71集·下</span>
+    <h3>甄嬛母子再受宠爱</h3>
+  </div>
+  <p>甄嬛再次怀孕，雍正帝对其宠爱有加，封甄嬛之子为太子。皇后心生嫉妒，暗中策划陷害甄嬛。甄嬛母子在宫中备受宠爱，甄嬛展现出过人的智慧，成功化解皇后设计的陷害。雍正帝对甄嬛的信任愈发深厚，甄嬛在宫中的地位更加稳固。皇后因嫉妒而心生毒计，试图陷害甄嬛，但甄嬛凭借智慧成功化解危机。甄嬛之子被封为太子，甄嬛母子在宫中的地位更加稳固。</p>
+  <div class="events"><span class="ev">甄嬛再次怀孕</span><span class="ev">皇后策划陷害</span><span class="ev">甄嬛化解危机</span><span class="ev">雍正帝宠爱甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg143">
+  <div class="head">
+    <span class="no">第 143 段</span>
+    <span class="tm">第72集·上</span>
+    <h3>甄嬛再遭陷害</h3>
+  </div>
+  <p>甄嬛再次怀孕，皇后心生嫉妒，暗中指使安陵容设计陷害甄嬛。甄嬛在沈眉庄的帮助下，巧妙识破陷害，皇后计划再次失败。雍正帝得知皇后陷害甄嬛，对皇后失望，甄嬛地位更加稳固。果郡王送来名贵药材，甄嬛心生感激，两人关系渐近。</p>
+  <div class="events"><span class="ev">甄嬛再次怀孕</span><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛识破陷害</span><span class="ev">雍正帝对皇后失望</span></div>
+</section>
+
+<section class="seg" id="seg144">
+  <div class="head">
+    <span class="no">第 144 段</span>
+    <span class="tm">第72集·下</span>
+    <h3>皇后阴谋再起</h3>
+  </div>
+  <p>甄嬛察觉皇后阴谋，揭露其罪行，雍正震怒下令严查。皇后势力受挫，甄嬛地位稳固。皇后再施计谋，指使安陵容散播谣言，陷害甄嬛。甄嬛与沈眉庄商议对策，皇后布下陷阱，企图陷害甄嬛。果郡王暗中保护甄嬛。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛揭露皇后罪行</span><span class="ev">皇后势力受挫</span></div>
+</section>
+
+<section class="seg" id="seg145">
+  <div class="head">
+    <span class="no">第 145 段</span>
+    <span class="tm">第73集·上</span>
+    <h3>甄嬛揭露皇后陷害</h3>
+  </div>
+  <p>甄嬛发现皇后陷害沈眉庄的证据，向雍正帝揭露，皇后被迫承认罪行，雍正帝震怒，下令严惩皇后，甄嬛地位更加稳固。沈眉庄感激甄嬛，两人关系缓和。安陵容心生嫉妒，暗中报复甄嬛。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后陷害沈眉庄</span><span class="ev">皇后被迫承认罪行</span><span class="ev">雍正帝下令严惩皇后</span></div>
+</section>
+
+<section class="seg" id="seg146">
+  <div class="head">
+    <span class="no">第 146 段</span>
+    <span class="tm">第73集·下</span>
+    <h3>皇后谋反败露</h3>
+  </div>
+  <p>甄嬛揭露皇后陷害沈眉庄的证据，向雍正帝揭露，皇后被迫承认罪行，雍正帝震怒，下令严惩皇后，甄嬛地位更加稳固。沈眉庄感激甄嬛，两人关系缓和。安陵容心生嫉妒，暗中报复。皇后阴谋败露，雍正帝下令严查，皇后势力受挫，甄嬛地位稳固。皇后再施计谋，指使安陵容散播谣言，陷害甄嬛。甄嬛与沈眉庄商议对策，皇后布下陷阱，企图再次陷害甄嬛。</p>
+  <div class="events"><span class="ev">皇后陷害沈眉庄</span><span class="ev">雍正震怒严惩皇后</span><span class="ev">皇后阴谋败露</span></div>
+</section>
+
+<section class="seg" id="seg147">
+  <div class="head">
+    <span class="no">第 147 段</span>
+    <span class="tm">第74集·上</span>
+    <h3>皇后阴谋再起</h3>
+  </div>
+  <p>甄嬛与沈眉庄商议对策，皇后布下陷阱，企图陷害甄嬛。甄嬛巧妙应对，揭露皇后阴谋，雍正震怒下令严查。皇后势力受挫，甄嬛地位稳固。安陵容心生嫉妒，暗中报复甄嬛。沈眉庄感激甄嬛，两人关系缓和。</p>
+  <div class="events"><span class="ev">甄嬛揭露皇后阴谋</span><span class="ev">雍正下令严查</span><span class="ev">皇后势力受挫</span></div>
+</section>
+
+<section class="seg" id="seg148">
+  <div class="head">
+    <span class="no">第 148 段</span>
+    <span class="tm">第74集·下</span>
+    <h3>皇后自尽未遂</h3>
+  </div>
+  <p>皇后在绝望中自尽未遂，被甄嬛救下。皇后意识到自己的罪行，向雍正帝坦白，雍正帝下令彻查。甄嬛因救皇后而受到雍正帝的嘉奖，地位更加稳固。安陵容心生嫉妒，暗中报复甄嬛。沈眉庄对甄嬛的忠诚表示感激。</p>
+  <div class="events"><span class="ev">皇后自尽未遂</span><span class="ev">皇后坦白罪行</span><span class="ev">雍正帝下令彻查</span><span class="ev">甄嬛受嘉奖</span></div>
+</section>
+
+<section class="seg" id="seg149">
+  <div class="head">
+    <span class="no">第 149 段</span>
+    <span class="tm">第75集·上</span>
+    <h3>皇后策划反击</h3>
+  </div>
+  <p>皇后利用安陵容和曹贵人策划反击，试图东山再起；甄嬛与果郡王感情升温，但局势复杂；沈眉庄病情恶化，甄嬛深感忧虑。皇后设计陷害甄嬛，甄嬛巧妙化解；果郡王暗中帮助甄嬛，两人关系更加亲密；沈眉庄病情加重，甄嬛焦虑不已。</p>
+  <div class="events"><span class="ev">皇后设计陷害甄嬛</span><span class="ev">甄嬛化解危机</span><span class="ev">果郡王暗中帮助甄嬛</span></div>
+</section>
+
+<section class="seg" id="seg150">
+  <div class="head">
+    <span class="no">第 150 段</span>
+    <span class="tm">第75集·下</span>
+    <h3>皇后阴谋败露</h3>
+  </div>
+  <p>皇后设计陷害甄嬛，甄嬛巧妙化解。果郡王暗中帮助甄嬛，揭露皇后阴谋。皇后计划失败，心生恐慌。安陵容因嫉妒甄嬛，被皇后利用，陷入困境。沈眉庄病情恶化，甄嬛焦虑不已。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">甄嬛化解危机</span><span class="ev">果郡王揭露阴谋</span><span class="ev">皇后计划失败</span></div>
+</section>
+
+<section class="seg" id="seg151">
+  <div class="head">
+    <span class="no">第 151 段</span>
+    <span class="tm">第76集·上</span>
+    <h3>皇后策划败露</h3>
+  </div>
+  <p>皇后设计陷害甄嬛，甄嬛巧妙化解。果郡王暗中帮助甄嬛，揭露皇后阴谋。皇后计划失败，心生恐慌。安陵容因嫉妒甄嬛，被皇后利用，陷入困境。沈眉庄病情恶化，甄嬛焦虑不已。</p>
+  <div class="events"><span class="ev">皇后陷害甄嬛</span><span class="ev">果郡王帮助甄嬛</span><span class="ev">皇后计划失败</span><span class="ev">安陵容陷入困境</span></div>
+</section>
+
+<section class="seg" id="seg152">
+  <div class="head">
+    <span class="no">第 152 段</span>
+    <span class="tm">第76集·下</span>
+    <h3>皇后谋反败露</h3>
+  </div>
+  <p>皇后策划谋反，试图东山再起，但计划败露，心生恐慌。甄嬛巧妙化解皇后陷害，果郡王揭露皇后阴谋。安陵容因嫉妒甄嬛，被皇后利用，陷入困境。沈眉庄病情恶化，甄嬛焦虑不已。</p>
+  <div class="events"><span class="ev">皇后谋反败露</span><span class="ev">甄嬛化解陷害</span><span class="ev">果郡王揭露阴谋</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第4集</td><td>甄嬛被选入宫</td></tr><tr><td>第12集</td><td>甄嬛被陷害，被贬为贵人</td></tr><tr><td>第20集</td><td>甄嬛与雍正感情升温</td></tr><tr><td>第35集</td><td>皇后发动政变，甄嬛险些丧命</td></tr><tr><td>第60集</td><td>甄嬛成为太后，皇后被废</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">爱情与权力</span><span class="theme">背叛与忠诚</span><span class="theme">成长与蜕变</span><span class="theme">人性与命运</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">甄嬛历经磨难，最终成为一代太后，后宫和平，却也失去了太多</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-31 09:09 · 模型 glm-4-air,glm-4-flash · 共 152 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

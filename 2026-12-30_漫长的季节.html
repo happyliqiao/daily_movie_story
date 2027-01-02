@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫长的季节 · 分段故事梗概 · 2026-12-30</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>漫长的季节<span class="year">2023</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-30</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">悬疑/生活</span><span class="chip">2023</span><span class="chip">电视剧共 12 集，单集约 45 分钟，每集拆 2 段，全剧共 24 段</span><span class="chip">东北小城</span></div>
+    <div class="logline">东北旧案牵动三代人命运，王响等人追查真相，揭开厂区衰落、家庭伤痛与青春遗憾。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 24 段</h2>
+      <ol><li><a href="#seg1">旧案初现</a></li>
+<li><a href="#seg2">回忆往昔</a></li>
+<li><a href="#seg3">王响调查厂区旧事</a></li>
+<li><a href="#seg4">家庭冲突升级</a></li>
+<li><a href="#seg5">旧案线索浮现</a></li>
+<li><a href="#seg6">李永强承认参与旧案</a></li>
+<li><a href="#seg7">线索再寻</a></li>
+<li><a href="#seg8">线索再寻</a></li>
+<li><a href="#seg9">照片揭疑云</a></li>
+<li><a href="#seg10">遗物中的秘密</a></li>
+<li><a href="#seg11">关键证据浮现</a></li>
+<li><a href="#seg12">真相揭露</a></li>
+<li><a href="#seg13">真相再探</a></li>
+<li><a href="#seg14">真相的裂痕</a></li>
+<li><a href="#seg15">真相的阴影</a></li>
+<li><a href="#seg16">真相的曙光</a></li>
+<li><a href="#seg17">旧案再探</a></li>
+<li><a href="#seg18">信件揭示命案疑云</a></li>
+<li><a href="#seg19">线索追踪</a></li>
+<li><a href="#seg20">旧案真相浮出水面</a></li>
+<li><a href="#seg21">线索重现</a></li>
+<li><a href="#seg22">真相边缘</a></li>
+<li><a href="#seg23">真相揭露</a></li>
+<li><a href="#seg24">真相大白</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">王响</span><span class="r">主角</span></div><div class="d">退休工人，追查旧案</div></div>
+<div class="person"><div><span class="n">李永强</span><span class="r">关键配角</span></div><div class="d">厂区工人，旧案关键人物</div></div>
+<div class="person"><div><span class="n">赵小波</span><span class="r">关键配角</span></div><div class="d">王响之子，参与追查</div></div>
+<div class="person"><div><span class="n">张慧敏</span><span class="r">关键配角</span></div><div class="d">李永强妻子，旧案受害者</div></div>
+<div class="person"><div><span class="n">陈志强</span><span class="r">关键配角</span></div><div class="d">王响好友，厂区老工人</div></div>
+<div class="person"><div><span class="n">李慧芳</span><span class="r">关键配角</span></div><div class="d">李永强女儿，见证家庭变迁</div></div>
+<div class="person"><div><span class="n">王母</span><span class="r">关键配角</span></div><div class="d">王响母亲，家庭支柱</div></div>
+<div class="person"><div><span class="n">赵父</span><span class="r">关键配角</span></div><div class="d">赵小波父亲，厂区工人</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">旧案重提</span><span class="ds">王响等人发现旧案线索，开始追查</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">追查真相</span><span class="ds">王响等人深入调查，揭开厂区衰落背后的故事</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">家庭伤痛</span><span class="ds">王响等人发现家庭伤痛与旧案紧密相连</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">青春遗憾</span><span class="ds">王响等人回忆青春，面对遗憾</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">真相大白</span><span class="ds">王响等人最终揭开旧案真相，为受害者正名</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>旧案初现</h3>
+  </div>
+  <p>王响退休后，偶然发现旧案线索，决定追查真相。他找到李永强，两人回忆起厂区往事。王响之子赵小波加入追查，家庭矛盾因此激化。王响与陈志强探讨案情，寻求支持。</p>
+  <div class="events"><span class="ev">王响发现旧案线索</span><span class="ev">赵小波加入追查</span><span class="ev">家庭矛盾激化</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>回忆往昔</h3>
+  </div>
+  <p>王响与陈志强在公园长椅上回忆起年轻时在厂区的日子，两人感慨万分。赵小波在旁听后，对父亲王响的追查旧案更加坚定。王响母亲王母对王响的决定表示支持，但也提醒他要注意身体。李永强与妻子张慧敏在家中也回忆起过去的点滴，张慧敏对旧案的真相充满好奇。</p>
+  <div class="events"><span class="ev">王响与陈志强回忆厂区往事</span><span class="ev">赵小波坚定追查旧案的决心</span><span class="ev">王母支持王响的决定</span><span class="ev">李永强与张慧敏回忆过去</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>王响调查厂区旧事</h3>
+  </div>
+  <p>王响与陈志强深入调查厂区旧事，发现关键人物李永强的过去。赵小波因母亲与旧案有关而感到困惑，家庭矛盾升级。王响在追查过程中，不断与陈志强交流心得，两人关系更加深厚。</p>
+  <div class="events"><span class="ev">王响与陈志强调查厂区旧事</span><span class="ev">发现李永强关键角色</span><span class="ev">赵小波因家庭矛盾困惑</span><span class="ev">王响与陈志强关系加深</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>家庭冲突升级</h3>
+  </div>
+  <p>王响与李永强深入探讨旧案，赵小波因母亲与旧案有关而困惑，家庭矛盾激化。王响与陈志强交流心得，两人关系加深。王响母亲王母对王响的决定表示支持，但也提醒他要注意安全。</p>
+  <div class="events"><span class="ev">赵小波对家庭矛盾感到困惑</span><span class="ev">王响与陈志强关系加深</span><span class="ev">王母提醒王响注意安全</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>旧案线索浮现</h3>
+  </div>
+  <p>王响与陈志强继续调查，发现李永强与旧案有直接关联。赵小波在母亲张慧敏的遗物中发现关键线索，家庭矛盾因此激化。王响与陈志强关系加深，共同面对追查旧案的挑战。</p>
+  <div class="events"><span class="ev">王响陈志强调查李永强</span><span class="ev">赵小波发现关键线索</span><span class="ev">家庭矛盾激化</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>李永强承认参与旧案</h3>
+  </div>
+  <p>王响与李永强深入对话，李永强最终承认参与旧案，但拒绝透露更多细节。王响在陈志强的帮助下，开始梳理旧案的关键线索。赵小波在母亲的遗物中找到一张照片，照片中的人物与旧案有关，家庭矛盾进一步升级。王响母亲王母对王响的决定表示支持，但也提醒他要注意安全。</p>
+  <div class="events"><span class="ev">李永强承认参与旧案</span><span class="ev">赵小波发现关键照片</span><span class="ev">王响梳理旧案线索</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>线索再寻</h3>
+  </div>
+  <p>王响在陈志强的协助下，深入调查旧案，发现新线索。赵小波在母亲遗物中发现关键照片，引发家庭冲突。王响与陈志强关系加深，共同面对追查旧案的挑战。王响母亲王母对王响的决定表示支持，但也提醒他要注意安全。</p>
+  <div class="events"><span class="ev">王响与陈志强深入调查旧案</span><span class="ev">赵小波发现关键照片</span><span class="ev">王响与陈志强关系加深</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>线索再寻</h3>
+  </div>
+  <p>王响在陈志强的协助下，深入调查旧案，发现新线索。赵小波在母亲遗物中发现关键照片，引发家庭冲突。王响与陈志强关系加深，共同面对追查旧案的挑战。王响母亲王母对王响的执着表示担忧，担心他为此付出太多。</p>
+  <div class="events"><span class="ev">王响发现新线索</span><span class="ev">赵小波发现关键照片</span><span class="ev">王响与陈志强关系加深</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>照片揭疑云</h3>
+  </div>
+  <p>赵小波在母亲遗物中发现旧案关键照片，引发家庭冲突。王响与陈志强深入调查，发现新线索。王母对王响的追查表示支持，但担忧其安全。李慧芳透露李永强曾提到过旧案，但具体细节不明。</p>
+  <div class="events"><span class="ev">赵小波发现关键照片</span><span class="ev">王响与陈志强深入调查</span><span class="ev">王母支持王响追查</span><span class="ev">李慧芳透露李永强提及旧案</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>遗物中的秘密</h3>
+  </div>
+  <p>赵小波在母亲遗物中发现旧案关键照片，引发家庭冲突。王响与陈志强深入调查，发现新线索。王母对王响的追查表示支持，但担忧其安全。李慧芳透露李永强曾提到过旧案，但具体细节不明。赵父对赵小波的发现表示惊讶，并试图安慰。</p>
+  <div class="events"><span class="ev">赵小波发现关键照片</span><span class="ev">王响与陈志强深入调查</span><span class="ev">王母支持王响追查</span><span class="ev">李慧芳透露李永强提及旧案</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>关键证据浮现</h3>
+  </div>
+  <p>王响和陈志强在废弃工厂中发现旧案的关键证据，赵小波在母亲遗物中找到重要线索，李慧芳透露李永强曾提及旧案，三人决定共同追查真相。</p>
+  <div class="events"><span class="ev">王响发现关键证据</span><span class="ev">赵小波找到重要线索</span><span class="ev">李慧芳透露李永强提及旧案</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>王响和陈志强在废弃工厂中发现旧案的关键证据，赵小波在母亲遗物中找到重要线索，李慧芳透露李永强曾提及旧案，三人决定共同追查真相。王响与李永强对峙，李永强最终承认罪行，但拒绝透露同谋。王响等人继续调查，发现更多受害者。王母对王响表示支持，但担忧其安全。</p>
+  <div class="events"><span class="ev">王响发现关键证据</span><span class="ev">李永强承认罪行</span><span class="ev">王响继续调查</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>真相再探</h3>
+  </div>
+  <p>王响和陈志强深入调查，发现李永强曾参与旧案，但李拒绝透露更多信息。赵小波在母亲遗物中发现关键证据，引发家庭矛盾。王响与李永强对峙，李最终承认罪责。</p>
+  <div class="events"><span class="ev">王响深入调查李永强 involvement</span><span class="ev">赵小波发现关键证据</span><span class="ev">王响与李永强对峙，李承认罪责</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>真相的裂痕</h3>
+  </div>
+  <p>王响和李永强对峙，李永强承认罪责，但拒绝透露更多信息。赵小波在母亲遗物中发现关键证据，家庭矛盾激化。王响和陈志强深入调查，寻找更多线索。</p>
+  <div class="events"><span class="ev">李永强承认参与旧案</span><span class="ev">赵小波发现关键证据</span><span class="ev">家庭矛盾激化</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>真相的阴影</h3>
+  </div>
+  <p>王响和陈志强在废弃工厂中发现旧案的关键证据，赵小波在母亲遗物中发现重要线索，李慧芳透露李永强曾提及旧案，三人决定共同追查真相。王响与李永强对峙，李永强最终承认罪责，但拒绝透露更多信息。赵小波在母亲遗物中发现关键证据，家庭矛盾激化。王响和陈志强深入调查，寻找更多线索。</p>
+  <div class="events"><span class="ev">王响发现旧案线索</span><span class="ev">赵小波发现母亲遗物线索</span><span class="ev">李慧芳透露李永强提及旧案</span><span class="ev">李永强承认罪责拒绝透露更多信息</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>真相的曙光</h3>
+  </div>
+  <p>王响和陈志强在废弃工厂中发现旧案的关键证据，赵小波在母亲遗物中发现重要线索，李慧芳透露李永强曾提及旧案，三人决定共同追查真相。王响与李永强对峙，李永强最终承认罪责，但拒绝透露更多信息。王响和陈志强深入调查，寻找更多线索。</p>
+  <div class="events"><span class="ev">王响发现关键证据</span><span class="ev">赵小波发现重要线索</span><span class="ev">李慧芳提供关键信息</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>旧案再探</h3>
+  </div>
+  <p>王响和李永强在工厂仓库中寻找线索，发现了一封被隐藏的信件，信件中提到了一起未解的命案。赵小波在母亲的鼓励下，开始收集关于命案的资料。陈志强帮助王响分析信件内容，三人决定进一步调查。</p>
+  <div class="events"><span class="ev">发现隐藏信件</span><span class="ev">收集命案资料</span><span class="ev">分析信件内容</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>信件揭示命案疑云</h3>
+  </div>
+  <p>王响和陈志强在工厂仓库发现隐藏信件，信件内容揭示一起未解命案。赵小波在母亲遗物中找到旧案线索，陈志强分析信件，发现关键信息。李慧芳帮助赵小波整理资料，三人讨论旧案与家族的联系。李永强对王响坦白参与旧案，但拒绝透露更多细节。王响决定继续追查，揭开真相。</p>
+  <div class="events"><span class="ev">发现隐藏信件</span><span class="ev">赵小波找到旧案线索</span><span class="ev">陈志强分析信件</span><span class="ev">李慧芳整理资料</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>王响和陈志强深入调查，在废弃工厂中发现旧案关键证据。赵小波在母亲遗物中找到重要线索，李慧芳提供关键信息。三人分析信件，发现命案疑云。王响与李永强对峙，李永强最终承认罪行，但拒绝透露更多细节。</p>
+  <div class="events"><span class="ev">王响发现旧案证据</span><span class="ev">赵小波找到母亲遗物线索</span><span class="ev">李慧芳提供关键信息</span><span class="ev">李永强承认罪行</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>旧案真相浮出水面</h3>
+  </div>
+  <p>王响和陈志强继续追查，在废弃工厂中发现关键证据。赵小波在母亲遗物中找到旧案线索，李慧芳提供关键信息。三人分析信件，发现命案疑云。王响与李永强对峙，李永强最终承认参与旧案，但拒绝透露更多。王响和李慧芳决定继续寻找更多证据。</p>
+  <div class="events"><span class="ev">发现关键证据</span><span class="ev">找到旧案线索</span><span class="ev">李永强承认参与旧案</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>线索重现</h3>
+  </div>
+  <p>王响和陈志强在废弃厂房中发现重要线索，一张旧照片揭示出命案的关键人物。李慧芳在学业上取得进步，但对家庭问题心有余悸。赵小波在调查中遭遇困难，家庭关系因此紧张。</p>
+  <div class="events"><span class="ev">发现旧照片</span><span class="ev">李慧芳学业进步</span><span class="ev">赵小波调查受阻</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>真相边缘</h3>
+  </div>
+  <p>王响和陈志强在废弃厂房中找到关键人物照片，揭示命案关键。李慧芳学业进步，但对家庭问题心有余悸。赵小波调查遇阻，家庭关系紧张。王响与李永强对峙，李永强最终承认参与旧案。</p>
+  <div class="events"><span class="ev">王响发现关键照片</span><span class="ev">李慧芳学业进步</span><span class="ev">赵小波调查遇阻</span><span class="ev">李永强承认参与旧案</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>王响和陈志强在废弃厂房中发现关键人物照片，揭示命案关键。李慧芳学业进步，但对家庭问题心有余悸。赵小波调查遇阻，家庭关系紧张。王响与李永强对峙，李永强最终承认参与旧案。</p>
+  <div class="events"><span class="ev">关键照片发现”，“李慧芳学业进步”，“赵小波调查受阻”，“李</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>警方最终锁定凶手，受害者得到正名。王响等人经历了艰辛的追查，但也付出了青春和家庭的代价。李慧芳在学业和情感上取得成长，开始面对未来。</p>
+  <div class="events"><span class="ev">凶手被锁定</span><span class="ev">受害者得到正名</span><span class="ev">李慧芳成长</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第3集</td><td>王响发现旧案线索，决定追查</td></tr><tr><td>第6集</td><td>李永强承认参与旧案，但拒绝透露更多</td></tr><tr><td>第9集</td><td>赵小波发现母亲与旧案有关，引发家庭冲突</td></tr><tr><td>第11集</td><td>王响等人找到关键证据，接近真相</td></tr><tr><td>第12集</td><td>真相大白，受害者得到正名，凶手受到惩罚</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">悬疑追查</span><span class="theme">家庭情感</span><span class="theme">时代变迁</span><span class="theme">青春回忆</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">旧案真相大白，受害者得到正名，但王响等人也付出了青春和家庭的代价。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-30 17:00 · 模型 glm-4-air,glm-4-flash · 共 24 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

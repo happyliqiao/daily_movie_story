@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>利维坦 · 分段故事梗概 · 2026-12-24</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>利维坦<span class="year">2014</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-24</span><span class="chip">电影</span><span class="chip">俄罗斯</span><span class="chip">剧情/社会</span><span class="chip">2014</span><span class="chip">电影片长约 120 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">俄罗斯小镇当代</span></div>
+    <div class="logline">小镇男子为房产抗争，面对腐败与无力感，家庭破裂。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">房产被侵</a></li>
+<li><a href="#seg2">法律诉讼徒劳无功</a></li>
+<li><a href="#seg3">法庭败诉</a></li>
+<li><a href="#seg4">律师败诉</a></li>
+<li><a href="#seg5">绝望之中寻求支持</a></li>
+<li><a href="#seg6">市长受贿暴露</a></li>
+<li><a href="#seg7">市长威胁</a></li>
+<li><a href="#seg8">绝望的求助</a></li>
+<li><a href="#seg9">律师再战败诉</a></li>
+<li><a href="#seg10">律师徒劳无功</a></li>
+<li><a href="#seg11">法庭无果</a></li>
+<li><a href="#seg12">审判结束，生活重归寂静</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">安德烈</span><span class="r">主角</span></div><div class="d">小镇房产所有者，正义感强</div></div>
+<div class="person"><div><span class="n">市长</span><span class="r">对手</span></div><div class="d">腐败市长，强占安德烈房产</div></div>
+<div class="person"><div><span class="n">律师</span><span class="r">关键配角</span></div><div class="d">为安德烈辩护，但无力回天</div></div>
+<div class="person"><div><span class="n">妻子</span><span class="r">关键配角</span></div><div class="d">支持丈夫，最终离他而去</div></div>
+<div class="person"><div><span class="n">儿子</span><span class="r">关键配角</span></div><div class="d">安德烈与妻子之子，见证家庭破裂</div></div>
+<div class="person"><div><span class="n">警察</span><span class="r">关键配角</span></div><div class="d">表面公正，实则受贿</div></div>
+<div class="person"><div><span class="n">邻居</span><span class="r">关键配角</span></div><div class="d">同情安德烈，但无力帮助</div></div>
+<div class="person"><div><span class="n">法官</span><span class="r">关键配角</span></div><div class="d">审理案件，但受市长影响</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">抗争开始</span><span class="ds">安德烈发现房产被侵占，开始法律抗争</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">家庭破裂</span><span class="ds">法律抗争无果，家庭关系破裂</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">绝望挣扎</span><span class="ds">安德烈陷入绝望，但仍试图自救</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">真相大白</span><span class="ds">市长腐败行为被揭露，但已无力回天</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局</span><span class="ds">安德烈接受现实，生活陷入困境</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>房产被侵</h3>
+  </div>
+  <p>安德烈发现自家房产被市长强占，他怒不可遏，但面对市长的权势感到无助，决定开始法律抗争。律师前来提供帮助，但表示胜诉希望渺茫。安德烈的妻子担忧不已，儿子目睹了这一切。警察在门口巡逻，邻居们窃窃私语。事件1：安德烈发现房产被侵，事件2：律师告知胜诉希望渺茫，事件3：妻子担忧不已</p>
+  
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>法律诉讼徒劳无功</h3>
+  </div>
+  <p>安德烈与律师一同前往法庭，试图争取胜诉。律师在庭上据理力争，但法官明显偏向市长。最终，法庭判决安德烈败诉，他的房产被正式剥夺。安德烈失望至极，妻子在法庭外焦急等待，儿子紧紧握住他的手，试图给予安慰。邻居们纷纷摇头，表示无力帮助。警察在旁边巡视，看似公正，却无人敢去质问。</p>
+  <div class="events"><span class="ev">律师辩护无果</span><span class="ev">法庭判决败诉</span><span class="ev">家庭陷入绝望</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>法庭败诉</h3>
+  </div>
+  <p>安德烈与律师在法庭上据理力争，但法官明显偏向市长。法庭判决安德烈败诉，他的房产被正式剥夺。安德烈失望至极，妻子在法庭外焦急等待，邻居们也纷纷表示同情，但无人能提供实质帮助。律师无奈地告诉安德烈，胜诉无望，建议他接受现实。安德烈在绝望中，只能黯然离开法庭，返回家中。</p>
+  <div class="events"><span class="ev">法庭判决败诉</span><span class="ev">妻子焦急等待</span><span class="ev">邻居表示同情</span><span class="ev">律师建议接受现实</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>律师败诉</h3>
+  </div>
+  <p>律师在法庭上竭力为安德烈辩护，但法官明显偏袒市长。最终，法庭判决安德烈败诉，他的房产被正式剥夺。安德烈情绪崩溃，在法庭上大声抗议，被警察带走。妻子在法庭外焦急等待，最终得知败诉的消息，悲痛欲绝。律师无奈地告诉安德烈，胜诉无望，但会尽力为他争取一些补偿。</p>
+  <div class="events"><span class="ev">法庭判决安德烈败诉</span><span class="ev">安德烈情绪崩溃被警察带走</span><span class="ev">妻子得知败诉消息悲痛欲绝</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>绝望之中寻求支持</h3>
+  </div>
+  <p>安德烈败诉后，情绪低落至极。他回到家中，试图向妻子寻求安慰，却发现她已经离开。邻居前来安慰他，但无力帮助。安德烈感到绝望，他找到警察，希望得到一些法律上的建议。警察虽然表面上表示同情，但实际上也无可奈何。安德烈在绝望中感到孤立无援，他开始意识到自己的抗争似乎没有出路。</p>
+  <div class="events"><span class="ev">安德烈妻子离开</span><span class="ev">邻居安慰安德烈</span><span class="ev">警察提供无望建议</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>市长受贿暴露</h3>
+  </div>
+  <p>安德烈在绝望中寻求支持，邻居前来安慰他，但无力帮助。安德烈感到绝望，他找到警察，希望得到一些法律上的建议。警察虽表示同情，却也无能为力。安德烈在街头漫无目的地游荡，目睹市长受贿的丑行被一名记者曝光，他意识到腐败的普遍性，但自己的抗争似乎无望。</p>
+  <div class="events"><span class="ev">警察无力回天</span><span class="ev">目睹市长受贿</span><span class="ev">记者曝光腐败</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>市长威胁</h3>
+  </div>
+  <p>安德烈在绝望中寻求支持，邻居前来安慰他，但无力帮助。安德烈感到绝望，他找到警察，希望得到一些法律上的建议。警察虽表示同情，却也无能为力。安德烈在街头漫无目的地游荡，无意中目睹市长受贿的丑行，他决定暗中收集证据。同时，市长察觉到安德烈的怀疑，警告他不要胡来。</p>
+  <div class="events"><span class="ev">安德烈目睹市长受贿</span><span class="ev">市长警告安德烈</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>绝望的求助</h3>
+  </div>
+  <p>安德烈在绝望中找到警察寻求帮助，希望得到法律建议。警察虽表示同情，却也无能为力。安德烈在街头漫无目的地游荡，最终回到家中，发现妻子留下的字条，决定独自面对困境。他开始整理房产文件，准备再次上诉。</p>
+  <div class="events"><span class="ev">安德烈寻求警察帮助</span><span class="ev">警察表示同情却无能为力</span><span class="ev">安德烈回到家中发现妻子字条</span><span class="ev">安德烈决定独自面对困境</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>律师再战败诉</h3>
+  </div>
+  <p>律师尝试再次为安德烈上诉，但法院仍判决败诉，法官受到市长指使，无法公正审理。安德烈情绪崩溃，在法庭上大声疾呼正义，但无济于事。律师无奈，只能告知安德烈，这场斗争似乎已经无望。</p>
+  <div class="events"><span class="ev">律师上诉败诉</span><span class="ev">法官受市长指使</span><span class="ev">安德烈情绪崩溃</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:30–01:40</span>
+    <h3>律师徒劳无功</h3>
+  </div>
+  <p>律师为安德烈再次上诉，但法官仍然判决败诉，法官受市长影响无法公正审理。安德烈在法庭上情绪崩溃，大声疾呼正义，无济于事。律师告知安德烈，这场斗争已无胜算，建议他考虑其他出路。安德烈回到家，发现妻子留下的字条，决定独自面对困境。邻居前来安慰，表示同情，但无力帮助。安德烈在绝望中寻求支持，但得到的只有无力感。</p>
+  <div class="events"><span class="ev">律师上诉失败</span><span class="ev">法官受市长影响”，“安德烈情绪崩溃”，“妻子离开，留下字条”</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:40–01:50</span>
+    <h3>法庭无果</h3>
+  </div>
+  <p>安德烈情绪崩溃，在法庭上大声疾呼正义，无济于事。律师告知安德烈，这场斗争已无胜算，建议他考虑现实。安德烈拒绝律师的建议，决定继续抗争到底。法官受市长影响，无法公正审理。律师无奈，只能黯然离去。</p>
+  <div class="events"><span class="ev">安德烈情绪崩溃</span><span class="ev">律师建议安德烈接受现实</span><span class="ev">安德烈拒绝律师建议</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:50–02:00</span>
+    <h3>审判结束，生活重归寂静</h3>
+  </div>
+  <p>安德烈在绝望中离开法庭，律师劝他不要放弃，但安德烈已心力交瘁，决定接受现实。妻子在法院外等候，看到安德烈的失败，她默默离去，留下安德烈独自面对生活。邻居前来安慰，但安德烈已经失去信心。夜晚，安德烈在家中默默饮酒，儿子在旁沉默不语，家庭的重担和生活的压力让这个家变得支离破碎。</p>
+  <div class="events"><span class="ev">安德烈败诉，律师劝其放弃上诉</span><span class="ev">妻子在法院外默默离去</span><span class="ev">邻居前来安慰，但安德烈失去信心</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>市长宣布侵占安德烈房产</td></tr><tr><td>约第45分钟</td><td>律师告知安德烈败诉</td></tr><tr><td>约第75分钟</td><td>妻子因压力过大而离开</td></tr><tr><td>约第105分钟</td><td>市长腐败行为被揭露</td></tr><tr><td>约第120分钟</td><td>安德烈接受现实，生活陷入困境</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">正义与腐败</span><span class="theme">家庭与个人</span><span class="theme">法律与社会</span><span class="theme">绝望与抗争</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">安德烈在绝望中接受现实，生活陷入困境，但他的抗争成为小镇居民的觉醒契机。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-24 16:26 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

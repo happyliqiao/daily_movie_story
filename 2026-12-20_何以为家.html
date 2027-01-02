@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>何以为家 · 分段故事梗概 · 2026-12-20</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>何以为家<span class="year">2018</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-20</span><span class="chip">电影</span><span class="chip">黎巴嫩</span><span class="chip">剧情/现实</span><span class="chip">2018</span><span class="chip">电影片长约 110 分钟，按每 10 分钟一段切分，共 11 段</span><span class="chip">黎巴嫩贫困区</span></div>
+    <div class="logline">贫苦少年赞恩控告生父母，揭示生存困境。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 11 段</h2>
+      <ol><li><a href="#seg1">赞恩的童年</a></li>
+<li><a href="#seg2">打工途中遇险</a></li>
+<li><a href="#seg3">玛丽病情恶化</a></li>
+<li><a href="#seg4">法庭审理</a></li>
+<li><a href="#seg5">律师辩护</a></li>
+<li><a href="#seg6">法庭辩论</a></li>
+<li><a href="#seg7">玛丽病情恶化</a></li>
+<li><a href="#seg8">法庭证词</a></li>
+<li><a href="#seg9">医疗援助</a></li>
+<li><a href="#seg10">玛丽病危救治</a></li>
+<li><a href="#seg11">玛丽病危救治</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">赞恩</span><span class="r">主角</span></div><div class="d">贫困家庭中的孩子，勇敢控告父母</div></div>
+<div class="person"><div><span class="n">玛丽</span><span class="r">关键配角</span></div><div class="d">赞恩的母亲，生活所迫</div></div>
+<div class="person"><div><span class="n">约瑟夫</span><span class="r">关键配角</span></div><div class="d">赞恩的父亲，酒鬼</div></div>
+<div class="person"><div><span class="n">拉希德</span><span class="r">关键配角</span></div><div class="d">赞恩的朋友，同样遭遇不幸</div></div>
+<div class="person"><div><span class="n">律师</span><span class="r">关键配角</span></div><div class="d">为赞恩辩护，揭开家庭真相</div></div>
+<div class="person"><div><span class="n">法官</span><span class="r">关键配角</span></div><div class="d">审理赞恩案件，见证家庭悲剧</div></div>
+<div class="person"><div><span class="n">社会工作者</span><span class="r">关键配角</span></div><div class="d">关注儿童权益，努力改善状况</div></div>
+<div class="person"><div><span class="n">邻居</span><span class="r">关键配角</span></div><div class="d">见证赞恩的苦难，提供帮助</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">家庭困境</span><span class="ds">赞恩在贫困家庭中成长，承受生活压力</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">控告父母</span><span class="ds">赞恩控告父母，寻求法律援助</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">法庭审理</span><span class="ds">法庭审理赞恩案件，揭示家庭真相</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">社会关注</span><span class="ds">社会关注儿童权益，努力改善贫困家庭状况</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局反思</span><span class="ds">赞恩案件引发社会反思，关注儿童生存环境</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>赞恩的童年</h3>
+  </div>
+  <p>赞恩在黎巴嫩贫困区的一个小屋里出生，母亲玛丽独自抚养他，生活艰辛。赞恩从小帮母亲做家务，分担家庭负担。一天，玛丽带着赞恩去打工，途中赞恩不慎跌倒受伤，玛丽焦急地照顾他。然而，生活的重压让玛丽不得不再次外出工作，将赞恩留在家中。</p>
+  <div class="events"><span class="ev">赞恩出生在贫困区</span><span class="ev">玛丽独自抚养赞恩</span><span class="ev">赞恩帮助母亲做家务</span><span class="ev">赞恩跌倒受伤，玛丽照顾他</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>打工途中遇险</h3>
+  </div>
+  <p>玛丽带着赞恩去打工，途中赞恩不慎跌倒受伤，玛丽焦急地扶起他。他们找到一家工地，玛丽开始工作，赞恩则在一旁玩耍。然而，工地环境恶劣，赞恩好奇地触摸了高压电线，玛丽及时发现并迅速将他拉离危险。赞恩受到惊吓，玛丽则担心不已，她决定提前结束工作，带着赞恩回家。回到家中，玛丽为赞恩处理伤口，并安慰他。</p>
+  <div class="events"><span class="ev">赞恩跌倒受伤</span><span class="ev">玛丽带赞恩去工地</span><span class="ev">赞恩触摸高压电线</span><span class="ev">玛丽救赞恩</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>玛丽病情恶化</h3>
+  </div>
+  <p>玛丽病情恶化，赞恩焦急地为她擦拭额头，同时努力寻找治疗方法。在邻居的帮助下，赞恩带着玛丽前往诊所，但医生表示无能为力。赞恩在绝望中回到家中，发现约瑟夫醉酒回家，他愤怒地责问父亲，但约瑟夫却对此漠不关心。赞恩在深夜中独自哭泣，对生活感到绝望。</p>
+  <div class="events"><span class="ev">玛丽病情恶化</span><span class="ev">赞恩带玛丽就医</span><span class="ev">医生表示无能为力</span><span class="ev">约瑟夫醉酒回家</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>法庭审理</h3>
+  </div>
+  <p>法庭审理赞恩的案件，律师详细陈述了赞恩的遭遇，法官和旁听者都被赞恩的故事深深触动。赞恩在法庭上讲述了自己的经历，他的勇敢和坚强赢得了人们的同情。社会工作者也到场，关注赞恩的权益。</p>
+  <div class="events"><span class="ev">法庭审理开始</span><span class="ev">律师陈述遭遇</span><span class="ev">赞恩讲述经历</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>律师辩护</h3>
+  </div>
+  <p>律师为赞恩辩护，强调其成长环境的残酷，并展示玛丽为家庭付出的努力。法官对案件产生同情，社会工作者提出关注儿童权益。玛丽病情加剧，赞恩焦急不安。</p>
+  <div class="events"><span class="ev">律师强调环境残酷</span><span class="ev">法官产生同情</span><span class="ev">社会工作者关注儿童权益</span><span class="ev">玛丽病情加剧</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>法庭辩论</h3>
+  </div>
+  <p>律师继续为赞恩辩护，强调其遭受的不公和苦难，法官对案件产生同情。社会工作者提出关注儿童权益。玛丽病情加剧，赞恩焦急不安。律师提出让玛丽出庭作证，玛丽在法庭上讲述了自己的经历，她的泪水引起了所有人的共鸣。法官宣布休庭，表示将重新审理此案。</p>
+  <div class="events"><span class="ev">律师强调苦难</span><span class="ev">玛丽出庭作证</span><span class="ev">法官宣布休庭</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>玛丽病情恶化</h3>
+  </div>
+  <p>玛丽在法庭上讲述了自己的困境，病情加剧让她无法承受。赞恩焦急不安，担心母亲的状况。法官和旁听者对玛丽的遭遇表示同情。社会工作者提议尽快为玛丽提供医疗援助。律师提出让玛丽暂时休庭治疗，以便她能够出庭作证。玛丽在家人和社会工作者的支持下，同意休庭治疗。</p>
+  <div class="events"><span class="ev">玛丽病情加剧</span><span class="ev">律师提议休庭治疗</span><span class="ev">玛丽同意休庭治疗</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>法庭证词</h3>
+  </div>
+  <p>玛丽在法庭上详细描述了家庭困境，她的病情进一步恶化，赞恩焦急地守护在她身边。律师请求法官考虑玛丽的健康状况，法官表示同情。社会工作者提议立即为玛丽提供医疗援助。律师提议让玛丽出庭作证，玛丽在法庭上讲述了自己的苦难，她的证词让法庭对案件有了更深的了解。</p>
+  <div class="events"><span class="ev">玛丽病情加剧</span><span class="ev">律师请求考虑玛丽状况</span><span class="ev">社会工作者提议提供医疗援助</span><span class="ev">玛丽出庭作证</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>医疗援助</h3>
+  </div>
+  <p>玛丽病情恶化，无法继续陈述，赞恩请求法官立即提供医疗援助。法官下令暂停审理，社会工作者安排救护车将玛丽送往医院。律师和社会工作者讨论后续治疗方案。</p>
+  <div class="events"><span class="ev">玛丽病情恶化</span><span class="ev">法官下令暂停审理</span><span class="ev">社会工作者安排救护车</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:30–01:40</span>
+    <h3>玛丽病危救治</h3>
+  </div>
+  <p>玛丽病情恶化，无法继续陈述，赞恩请求法官立即提供医疗援助。法官下令暂停审理，社会工作者安排救护车将玛丽送往医院。律师和社会工作者讨论后续治疗方案。玛丽被紧急送往医院，医生全力抢救。赞恩焦急等待，律师与社会工作者商讨治疗方案。</p>
+  <div class="events"><span class="ev">玛丽病情恶化</span><span class="ev">法官下令暂停审理</span><span class="ev">社会工作者安排救护车</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:40–01:50</span>
+    <h3>玛丽病危救治</h3>
+  </div>
+  <p>玛丽病情恶化，社会工作者安排救护车将她紧急送往医院。律师和社会工作者讨论后续治疗方案。赞恩焦急地守护在玛丽身边，玛丽病情稳定下来。法官宣布休庭，案件待定。律师与赞恩讨论可能的解决方案。</p>
+  <div class="events"><span class="ev">玛丽紧急送往医院</span><span class="ev">律师讨论治疗方案</span><span class="ev">法官宣布休庭</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>赞恩控告父母，寻求法律帮助</td></tr><tr><td>约第45分钟</td><td>法庭审理开始，揭示家庭真相</td></tr><tr><td>约第60分钟</td><td>法官判决，引发社会关注</td></tr><tr><td>约第80分钟</td><td>社会工作者介入，改善贫困家庭状况</td></tr><tr><td>约第105分钟</td><td>赞恩案件引发社会反思，关注儿童生存环境</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">贫困</span><span class="theme">家庭责任</span><span class="theme">儿童权益</span><span class="theme">社会反思</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">赞恩案件引发社会关注，儿童权益得到改善，但贫困家庭问题仍待解决。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-20 06:15 · 模型 glm-4-air,glm-4-flash · 共 11 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

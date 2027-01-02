@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狩猎 · 分段故事梗概 · 2026-12-22</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>狩猎<span class="year">2012</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-22</span><span class="chip">电影</span><span class="chip">丹麦</span><span class="chip">剧情/社会</span><span class="chip">2012</span><span class="chip">电影片长约 95 分钟，按每 10 分钟一段切分，共 10 段</span><span class="chip">丹麦小镇，现代</span></div>
+    <div class="logline">幼儿园教师卢卡斯被误指性侵，面对社区审判，生活陷入崩溃。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 10 段</h2>
+      <ol><li><a href="#seg1">指控风暴</a></li>
+<li><a href="#seg2">社区审判升级</a></li>
+<li><a href="#seg3">警方调查深入</a></li>
+<li><a href="#seg4">律师介入调查</a></li>
+<li><a href="#seg5">律师质疑证据</a></li>
+<li><a href="#seg6">法庭交锋</a></li>
+<li><a href="#seg7">法庭辩论升级</a></li>
+<li><a href="#seg8">真相揭露</a></li>
+<li><a href="#seg9">法庭辩论升级</a></li>
+<li><a href="#seg10">审判落幕</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">卢卡斯</span><span class="r">主角</span></div><div class="d">幼儿园教师，无辜被指控</div></div>
+<div class="person"><div><span class="n">玛格丽特</span><span class="r">对手</span></div><div class="d">社区领袖，推动审判</div></div>
+<div class="person"><div><span class="n">彼得</span><span class="r">关键配角</span></div><div class="d">卢卡斯的朋友，支持他</div></div>
+<div class="person"><div><span class="n">安娜</span><span class="r">关键配角</span></div><div class="d">卢卡斯的前女友，提供关键证据</div></div>
+<div class="person"><div><span class="n">艾拉</span><span class="r">关键配角</span></div><div class="d">卢卡斯的学生，提供误解的源头</div></div>
+<div class="person"><div><span class="n">海因里希</span><span class="r">关键配角</span></div><div class="d">社区医生，见证事件发生</div></div>
+<div class="person"><div><span class="n">海德</span><span class="r">关键配角</span></div><div class="d">律师，为卢卡斯辩护</div></div>
+<div class="person"><div><span class="n">玛格丽特的丈夫</span><span class="r">关键配角</span></div><div class="d">社区成员，对卢卡斯有偏见</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">指控与审判</span><span class="ds">卢卡斯被指控性侵，社区开始审判</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">真相与挣扎</span><span class="ds">卢卡斯寻求真相，同时生活陷入困境</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">揭露与反击</span><span class="ds">真相逐渐揭露，卢卡斯反击不公</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">审判与后果</span><span class="ds">审判结果揭晓，社区面临反思</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>指控风暴</h3>
+  </div>
+  <p>卢卡斯在幼儿园正常上课，突然接到警察电话，被告知被指控性侵。社区领袖玛格丽特带领一群家长到幼儿园，要求卢卡斯立即辞职。卢卡斯震惊不已，无法接受这个突如其来的指控。</p>
+  <div class="events"><span class="ev">卢卡斯被指控性侵</span><span class="ev">家长围攻幼儿园</span><span class="ev">卢卡斯要求辞职</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:19</span>
+    <h3>社区审判升级</h3>
+  </div>
+  <p>卢卡斯在警察局接受审问，警方收集证据；玛格丽特在社区发表讲话，指责卢卡斯，呼吁大家保持冷静；彼得和安娜在卢卡斯家中安慰他，安娜表示愿意提供帮助。</p>
+  <div class="events"><span class="ev">卢卡斯接受警方审问</span><span class="ev">玛格丽特社区发表讲话</span><span class="ev">彼得和安娜安慰卢卡斯</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:19–00:28</span>
+    <h3>警方调查深入</h3>
+  </div>
+  <p>卢卡斯在警察局接受审问，警方仔细询问事件经过。同时，玛格丽特在社区发表讲话，情绪激昂地指责卢卡斯。安娜和彼得陪伴卢卡斯，安慰他并鼓励他保持冷静。海德律师介入，开始搜集证据为卢卡斯辩护。</p>
+  <div class="events"><span class="ev">卢卡斯接受警方审问</span><span class="ev">玛格丽特社区指责卢卡斯</span><span class="ev">安娜彼得安慰卢卡斯</span><span class="ev">海德律师介入调查</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:28–00:38</span>
+    <h3>律师介入调查</h3>
+  </div>
+  <p>卢卡斯在警察局接受审问，警方详细记录事件经过。海德律师到场，与警方沟通，要求对证据进行严格审查。安娜在旁提供证词，强调事件的误会。海因里希医生回忆事件细节，证实卢卡斯清白。</p>
+  <div class="events"><span class="ev">律师海德介入调查</span><span class="ev">安娜提供证词</span><span class="ev">海因里希医生回忆细节</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:38–00:48</span>
+    <h3>律师质疑证据</h3>
+  </div>
+  <p>海德律师对警方收集的证据提出质疑，要求重新审查。同时，海因里希医生在法庭上证实了卢卡斯在案发时的不在场证明。安娜在法庭上为卢卡斯辩护，指出事件的误会。玛格丽特在旁听席上情绪激动，但无法改变审判的走向。</p>
+  <div class="events"><span class="ev">律师质疑证据</span><span class="ev">医生证实不在场</span><span class="ev">安娜法庭辩护</span><span class="ev">玛格丽特情绪激动</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:48–00:57</span>
+    <h3>法庭交锋</h3>
+  </div>
+  <p>海德律师在法庭上对证据提出质疑，要求重新审查。海因里希医生再次证实卢卡斯案发时不在场。玛格丽特情绪激动，坚持指控。安娜在法庭上为卢卡斯辩护，指出事件的误会。</p>
+  <div class="events"><span class="ev">律师质疑证据</span><span class="ev">医生证实不在场</span><span class="ev">玛格丽特坚持指控</span><span class="ev">安娜辩护指出误会</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">00:57–01:06</span>
+    <h3>法庭辩论升级</h3>
+  </div>
+  <p>海德律师在法庭上激烈辩论，强调证据不足，要求重新审理。玛格丽特情绪激动，坚持指控。安娜和海因里希医生继续为卢卡斯提供支持。卢卡斯在法庭上保持冷静，否认指控。</p>
+  <div class="events"><span class="ev">律师强调证据不足</span><span class="ev">玛格丽特坚持指控</span><span class="ev">安娜和医生支持卢卡斯</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:06–01:16</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>律师海德在法庭上揭露关键证据，指出安娜的证词存在重大误解。海因里希医生详细描述了案发当天的情景，证实卢卡斯的无辜。玛格丽特情绪崩溃，无法接受事实。卢卡斯在法庭上保持冷静，对指控进行否认。</p>
+  <div class="events"><span class="ev">海德律师揭露关键证据</span><span class="ev">海因里希医生证实卢卡斯不在场</span><span class="ev">玛格丽特情绪崩溃</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:16–01:26</span>
+    <h3>法庭辩论升级</h3>
+  </div>
+  <p>审判进入高潮，海德律师在法庭上激烈辩论，指出证据不足，社区偏见影响公正。安娜情绪失控，承认误解卢卡斯，海因里希医生再次强调卢卡斯不在现场。审判结果尚不明朗，社区陷入紧张气氛。</p>
+  <div class="events"><span class="ev">海德律师指出证据不足</span><span class="ev">安娜承认误解卢卡斯</span><span class="ev">海因里希医生强调卢卡斯不在现场</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:26–01:35</span>
+    <h3>审判落幕</h3>
+  </div>
+  <p>审判进入尾声，海德律师总结陈词，强调证据不足和社区偏见。玛格丽特情绪失控，承认错误。海因里希医生再次证实卢卡斯的无辜。卢卡斯在法庭上发表最后陈述，感谢朋友和家人的支持。审判长宣布休庭，等待最终判决。</p>
+  <div class="events"><span class="ev">海德律师总结陈词</span><span class="ev">玛格丽特承认错误</span><span class="ev">海因里希医生再次证实卢卡斯无辜</span><span class="ev">卢卡斯发表最后陈述</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>卢卡斯被指控性侵，社区开始审判</td></tr><tr><td>约第45分钟</td><td>安娜提供误解的源头，真相开始浮现</td></tr><tr><td>约第65分钟</td><td>海德律师揭露关键证据，卢卡斯反击</td></tr><tr><td>约第85分钟</td><td>审判结果揭晓，社区面临反思</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">流言与审判</span><span class="theme">真相与正义</span><span class="theme">社会与个人</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">卢卡斯虽被证明无罪，但生活已无法挽回，社区陷入沉默与反思。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-22 16:41 · 模型 glm-4-air,glm-4-flash · 共 10 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

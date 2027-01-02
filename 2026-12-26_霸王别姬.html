@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>霸王别姬 · 分段故事梗概 · 2026-12-26</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>霸王别姬<span class="year">1993</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-26</span><span class="chip">电影</span><span class="chip">中国</span><span class="chip">剧情/历史</span><span class="chip">1993</span><span class="chip">电影片长约 163 分钟，按每 10 分钟一段切分，共 16 段</span><span class="chip">20世纪中国</span></div>
+    <div class="logline">程蝶衣与段小楼，从京剧名角到命运悲剧。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 16 段</h2>
+      <ol><li><a href="#seg1">蝶衣拜师学艺</a></li>
+<li><a href="#seg2">蝶衣初登台亮相</a></li>
+<li><a href="#seg3">蝶衣戏班崭露头角</a></li>
+<li><a href="#seg4">蝶衣戏班崭露头角</a></li>
+<li><a href="#seg5">蝶衣初尝名角滋味</a></li>
+<li><a href="#seg6">蝶衣成名后生活变化</a></li>
+<li><a href="#seg7">蝶衣戏中受伤</a></li>
+<li><a href="#seg8">蝶衣舞台受伤</a></li>
+<li><a href="#seg9">蝶衣情绪失控</a></li>
+<li><a href="#seg10">蝶衣舞台康复</a></li>
+<li><a href="#seg11">蝶衣情绪崩溃</a></li>
+<li><a href="#seg12">蝶衣受伤坚持演出</a></li>
+<li><a href="#seg13">蝶衣情绪失控</a></li>
+<li><a href="#seg14">蝶衣幻觉加剧</a></li>
+<li><a href="#seg15">蝶衣幻觉加剧失控</a></li>
+<li><a href="#seg16">蝶衣的绝望呐喊</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">程蝶衣</span><span class="r">主角</span></div><div class="d">京剧名角，痴迷虞姬</div></div>
+<div class="person"><div><span class="n">段小楼</span><span class="r">主角</span></div><div class="d">京剧名角，与蝶衣情同手足</div></div>
+<div class="person"><div><span class="n">菊仙</span><span class="r">关键配角</span></div><div class="d">蝶衣的知己，小楼的妻子</div></div>
+<div class="person"><div><span class="n">袁四爷</span><span class="r">关键配角</span></div><div class="d">富商，蝶衣的恩人</div></div>
+<div class="person"><div><span class="n">小楼妻子</span><span class="r">关键配角</span></div><div class="d">小楼的妻子，蝶衣的养母</div></div>
+<div class="person"><div><span class="n">小豆子</span><span class="r">关键配角</span></div><div class="d">蝶衣的徒弟，后来的京剧名角</div></div>
+<div class="person"><div><span class="n">国民党军官</span><span class="r">关键配角</span></div><div class="d">战争时期的侵略者</div></div>
+<div class="person"><div><span class="n">文化大革命群众</span><span class="r">关键配角</span></div><div class="d">批斗程蝶衣的群众</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">少年学戏</span><span class="ds">蝶衣和小楼拜师学艺，蝶衣痴迷虞姬</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">成名之路</span><span class="ds">蝶衣和小楼成为名角，蝶衣与菊仙的爱情</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">战乱分离</span><span class="ds">战乱中，蝶衣和小楼分离，各自经历磨难</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">重逢与背叛</span><span class="ds">重逢后，蝶衣和小楼的关系因政治和爱情而复杂</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">悲剧收场</span><span class="ds">文革中，蝶衣和小楼走向悲剧的结局</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>蝶衣拜师学艺</h3>
+  </div>
+  <p>程蝶衣被母亲送进京郊戏班，开始了他的京剧生涯。在戏班中，他表现出惊人的天赋，尤其是对虞姬角色的痴迷。蝶衣在师傅的指导下，刻苦练习，不久便在戏班中崭露头角。与此同时，他与同班的段小楼结下了深厚的友谊，两人共同追求京剧艺术的极致。</p>
+  <div class="events"><span class="ev">蝶衣被母亲送进戏班</span><span class="ev">蝶衣在戏班中表现出天赋</span><span class="ev">蝶衣与段小楼结下友谊</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>蝶衣初登台亮相</h3>
+  </div>
+  <p>蝶衣在师傅的推荐下，首次登台演出《霸王别姬》，他扮演虞姬，表演深情而凄美，赢得了满堂喝彩。然而，在表演过程中，蝶衣因过于投入，不慎摔倒，导致戏服撕裂，场面一度尴尬。师傅和观众们纷纷安慰他，但蝶衣却因此更加坚定了要成为一代名角的决心。</p>
+  <div class="events"><span class="ev">蝶衣首次登台演出</span><span class="ev">表演中不慎摔倒</span><span class="ev">戏服撕裂，场面尴尬</span><span class="ev">蝶衣更加坚定了成为名角决心</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:31</span>
+    <h3>蝶衣戏班崭露头角</h3>
+  </div>
+  <p>蝶衣在戏班中因天赋异禀，刻苦练习，逐渐崭露头角。他模仿京剧名角，将虞姬角色演绎得淋漓尽致，戏班中的其他艺人开始对他刮目相看。一天，戏班举行了一场内部演出，蝶衣被选中出演《霸王别姬》中的虞姬，他的表演赢得了戏班同仁的赞赏。然而，在排练过程中，蝶衣不慎摔倒，戏服撕裂，但他毫不气馁，坚持完成排练。</p>
+  <div class="events"><span class="ev">蝶衣戏班崭露头角</span><span class="ev">刻苦练习，天赋异禀</span><span class="ev">内部演出中出演虞姬</span><span class="ev">不慎摔倒，戏服撕裂</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:41</span>
+    <h3>蝶衣戏班崭露头角</h3>
+  </div>
+  <p>蝶衣在戏班中因天赋异禀，刻苦练习，逐渐崭露头角。他模仿京剧名角，将虞姬角色演绎得淋漓尽致，戏班中的其他艺人开始对他刮目相看。一天，戏班举行了一场内部演出，蝶衣被安排出演《霸王别姬》，他的表演深情而凄美，赢得了戏班内外的赞誉。然而，在表演过程中，蝶衣因过于投入，不慎摔倒，导致戏服撕裂，场面一度尴尬。师傅及时上前为他遮挡，才避免了更大的尴尬。此后，蝶衣的名声在戏班内外迅速传开，他开始受到更多关注。</p>
+  <div class="events"><span class="ev">蝶衣戏班崭露头角</span><span class="ev">表演《霸王别姬》</span><span class="ev">戏服撕裂，场面尴尬</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:41–00:51</span>
+    <h3>蝶衣初尝名角滋味</h3>
+  </div>
+  <p>蝶衣首次登台演出后，戏班生意兴隆。蝶衣在后台与段小楼分享喜悦，段小楼鼓励蝶衣继续努力。戏班主为庆祝蝶衣成名，设宴款待众人。袁四爷在宴会上对蝶衣赞赏有加，提议让蝶衣主演《霸王别姬》。蝶衣激动地答应，并开始准备排练。菊仙为蝶衣加油打气，两人感情更加深厚。</p>
+  <div class="events"><span class="ev">蝶衣首次登台演出受欢迎</span><span class="ev">戏班生意兴隆</span><span class="ev">段小楼鼓励蝶衣</span><span class="ev">戏班主设宴庆祝</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:51–01:01</span>
+    <h3>蝶衣成名后生活变化</h3>
+  </div>
+  <p>蝶衣成名后，戏班生意兴隆，戏班主设宴庆祝。袁四爷在宴会上对蝶衣赞赏有加，提议让蝶衣扮演《贵妃醉酒》中的杨玉环。蝶衣在段小楼的鼓励下，开始尝试新的角色。同时，蝶衣与菊仙的关系逐渐升温，两人在后台互诉衷肠。段小楼在后台观看蝶衣的表演，对蝶衣的才华更加敬佩。</p>
+  <div class="events"><span class="ev">蝶衣成名，戏班生意兴隆</span><span class="ev">袁四爷提议蝶衣扮演杨玉环</span><span class="ev">蝶衣与菊仙关系升温</span><span class="ev">段小楼观看蝶衣表演</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:01–01:11</span>
+    <h3>蝶衣戏中受伤</h3>
+  </div>
+  <p>蝶衣在表演《霸王别姬》时，由于情绪失控，在舞台上不慎摔倒，腿部受伤。戏班主和菊仙急忙上前扶起，蝶衣忍痛坚持完成演出。段小楼在后台担忧不已，袁四爷则提议暂停演出，让蝶衣休息。</p>
+  <div class="events"><span class="ev">蝶衣戏中摔倒受伤</span><span class="ev">戏班主和菊仙扶起蝶衣</span><span class="ev">段小楼后台担忧</span><span class="ev">袁四爷提议暂停演出</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:11–01:22</span>
+    <h3>蝶衣舞台受伤</h3>
+  </div>
+  <p>蝶衣在表演《霸王别姬》时，情绪失控导致摔倒，腿部受伤。戏班主和菊仙急忙扶起，蝶衣忍痛完成演出。段小楼后台担忧，袁四爷建议暂停演出。蝶衣坚持继续，段小楼无奈妥协。</p>
+  <div class="events"><span class="ev">蝶衣舞台摔倒受伤</span><span class="ev">戏班主菊仙上前扶起</span><span class="ev">蝶衣忍痛完成演出</span><span class="ev">段小楼后台担忧</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:22–01:32</span>
+    <h3>蝶衣情绪失控</h3>
+  </div>
+  <p>蝶衣在表演《霸王别姬》时，情绪失控导致摔倒，腿部受伤。戏班主和菊仙急忙扶起，蝶衣忍痛完成演出。段小楼后台担忧，袁四爷建议暂停演出。蝶衣坚持继续，段小楼无奈妥协。</p>
+  <div class="events"><span class="ev">蝶衣舞台摔倒受伤</span><span class="ev">蝶衣忍痛完成演出</span><span class="ev">段小楼后台担忧</span><span class="ev">袁四爷建议暂停演出</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:32–01:42</span>
+    <h3>蝶衣舞台康复</h3>
+  </div>
+  <p>蝶衣在菊仙的照料下，腿部受伤逐渐恢复。袁四爷提出让蝶衣休息，但蝶衣坚持练功。段小楼在后台为蝶衣担心，菊仙劝说小楼接受现实。蝶衣的戏班生涯因此推迟。</p>
+  <div class="events"><span class="ev">蝶衣伤愈练功</span><span class="ev">袁四爷提议休息</span><span class="ev">段小楼后台担忧</span><span class="ev">菊仙劝说接受现实</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:42–01:52</span>
+    <h3>蝶衣情绪崩溃</h3>
+  </div>
+  <p>蝶衣在后台情绪崩溃，无法继续演出。菊仙和小楼试图安慰，但蝶衣坚持要完成。袁四爷建议暂停，但蝶衣拒绝。蝶衣在菊仙的搀扶下艰难地回到台上，继续演出。《霸王别姬》的表演在紧张和不安中结束。</p>
+  <div class="events"><span class="ev">蝶衣后台情绪崩溃</span><span class="ev">蝶衣坚持完成演出</span><span class="ev">袁四爷建议暂停演出</span><span class="ev">蝶衣艰难上台继续演出</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:52–02:02</span>
+    <h3>蝶衣受伤坚持演出</h3>
+  </div>
+  <p>蝶衣在表演《霸王别姬》时受伤，戏班主和菊仙扶起他，他忍痛完成演出。段小楼后台担忧，袁四爷建议暂停演出，但蝶衣坚持继续。菊仙劝说小楼接受现实，蝶衣在菊仙搀扶下艰难回到台上，继续演出。《霸王别姬》的表演因此推迟。</p>
+  <div class="events"><span class="ev">蝶衣舞台受伤</span><span class="ev">蝶衣忍痛完成演出</span><span class="ev">袁四爷建议暂停演出</span><span class="ev">蝶衣坚持继续演出</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">02:02–02:12</span>
+    <h3>蝶衣情绪失控</h3>
+  </div>
+  <p>蝶衣在后台情绪崩溃，无法继续演出。菊仙和小楼试图安慰，但蝶衣坚持要完成。袁四爷建议暂停，但蝶衣拒绝。蝶衣在菊仙的搀扶下艰难地回到台上，继续演出。《霸王别姬》的表演继续进行，蝶衣的表演愈发投入，仿佛要将内心的痛苦全部倾泻在戏中。段小楼在后台担忧地看着蝶衣，心中矛盾。菊仙劝说小楼接受现实，但小楼无法释怀。袁四爷在一旁默默观察，心中有所触动。</p>
+  <div class="events"><span class="ev">蝶衣后台情绪崩溃</span><span class="ev">蝶衣坚持继续演出</span><span class="ev">段小楼后台担忧</span><span class="ev">菊仙劝说小楼接受现实</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">02:12–02:23</span>
+    <h3>蝶衣幻觉加剧</h3>
+  </div>
+  <p>蝶衣在家中乱摔东西，菊仙和小豆子束手无策。蝶衣在幻觉中呼唤虞姬，声泪俱下。菊仙试图安慰他，但蝶衣的情绪越发失控。小豆子拿出蝶衣的戏服，试图唤起他的回忆，但蝶衣却将其撕碎。菊仙和小豆子无奈地看着蝶衣的精神状态继续恶化。</p>
+  <div class="events"><span class="ev">蝶衣乱摔东西</span><span class="ev">蝶衣呼唤虞姬</span><span class="ev">蝶衣撕碎戏服</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">02:23–02:33</span>
+    <h3>蝶衣幻觉加剧失控</h3>
+  </div>
+  <p>蝶衣在家中情绪失控，乱摔东西，菊仙和小豆子束手无策。蝶衣在幻觉中呼唤虞姬，声泪俱下。菊仙试图安慰他，但蝶衣的情绪越发失控。小豆子拿出蝶衣的戏服，试图唤起他的回忆，但蝶衣却将戏服撕碎。小楼试图介入，却被蝶衣推开。</p>
+  <div class="events"><span class="ev">蝶衣情绪失控</span><span class="ev">蝶衣撕碎戏服</span><span class="ev">小楼试图介入</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">02:33–02:43</span>
+    <h3>蝶衣的绝望呐喊</h3>
+  </div>
+  <p>蝶衣在家中精神崩溃，疯狂地呼唤虞姬，声泪俱下。菊仙和小豆子无法控制他的行为。蝶衣在幻觉中与虞姬对话，情绪越发失控。小豆子拿出戏服试图唤起蝶衣的记忆，但蝶衣却将戏服撕碎，彻底失去理智。</p>
+  <div class="events"><span class="ev">蝶衣精神崩溃”，“呼唤虞姬”，“戏服被撕碎</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第15分钟</td><td>蝶衣和小楼首次登台演出</td></tr><tr><td>约第60分钟</td><td>蝶衣与菊仙的婚礼</td></tr><tr><td>约第90分钟</td><td>小楼妻子因战争去世</td></tr><tr><td>约第120分钟</td><td>蝶衣因政治原因被批斗</td></tr><tr><td>约第150分钟</td><td>文革结束，蝶衣和小楼重逢</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">爱情与牺牲</span><span class="theme">信仰与背叛</span><span class="theme">时代变迁与个人命运</span><span class="theme">艺术与人生</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">文革结束后，蝶衣因精神错乱而结束生命，小楼孤独终老。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-26 07:16 · 模型 glm-4-air,glm-4-flash · 共 16 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

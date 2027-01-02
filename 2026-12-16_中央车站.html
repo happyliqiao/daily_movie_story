@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中央车站 · 分段故事梗概 · 2026-12-16</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>中央车站<span class="year">1998</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-16</span><span class="chip">电影</span><span class="chip">巴西</span><span class="chip">剧情/公路</span><span class="chip">1998</span><span class="chip">电影片长约 110 分钟，按每 10 分钟一段切分，共 11 段</span><span class="chip">巴西现代，公路旅行</span></div>
+    <div class="logline">朵拉带男孩约书亚寻父，从冷漠到关心他人，公路之旅重塑人生。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 11 段</h2>
+      <ol><li><a href="#seg1">车站初遇</a></li>
+<li><a href="#seg2">争执与和解</a></li>
+<li><a href="#seg3">争执与和解</a></li>
+<li><a href="#seg4">线索追踪</a></li>
+<li><a href="#seg5">作家提供线索</a></li>
+<li><a href="#seg6">作家指引</a></li>
+<li><a href="#seg7">作家指引寻踪迹</a></li>
+<li><a href="#seg8">城市探索</a></li>
+<li><a href="#seg9">寻找线索</a></li>
+<li><a href="#seg10">重逢与和解</a></li>
+<li><a href="#seg11">重逢与和解</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">朵拉</span><span class="r">主角</span></div><div class="d">冷漠售票员，踏上寻父之旅</div></div>
+<div class="person"><div><span class="n">约书亚</span><span class="r">主角</span></div><div class="d">孤儿，寻找生父</div></div>
+<div class="person"><div><span class="n">约书亚的父亲</span><span class="r">关键配角</span></div><div class="d">神秘失踪，曾是著名作家</div></div>
+<div class="person"><div><span class="n">列车长</span><span class="r">关键配角</span></div><div class="d">热心肠，帮助朵拉和约书亚</div></div>
+<div class="person"><div><span class="n">朵拉的姐姐</span><span class="r">关键配角</span></div><div class="d">关心朵拉，希望她走出困境</div></div>
+<div class="person"><div><span class="n">朵拉的前男友</span><span class="r">关键配角</span></div><div class="d">曾是朵拉的依靠，后分手</div></div>
+<div class="person"><div><span class="n">警察</span><span class="r">关键配角</span></div><div class="d">寻找失踪人口的警察</div></div>
+<div class="person"><div><span class="n">作家</span><span class="r">关键配角</span></div><div class="d">约书亚父亲的密友，提供线索</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">出发与初识</span><span class="ds">朵拉与约书亚相识，开始寻找之旅</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">旅途与冲突</span><span class="ds">两人冲突不断，逐渐建立信任</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">揭示与成长</span><span class="ds">揭开约书亚父亲之谜，朵拉学会关爱</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">重逢与和解</span><span class="ds">与约书亚父亲重逢，和解内心冲突</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>车站初遇</h3>
+  </div>
+  <p>朵拉在车站售票处工作，一个名叫约书亚的孤儿男孩来到车站，请求帮助寻找他的父亲，一位失踪的著名作家。朵拉起初冷漠，但最终还是决定帮助约书亚踏上寻父之旅。</p>
+  <div class="events"><span class="ev">约书亚请求帮助寻找生父</span><span class="ev">朵拉决定帮助约书亚</span><span class="ev">两人踏上寻父之旅</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>争执与和解</h3>
+  </div>
+  <p>朵拉和约书亚在寻找约书亚父亲的照片时发生争执，约书亚误将朵拉的照片认为是生父，导致误会加深。随后，朵拉耐心解释，两人最终和解，决定继续寻找线索。约书亚在争执中意识到自己的冲动，向朵拉道歉。</p>
+  <div class="events"><span class="ev">约书亚误认照片</span><span class="ev">争执升级</span><span class="ev">和解决定继续寻找</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>争执与和解</h3>
+  </div>
+  <p>朵拉和约书亚在寻找约书亚父亲的照片时发生争执，约书亚误将朵拉的照片认为是生父，导致误会加深。朵拉耐心解释，两人最终和解，决定继续寻找线索。约书亚在争执中意识到朵拉的重要性，两人关系得到改善。</p>
+  <div class="events"><span class="ev">约书亚误认照片</span><span class="ev">朵拉耐心解释</span><span class="ev">和解决定继续寻找</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:40</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>朵拉和约书亚在作家指引下寻找线索，约书亚的父亲留下的手稿引发兴趣，两人决定前往手稿所在的城市；列车长提供帮助，安排他们乘坐下一班火车前往目的地。约书亚在火车上回忆起与父亲的往事，情绪波动。</p>
+  <div class="events"><span class="ev">作家提供线索</span><span class="ev">决定前往手稿城市</span><span class="ev">列车长安排火车</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:40–00:50</span>
+    <h3>作家提供线索</h3>
+  </div>
+  <p>列车长指引朵拉和约书亚找到作家，作家回忆起约书亚父亲，提供关键线索。朵拉对作家的故事感到好奇，约书亚对父亲的过去充满期待。作家建议他们前往约书亚父亲曾居住的城市寻找更多线索。</p>
+  <div class="events"><span class="ev">作家回忆约书亚父亲</span><span class="ev">作家提供关键线索</span><span class="ev">建议前往约书亚父亲居住城市</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:50–01:00</span>
+    <h3>作家指引</h3>
+  </div>
+  <p>朵拉和约书亚在作家的指引下，前往约书亚父亲曾居住的城市，途中作家讲述约书亚父亲的故事，两人对父亲的认识更加深入。约书亚对父亲的敬仰之情加深，而朵拉则在倾听中感受到了家庭的温暖。作家建议他们在城市中寻找线索，两人满怀期待地踏上新的旅程。</p>
+  <div class="events"><span class="ev">作家讲述父亲故事</span><span class="ev">两人对父亲认识加深</span><span class="ev">作家建议寻找线索</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:00–01:10</span>
+    <h3>作家指引寻踪迹</h3>
+  </div>
+  <p>朵拉和约书亚在作家的指引下，抵达约书亚父亲曾居住的城市。他们拜访了父亲的老邻居，邻居回忆起约书亚父亲的往事，并提供了新的线索。约书亚对父亲的过去更加好奇，而朵拉则在倾听中逐渐放下心中的防备。作家也在此期间提供了更多关于约书亚父亲的信息，使得两人对寻找之旅充满期待。</p>
+  <div class="events"><span class="ev">抵达父亲居住地</span><span class="ev">拜访老邻居</span><span class="ev">邻居提供线索</span><span class="ev">作家提供更多信息</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:10–01:20</span>
+    <h3>城市探索</h3>
+  </div>
+  <p>朵拉和约书亚抵达约书亚父亲曾居住的城市，他们漫步在街头，感受着这座城市的氛围。约书亚对父亲曾经的居所充满好奇，朵拉则在旁默默观察。两人在一座公园的长椅上休息，约书亚向朵拉讲述父亲的故事，希望得到她的理解。警察突然出现，询问约书亚的行踪，但被朵拉巧妙地化解。随后，他们继续寻找约书亚父亲的线索，并在一座废弃的图书馆里发现了一本关于他的书籍，书中记录了约书亚父亲的生平和作品。</p>
+  <div class="events"><span class="ev">抵达城市</span><span class="ev">讲述父亲故事</span><span class="ev">警察询问</span><span class="ev">发现书籍</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:20–01:30</span>
+    <h3>寻找线索</h3>
+  </div>
+  <p>朵拉和约书亚在约书亚父亲的老邻居处寻找线索，邻居提供了关于父亲写作生涯的资料。两人翻阅旧报纸，发现了一篇关于约书亚父亲失踪的报道，报道中提到他可能曾与一位作家有联系。约书亚对父亲的过去更加好奇，而朵拉则在旁默默观察。他们在公园的长椅上休息，约书亚向朵拉讲述自己对父亲的记忆。</p>
+  <div class="events"><span class="ev">邻居提供资料</span><span class="ev">发现失踪报道</span><span class="ev">约书亚讲述记忆</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:30–01:40</span>
+    <h3>重逢与和解</h3>
+  </div>
+  <p>朵拉和约书亚在作家的指引下找到约书亚父亲的居所，他们决定进去看看。屋内尘封的回忆让约书亚对父亲有了更深的了解。朵拉在与约书亚的交流中逐渐放下心中的防备，两人情感加深。最后，他们与约书亚的父亲重逢，尽管他已老去，但约书亚认出了他。在约书亚的陪伴下，朵拉与父亲和解，心中的结终于解开。</p>
+  <div class="events"><span class="ev">找到父亲居所</span><span class="ev">了解父亲过去</span><span class="ev">朵拉情感加深</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:40–01:50</span>
+    <h3>重逢与和解</h3>
+  </div>
+  <p>经过一番努力，朵拉和约书亚终于找到了约书亚的父亲。父亲虽然已经苍老，但依然保持着对文学的热爱。约书亚与父亲相拥而泣，朵拉也感受到了家庭的温暖。三人坐在树下，父亲讲述了他的过去，约书亚和朵拉在倾听中学会了理解和宽容。</p>
+  <div class="events"><span class="ev">找到父亲</span><span class="ev">相拥而泣</span><span class="ev">讲述过去</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第20分钟</td><td>朵拉和约书亚开始争执，但最终和解</td></tr><tr><td>第40分钟</td><td>约书亚父亲的照片揭示，两人深入交谈</td></tr><tr><td>第60分钟</td><td>作家提供重要线索，寻找方向</td></tr><tr><td>第80分钟</td><td>约书亚父亲被找到，朵拉内心触动</td></tr><tr><td>第100分钟</td><td>与约书亚父亲和解，朵拉情感变化</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">亲情</span><span class="theme">成长</span><span class="theme">自我救赎</span><span class="theme">旅行与发现</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">朵拉在旅程中找到自我，与约书亚父亲和解，带着新的生活态度回归</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-16 12:21 · 模型 glm-4-air,glm-4-flash · 共 11 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

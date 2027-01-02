@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>觉醒年代 · 分段故事梗概 · 2026-12-31</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>觉醒年代<span class="year">2021</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-31</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">历史/革命</span><span class="chip">2021</span><span class="chip">电视剧共 43 集，单集约 45 分钟，每集拆 2 段，全剧共 86 段</span><span class="chip">20世纪初，中国各地</span></div>
+    <div class="logline">陈独秀、李大钊领导青年学生，探索革命道路，面临时代困局与反动势力。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 86 段</h2>
+      <ol><li><a href="#seg1">新文化运动先驱</a></li>
+<li><a href="#seg2">新文化运动影响扩大</a></li>
+<li><a href="#seg3">新文化运动影响扩大</a></li>
+<li><a href="#seg4">新文化运动深入校园</a></li>
+<li><a href="#seg5">《新青年》杂志创刊</a></li>
+<li><a href="#seg6">创办《新青年》</a></li>
+<li><a href="#seg7">《新青年》影响扩大</a></li>
+<li><a href="#seg8">新文化运动影响波及校园</a></li>
+<li><a href="#seg9">新文化运动深入校园</a></li>
+<li><a href="#seg10">马克思主义讲座</a></li>
+<li><a href="#seg11">革命思想深入校园</a></li>
+<li><a href="#seg12">革命活动筹备</a></li>
+<li><a href="#seg13">策划起义</a></li>
+<li><a href="#seg14">起义计划泄露</a></li>
+<li><a href="#seg15">起义准备</a></li>
+<li><a href="#seg16">起义前夕紧张筹备</a></li>
+<li><a href="#seg17">起义前的紧张筹备</a></li>
+<li><a href="#seg18">起义准备就绪</a></li>
+<li><a href="#seg19">马克思主义传播之路</a></li>
+<li><a href="#seg20">五四运动爆发</a></li>
+<li><a href="#seg21">秘密会议</a></li>
+<li><a href="#seg22">学生抗议活动</a></li>
+<li><a href="#seg23">秘密行动</a></li>
+<li><a href="#seg24">地下活动加强</a></li>
+<li><a href="#seg25">地下联络受阻</a></li>
+<li><a href="#seg26">抗议活动爆发</a></li>
+<li><a href="#seg27">秘密转移</a></li>
+<li><a href="#seg28">转移与重逢</a></li>
+<li><a href="#seg29">秘密会议再遭破坏</a></li>
+<li><a href="#seg30">秘密会议再遭破坏</a></li>
+<li><a href="#seg31">秘密转移受阻</a></li>
+<li><a href="#seg32">突围与救援</a></li>
+<li><a href="#seg33">秘密会议再遭破坏</a></li>
+<li><a href="#seg34">秘密行动</a></li>
+<li><a href="#seg35">营救行动展开</a></li>
+<li><a href="#seg36">营救行动成功</a></li>
+<li><a href="#seg37">营救后续行动</a></li>
+<li><a href="#seg38">营救行动收尾</a></li>
+<li><a href="#seg39">五四运动影响扩大</a></li>
+<li><a href="#seg40">革命信念坚定</a></li>
+<li><a href="#seg41">五四运动高潮</a></li>
+<li><a href="#seg42">秘密转移</a></li>
+<li><a href="#seg43">秘密会面</a></li>
+<li><a href="#seg44">策划抗议</a></li>
+<li><a href="#seg45">抗议活动准备</a></li>
+<li><a href="#seg46">抗议活动爆发</a></li>
+<li><a href="#seg47">抗议活动后续</a></li>
+<li><a href="#seg48">总结抗议活动</a></li>
+<li><a href="#seg49">秘密接头</a></li>
+<li><a href="#seg50">密谋新计划</a></li>
+<li><a href="#seg51">秘密组织成立</a></li>
+<li><a href="#seg52">秘密组织初显成效</a></li>
+<li><a href="#seg53">秘密行动启动</a></li>
+<li><a href="#seg54">秘密行动扩大</a></li>
+<li><a href="#seg55">南行发展组织</a></li>
+<li><a href="#seg56">南行胜利</a></li>
+<li><a href="#seg57">秘密联络受阻</a></li>
+<li><a href="#seg58">联络受阻再起波澜</a></li>
+<li><a href="#seg59">秘密转移联络点</a></li>
+<li><a href="#seg60">秘密行动展开</a></li>
+<li><a href="#seg61">新联络点启用</a></li>
+<li><a href="#seg62">新联络点稳固</a></li>
+<li><a href="#seg63">寻找周恩来</a></li>
+<li><a href="#seg64">密信传递</a></li>
+<li><a href="#seg65">重燃希望之光</a></li>
+<li><a href="#seg66">秘密联络受阻</a></li>
+<li><a href="#seg67">秘密联络受阻</a></li>
+<li><a href="#seg68">联络受阻再启程</a></li>
+<li><a href="#seg69">转移联络点</a></li>
+<li><a href="#seg70">重燃希望</a></li>
+<li><a href="#seg71">秘密会议再启程</a></li>
+<li><a href="#seg72">联络再启</a></li>
+<li><a href="#seg73">寻找新据点</a></li>
+<li><a href="#seg74">转移据点</a></li>
+<li><a href="#seg75">农村宣传启程</a></li>
+<li><a href="#seg76">农村宣传深入</a></li>
+<li><a href="#seg77">农村宣传深入</a></li>
+<li><a href="#seg78">农村宣传受阻</a></li>
+<li><a href="#seg79">农村宣传受阻再起波折</a></li>
+<li><a href="#seg80">宣传受阻，决心不止</a></li>
+<li><a href="#seg81">转移宣传阵地</a></li>
+<li><a href="#seg82">宣传新阵地</a></li>
+<li><a href="#seg83">偏远山区宣传受阻</a></li>
+<li><a href="#seg84">山区宣传受阻续集</a></li>
+<li><a href="#seg85">山区宣传再起波折</a></li>
+<li><a href="#seg86">起义失败，革命者被捕</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">陈独秀</span><span class="r">主角</span></div><div class="d">新文化运动领袖，寻求革命道路</div></div>
+<div class="person"><div><span class="n">李大钊</span><span class="r">主角</span></div><div class="d">共产主义者，推动革命思想传播</div></div>
+<div class="person"><div><span class="n">毛泽东</span><span class="r">关键配角</span></div><div class="d">青年学生，革命思想的坚定追随者</div></div>
+<div class="person"><div><span class="n">周恩来</span><span class="r">关键配角</span></div><div class="d">革命活动家，参与组织学生运动</div></div>
+<div class="person"><div><span class="n">蔡元培</span><span class="r">关键配角</span></div><div class="d">教育家，支持新文化运动</div></div>
+<div class="person"><div><span class="n">胡适</span><span class="r">关键配角</span></div><div class="d">学者，倡导新文化运动</div></div>
+<div class="person"><div><span class="n">赵世炎</span><span class="r">关键配角</span></div><div class="d">青年学生，积极参与革命活动</div></div>
+<div class="person"><div><span class="n">陈望道</span><span class="r">关键配角</span></div><div class="d">翻译家，传播马克思主义</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">新文化运动兴起</span><span class="ds">陈独秀、李大钊倡导新文化，影响青年学生</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">革命思想传播</span><span class="ds">马克思主义在中国传播，青年学生积极参与</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">反动势力压迫</span><span class="ds">反动政府打压革命活动，革命者面临困境</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">中国共产党成立</span><span class="ds">革命者成立中国共产党，开启新的革命阶段</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>新文化运动先驱</h3>
+  </div>
+  <p>陈独秀在北京创办《新青年》杂志，倡导新文化运动，李大钊在北京大学讲授马克思主义，吸引众多青年学生。胡适发表《文学改良刍议》，推动文学革命。陈望道翻译《共产党宣言》，传播马克思主义思想。革命者赵世炎积极参与活动，展现革命热情。周恩来投身学生运动，寻求救国之路。</p>
+  <div class="events"><span class="ev">陈独秀创办《新青年》</span><span class="ev">李大钊传播马克思主义</span><span class="ev">胡适推动文学革命</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>新文化运动影响扩大</h3>
+  </div>
+  <p>陈独秀在北京创办《新青年》杂志，倡导新文化运动，李大钊在北京大学讲授马克思主义，吸引众多青年学生。胡适发表《文学改良刍议》，推动文学革命。陈望道翻译《共产党宣言》，传播马克思主义思想。青年学生赵世炎积极参与革命活动，组织学生运动。蔡元培支持新文化运动，胡适倡导新文化运动。</p>
+  <div class="events"><span class="ev">陈独秀创办《新青年》</span><span class="ev">李大钊讲授马克思主义</span><span class="ev">胡适推动文学革命</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>新文化运动影响扩大</h3>
+  </div>
+  <p>陈独秀在《新青年》发表文章，倡导新文化运动，影响青年学生。李大钊在北京大学讲授马克思主义，胡适发表《文学改良刍议》，推动文学革命。陈望道翻译《共产党宣言》，传播马克思主义思想。青年学生赵世炎积极参与革命活动，受到陈独秀、李大钊的指导。</p>
+  <div class="events"><span class="ev">陈独秀发表文章</span><span class="ev">李大钊讲授马克思主义</span><span class="ev">胡适推动文学革命</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>新文化运动深入校园</h3>
+  </div>
+  <p>陈独秀在《新青年》发表文章，倡导新文化运动，影响青年学生。李大钊在北京大学讲授马克思主义，胡适发表《文学改良刍议》，推动文学革命。陈望道翻译《共产党宣言》，传播马克思主义思想。青年学生赵世炎积极参与革命活动，陈望道因翻译《共产党宣言》被捕，但革命信念未减。</p>
+  <div class="events"><span class="ev">陈独秀发表文章</span><span class="ev">李大钊讲授马克思主义</span><span class="ev">胡适推动文学革命</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>《新青年》杂志创刊</h3>
+  </div>
+  <p>陈独秀在北京创办《新青年》杂志，发表新文化运动主张，吸引青年学生关注。李大钊在北京大学讲授马克思主义，胡适发表《文学改良刍议》，推动文学革命。陈望道翻译《共产党宣言》，传播马克思主义思想。</p>
+  <div class="events"><span class="ev">陈独秀创办《新青年》</span><span class="ev">李大钊讲授马克思主义</span><span class="ev">胡适发表《文学改良刍议》</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>创办《新青年》</h3>
+  </div>
+  <p>陈独秀在北京创办《新青年》杂志，发表新文化运动主张，吸引青年学生关注。李大钊在北京大学讲授马克思主义，胡适发表《文学改良刍议》，推动文学革命。陈望道翻译《共产党宣言》，传播马克思主义思想。青年学生赵世炎、陈望道等积极参与革命活动，李大钊与陈独秀讨论革命道路。</p>
+  <div class="events"><span class="ev">陈独秀创办《新青年》</span><span class="ev">李大钊讲授马克思主义</span><span class="ev">胡适发表《文学改良刍议》</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>《新青年》影响扩大</h3>
+  </div>
+  <p>陈独秀《新青年》杂志影响力扩大，吸引更多青年关注。李大钊在北京大学积极传播马克思主义，胡适发表《文学改良刍议》，推动文学革命。陈望道翻译《共产党宣言》，传播马克思主义思想。青年学生赵世炎积极参与革命活动，结识志同道合的朋友。</p>
+  <div class="events"><span class="ev">陈独秀《新青年》扩大影响</span><span class="ev">李大钊传播马克思主义</span><span class="ev">胡适推动文学革命</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>新文化运动影响波及校园</h3>
+  </div>
+  <p>陈独秀的《新青年》杂志继续影响校园，青年学生赵世炎、陈望道深受启发，开始积极参与革命活动。李大钊在北京大学举办讲座，深入讲解马克思主义，吸引众多学生。胡适在《新青年》上发表《文学改良刍议》，倡导文学革命。陈望道翻译的《共产党宣言》完成，为传播马克思主义奠定基础。</p>
+  <div class="events"><span class="ev">陈独秀《新青年》影响校园</span><span class="ev">李大钊讲座吸引学生</span><span class="ev">胡适倡导文学革命</span><span class="ev">陈望道翻译《共产党宣言》</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>新文化运动深入校园</h3>
+  </div>
+  <p>陈独秀的《新青年》杂志继续影响校园，青年学生赵世炎、陈望道深受启发，开始积极参与革命活动。李大钊在北京大学举办讲座，深入讲解马克思主义，吸引众多学生。胡适在《新青年》上发表文章，倡导文学革命。同时，蔡元培支持新文化运动，邀请陈独秀、李大钊等人到北大任教。陈独秀与胡适就文学革命进行辩论，引发学术界关注。</p>
+  <div class="events"><span class="ev">赵世炎、陈望道参与革命活动</span><span class="ev">李大钊北大讲座讲解马克思主义</span><span class="ev">胡适发表文章倡导文学革命</span><span class="ev">蔡元培邀请陈独秀、李大钊任教</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>马克思主义讲座</h3>
+  </div>
+  <p>李大钊在北京大学举办马克思主义讲座，吸引众多学生。陈望道翻译《共产党宣言》，赵世炎积极参与革命活动。胡适发表《文学改良刍议》，推动文学革命。陈独秀的《新青年》杂志继续影响校园，青年学生深受启发，开始积极参与革命活动。</p>
+  <div class="events"><span class="ev">李大钊讲座吸引学生</span><span class="ev">陈望道翻译《共产党宣言》</span><span class="ev">赵世炎积极参与革命</span><span class="ev">胡适推动文学革命</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>革命思想深入校园</h3>
+  </div>
+  <p>陈独秀继续发表新文化运动观点，激发学生斗志。赵世炎、陈望道积极参与革命活动。李大钊在北京大学举办讲座，讲解马克思主义。胡适发表《文学改良刍议》，推动文学革命。陈独秀的《新青年》杂志继续影响校园。</p>
+  <div class="events"><span class="ev">陈独秀发表新文化运动观点</span><span class="ev">赵世炎、陈望道参与革命活动</span><span class="ev">李大钊讲解马克思主义</span><span class="ev">胡适推动文学革命</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>革命活动筹备</h3>
+  </div>
+  <p>陈独秀和李大钊秘密策划一场大规模的革命活动，他们召集了赵世炎、陈望道等青年学生，讨论活动细节。胡适得知后，试图阻止，但被陈独秀说服。同时，周恩来和蔡元培也加入了筹备工作，提供了重要的支持和资源。活动前夕，反动势力开始察觉，陈独秀和李大钊决定提前行动。</p>
+  <div class="events"><span class="ev">陈独秀策划革命活动</span><span class="ev">胡适试图阻止</span><span class="ev">周恩来和蔡元培加入筹备</span><span class="ev">反动势力察觉行动</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>策划起义</h3>
+  </div>
+  <p>陈独秀和李大钊召集青年学生秘密策划起义，周恩来和蔡元培加入。他们讨论起义的具体计划，包括时间、地点和行动方案。胡适得知后，试图阻止，但被陈独秀说服。同时，赵世炎和陈望道提供情报支持，确保起义顺利进行。</p>
+  <div class="events"><span class="ev">陈独秀李大钊策划起义</span><span class="ev">周恩来蔡元培加入计划</span><span class="ev">胡适试图阻止起义</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>起义计划泄露</h3>
+  </div>
+  <p>陈独秀和李大钊的起义计划被胡适得知，胡适试图阻止，但被陈独秀说服。周恩来和蔡元培加入起义策划，讨论具体行动方案。赵世炎和陈望道积极参与，起义计划初步成形。</p>
+  <div class="events"><span class="ev">胡适得知起义计划</span><span class="ev">周恩来和蔡元培加入策划</span><span class="ev">起义计划初步成形</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>起义准备</h3>
+  </div>
+  <p>陈独秀和李大钊秘密召开会议，详细讨论起义计划，包括时间、地点和行动方案。周恩来和蔡元培积极参与讨论，提出宝贵意见。胡适试图阻止起义，但被陈独秀坚定态度说服。同时，赵世炎和陈望道负责筹集物资，确保起义顺利进行。起义计划初步成形，参与者情绪高涨。</p>
+  <div class="events"><span class="ev">陈独秀李大钊讨论起义计划</span><span class="ev">周恩来蔡元培加入讨论</span><span class="ev">胡适试图阻止起义</span><span class="ev">赵世炎陈望道筹集物资</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>起义前夕紧张筹备</h3>
+  </div>
+  <p>陈独秀和李大钊在秘密地点召开起义筹备会议，详细讨论起义计划。周恩来和蔡元培积极参与，提出宝贵意见。胡适试图阻止起义，但被陈独秀坚定态度说服。同时，赵世炎和陈望道协助准备起义所需物资，确保起义顺利进行。起义日期最终确定，各路人马开始紧张筹备。</p>
+  <div class="events"><span class="ev">起义计划讨论</span><span class="ev">胡适试图阻止</span><span class="ev">起义日期确定</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>起义前的紧张筹备</h3>
+  </div>
+  <p>陈独秀和李大钊在秘密地点召开起义筹备会议，详细讨论起义计划。周恩来和蔡元培积极参与，提出宝贵意见。胡适试图阻止起义，但被陈独秀坚定态度说服。同时，赵世炎和陈望道协助筹备，确保起义顺利进行。起义日期确定，各路人员分配任务，紧张气氛弥漫。</p>
+  <div class="events"><span class="ev">起义计划讨论</span><span class="ev">胡适试图阻止</span><span class="ev">起义日期确定</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>起义准备就绪</h3>
+  </div>
+  <p>陈独秀和李大钊在秘密地点召开起义筹备会议，详细讨论起义计划。周恩来和蔡元培积极参与，提出宝贵意见。胡适试图阻止起义，但被陈独秀坚定态度说服。同时，赵世炎和陈望道协助准备物资。起义日期确定，各方力量集结完毕，起义准备工作进入最后阶段。</p>
+  <div class="events"><span class="ev">起义计划讨论</span><span class="ev">各方意见汇总</span><span class="ev">胡适试图阻止</span><span class="ev">起义日期确定</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>马克思主义传播之路</h3>
+  </div>
+  <p>陈独秀和李大钊继续在北京大学等地传播马克思主义，吸引更多青年学生加入革命行列。赵世炎和陈望道等翻译家努力将马克思主义著作翻译成中文，使更多人了解这一思想。同时，周恩来和蔡元培等教育家也积极支持新文化运动，推动思想解放。然而，反动势力开始对革命活动进行打压，陈独秀和李大钊等人面临困境。</p>
+  <div class="events"><span class="ev">陈独秀传播马克思主义</span><span class="ev">赵世炎翻译著作</span><span class="ev">周恩来支持新文化运动</span><span class="ev">反动势力打压革命活动</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>五四运动爆发</h3>
+  </div>
+  <p>五四运动爆发，学生抗议政府，陈独秀、李大钊等革命者积极组织，周恩来等青年学生参与其中。抗议活动中，学生与军警发生冲突，多人受伤。陈独秀发表演讲，呼吁民众觉醒，李大钊在北京大学发表演说，强调马克思主义的重要性。</p>
+  <div class="events"><span class="ev">五四运动爆发</span><span class="ev">学生抗议政府</span><span class="ev">陈独秀发表演讲</span><span class="ev">李大钊发表演说</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>秘密会议</h3>
+  </div>
+  <p>陈独秀和李大钊在秘密地点召开会议，讨论革命策略。他们决定组织一次大规模的学生抗议活动，以抗议反动政府的腐败和压迫。同时，毛泽东和周恩来等学生积极准备，秘密联络各地革命者，确保抗议活动的顺利进行。赵世炎和陈望道翻译的马克思主义著作出版，进一步扩大了革命思想的影响力。</p>
+  <div class="events"><span class="ev">陈独秀李大钊召开秘密会议</span><span class="ev">组织学生抗议活动</span><span class="ev">毛泽东周恩来联络革命者</span><span class="ev">赵世炎陈望道出版著作</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>学生抗议活动</h3>
+  </div>
+  <p>陈独秀和李大钊领导学生抗议反动政府，毛泽东、周恩来等积极参与。学生在街头散发传单，高呼口号，反动军警进行镇压。毛泽东和周恩来等人巧妙地躲避追捕，继续传播革命思想。陈独秀和李大钊在地下组织坚持斗争，寻找新的革命机会。</p>
+  <div class="events"><span class="ev">学生抗议反动政府</span><span class="ev">毛泽东周恩来躲避追捕</span><span class="ev">陈独秀李大钊地下斗争</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>秘密行动</h3>
+  </div>
+  <p>陈独秀和李大钊决定采取秘密行动，以避开反动政府的耳目。他们秘密联络了赵世炎和陈望道，三人共同制定了一个传播马克思主义的计划。计划中包括在校园内张贴传单、组织讲座以及秘密印刷马克思主义著作。在行动前，他们讨论了可能遇到的困难和应对策略，确保行动的成功。同时，毛泽东和周恩来也秘密地参与了这次行动，协助分发传单并维持秩序。在行动当晚，三人分头行动，成功地将传单张贴在校园各处，并组织了小型讲座，吸引了众多学生。然而，他们的行动并未完全避开警方的注意，部分传单被及时发现并被没收，但大部分传播计划仍得以顺利进行。</p>
+  <div class="events"><span class="ev">陈独秀、李大钊制定计划</span><span class="ev">组织讲座和印刷著作</span><span class="ev">毛泽东、周恩来协助行动</span><span class="ev">部分传单被没收</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>地下活动加强</h3>
+  </div>
+  <p>陈独秀和李大钊在地下组织秘密活动，加强革命力量。他们联络各地革命者，讨论策略。同时，毛泽东和周恩来等人继续在校园内秘密传播革命思想，组织学生进行抗议活动。赵世炎在街头散发传单时被捕，但陈望道成功解救了他。陈独秀和李大钊决定扩大抗议规模，号召更多学生参与。</p>
+  <div class="events"><span class="ev">陈独秀李大钊加强地下活动</span><span class="ev">毛泽东周恩来秘密传播革命思想</span><span class="ev">赵世炎被捕陈望道解救</span><span class="ev">扩大抗议规模号召学生参与</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>地下联络受阻</h3>
+  </div>
+  <p>陈独秀和李大钊在地下组织秘密活动，试图加强革命力量，但反动势力对他们的联络进行破坏。陈独秀在家中召开秘密会议，讨论革命策略，却被特务发现，紧急转移。李大钊在北京大学与赵世炎会面，商讨学生运动计划，但也被盯梢，及时逃脱。陈望道成功翻译了《共产党宣言》，但在邮寄途中被查获，幸得蔡元培帮助才得以保存。</p>
+  <div class="events"><span class="ev">陈独秀召开秘密会议被破坏</span><span class="ev">李大钊与赵世炎会面被盯梢</span><span class="ev">陈望道翻译《共产党宣言》被查获</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>抗议活动爆发</h3>
+  </div>
+  <p>陈独秀和李大钊的学生们在广场上举行抗议活动，高呼口号，反对反动政府的腐败和压迫。反动军警迅速赶到现场，与学生们发生冲突。毛泽东和周恩来等人巧妙地引导人群避开军警，转移到安全地带。</p>
+  <div class="events"><span class="ev">学生抗议活动爆发</span><span class="ev">反动军警赶到现场</span><span class="ev">毛泽东周恩来引导人群转移</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>秘密转移</h3>
+  </div>
+  <p>陈独秀和李大钊在地下活动时被特务发现，紧急转移。陈独秀在家中召开的秘密会议被破坏，紧急撤离。李大钊在北京大学的活动也受到威胁，转移至安全地点。同时，毛泽东和周恩来在校园内继续秘密传播革命思想，组织学生进行抗议活动。赵世炎积极参与其中，与反动势力展开斗争。</p>
+  <div class="events"><span class="ev">陈独秀紧急转移</span><span class="ev">李大钊转移至安全地点</span><span class="ev">毛泽东和周恩来继续传播革命思想</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>转移与重逢</h3>
+  </div>
+  <p>陈独秀和李大钊在秘密转移中，陈独秀在途中与李大钊重逢，共同商讨应对策略。毛泽东和周恩来等人继续组织学生运动，胡适提供帮助。陈独秀和李大钊转移至安全地点，继续秘密活动。</p>
+  <div class="events"><span class="ev">陈独秀与李大钊重逢</span><span class="ev">商讨应对策略</span><span class="ev">毛泽东周恩来组织学生运动</span><span class="ev">胡适提供帮助</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>秘密会议再遭破坏</h3>
+  </div>
+  <p>陈独秀和李大钊在安全地点召开秘密会议，讨论革命策略。然而，特务再次潜入，会议被迫中断。陈独秀和李大钊迅速撤离，损失大量重要文件。毛泽东和周恩来得知消息后，紧急调整学生运动策略，以避免更大损失。</p>
+  <div class="events"><span class="ev">秘密会议被破坏</span><span class="ev">损失重要文件</span><span class="ev">调整学生运动策略</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>秘密会议再遭破坏</h3>
+  </div>
+  <p>陈独秀和李大钊在安全地点召开秘密会议，讨论革命策略。特务再次潜入，会议被迫中断。陈独秀和李大钊迅速撤离，损失大量重要文件。毛泽东和周恩来得知消息后，紧急调度人员保护其他革命者。同时，胡适提供帮助，协助转移被追捕的学生。</p>
+  <div class="events"><span class="ev">秘密会议被破坏</span><span class="ev">损失重要文件</span><span class="ev">紧急调度人员</span><span class="ev">胡适提供帮助</span></div>
+</section>
+
+<section class="seg" id="seg31">
+  <div class="head">
+    <span class="no">第 31 段</span>
+    <span class="tm">第16集·上</span>
+    <h3>秘密转移受阻</h3>
+  </div>
+  <p>陈独秀和李大钊在转移途中遭遇敌特伏击，双方展开激战。陈独秀受伤，李大钊带领其余人员成功突围。毛泽东和周恩来得知消息后，紧急组织救援。陈独秀被转移到安全地点，但伤势严重。</p>
+  <div class="events"><span class="ev">陈独秀受伤</span><span class="ev">李大钊突围成功</span><span class="ev">毛泽东周恩来救援</span></div>
+</section>
+
+<section class="seg" id="seg32">
+  <div class="head">
+    <span class="no">第 32 段</span>
+    <span class="tm">第16集·下</span>
+    <h3>突围与救援</h3>
+  </div>
+  <p>陈独秀受伤后，李大钊带领人员成功突围。毛泽东和周恩来紧急组织救援，陈独秀被转移到安全地点。周恩来安排人员清理战场，赵世炎在掩护撤退中受伤。陈独秀在安全地点接受治疗，李大钊和周恩来商讨下一步行动。</p>
+  <div class="events"><span class="ev">陈独秀受伤突围</span><span class="ev">毛泽东周恩来组织救援</span><span class="ev">赵世炎掩护撤退受伤</span><span class="ev">陈独秀安全转移</span></div>
+</section>
+
+<section class="seg" id="seg33">
+  <div class="head">
+    <span class="no">第 33 段</span>
+    <span class="tm">第17集·上</span>
+    <h3>秘密会议再遭破坏</h3>
+  </div>
+  <p>陈独秀和李大钊在安全地点召开秘密会议，讨论革命策略。特务再次潜入，会议被迫中断。陈独秀和李大钊迅速撤离，损失大量重要文件。毛泽东和周恩来得知消息后，紧急调度人员清理战场，并安排人员对陈独秀进行护理。</p>
+  <div class="events"><span class="ev">秘密会议被破坏</span><span class="ev">重要文件损失</span><span class="ev">紧急调度人员清理战场</span></div>
+</section>
+
+<section class="seg" id="seg34">
+  <div class="head">
+    <span class="no">第 34 段</span>
+    <span class="tm">第17集·下</span>
+    <h3>秘密行动</h3>
+  </div>
+  <p>陈独秀和李大钊组织秘密行动，营救被捕学生。他们通过地下渠道与狱中联系，了解学生状况，同时策划营救计划。在行动前，他们详细讨论了可能的风险和应对措施，确保营救行动的成功。</p>
+  <div class="events"><span class="ev">组织秘密行动</span><span class="ev">与狱中联系</span><span class="ev">策划营救计划</span></div>
+</section>
+
+<section class="seg" id="seg35">
+  <div class="head">
+    <span class="no">第 35 段</span>
+    <span class="tm">第18集·上</span>
+    <h3>营救行动展开</h3>
+  </div>
+  <p>陈独秀和李大钊组织营救被捕学生的行动，他们通过地下渠道与狱中联系，了解学生状况。在行动前，他们详细讨论了可能的风险和应对措施。周恩来安排人员清理战场，赵世炎在掩护撤退中受伤。陈独秀在安全地点接受治疗，同时，毛泽东和周恩来得知消息后，紧急调度人员支援。</p>
+  <div class="events"><span class="ev">营救被捕学生</span><span class="ev">周恩来安排战场清理</span><span class="ev">赵世炎受伤</span></div>
+</section>
+
+<section class="seg" id="seg36">
+  <div class="head">
+    <span class="no">第 36 段</span>
+    <span class="tm">第18集·下</span>
+    <h3>营救行动成功</h3>
+  </div>
+  <p>陈独秀和李大钊成功组织营救被捕学生的行动。他们通过地下渠道与狱中联系，了解学生状况，同时策划营救计划。周恩来安排人员清理战场，赵世炎在掩护下转移学生。特务在附近巡逻，营救行动紧张进行。最终，学生被成功解救，陈独秀和李大钊带领团队安全撤离。</p>
+  <div class="events"><span class="ev">学生被成功解救</span><span class="ev">特务在附近巡逻</span><span class="ev">陈独秀带领团队安全撤离</span></div>
+</section>
+
+<section class="seg" id="seg37">
+  <div class="head">
+    <span class="no">第 37 段</span>
+    <span class="tm">第19集·上</span>
+    <h3>营救后续行动</h3>
+  </div>
+  <p>陈独秀和李大钊成功营救被捕学生后，迅速转移学生至安全地点。周恩来组织人员清理战场，确保无一人留下痕迹。赵世炎在掩护下转移学生，过程中遭遇特务追捕，但他机智应对，成功将学生安全送出。同时，陈独秀和李大钊分析营救行动中暴露的问题，制定更完善的行动计划。</p>
+  <div class="events"><span class="ev">学生安全转移</span><span class="ev">周恩来清理战场</span><span class="ev">赵世炎掩护行动</span><span class="ev">分析行动问题</span></div>
+</section>
+
+<section class="seg" id="seg38">
+  <div class="head">
+    <span class="no">第 38 段</span>
+    <span class="tm">第19集·下</span>
+    <h3>营救行动收尾</h3>
+  </div>
+  <p>陈独秀和李大钊将营救的学生转移至安全地点，周恩来组织人员清理战场，确保无一人留下痕迹。赵世炎在掩护下转移学生，遭遇特务追捕，他机智应对，成功逃脱。特务在附近搜索，但未能找到营救学生的线索。陈独秀和李大钊在转移学生后，立即召开紧急会议，讨论后续行动计划。</p>
+  <div class="events"><span class="ev">学生转移至安全地点</span><span class="ev">赵世炎成功逃脱追捕</span><span class="ev">特务搜索无果</span><span class="ev">召开紧急会议讨论后续行动</span></div>
+</section>
+
+<section class="seg" id="seg39">
+  <div class="head">
+    <span class="no">第 39 段</span>
+    <span class="tm">第20集·上</span>
+    <h3>五四运动影响扩大</h3>
+  </div>
+  <p>陈独秀和李大钊在营救行动后，继续推动五四运动的发展。他们在北京大学等高校发表演讲，号召学生继续抗议。同时，毛泽东等青年学生积极参与运动，组织罢课和示威。周恩来协助陈独秀和李大钊，确保运动的安全进行。特务活动加剧，但革命者们依然坚定。</p>
+  <div class="events"><span class="ev">陈独秀发表演讲”，“毛泽东组织罢课”，“周恩来协助运动”，“</span></div>
+</section>
+
+<section class="seg" id="seg40">
+  <div class="head">
+    <span class="no">第 40 段</span>
+    <span class="tm">第20集·下</span>
+    <h3>革命信念坚定</h3>
+  </div>
+  <p>陈独秀和李大钊在营救行动后，继续推动五四运动的发展。他们在北京大学等高校发表演讲，号召学生继续抗议。毛泽东等青年学生积极参与运动，组织罢课和示威。周恩来协助组织抗议活动，与反动政府展开斗争。面对反动势力的打压，革命者们坚定信念，不屈不挠。陈独秀和李大钊在秘密会议中讨论革命策略，决定继续扩大宣传，吸引更多青年加入革命队伍。</p>
+  <div class="events"><span class="ev">陈独秀发表演讲</span><span class="ev">毛泽东组织示威</span><span class="ev">周恩来协助抗议</span><span class="ev">革命者坚定信念</span></div>
+</section>
+
+<section class="seg" id="seg41">
+  <div class="head">
+    <span class="no">第 41 段</span>
+    <span class="tm">第21集·上</span>
+    <h3>五四运动高潮</h3>
+  </div>
+  <p>陈独秀和李大钊在营救行动后，继续推动五四运动的发展。他们在北京大学等高校发表演讲，号召学生继续抗议。毛泽东等青年学生积极参与运动，组织罢课和示威。周恩来协助组织，策划一系列抗议活动。同时，赵世炎和陈望道也在各地传播革命思想，吸引更多青年加入运动。特务加强了对革命活动的监控，但革命者们依然坚定信念，不畏艰险。</p>
+  <div class="events"><span class="ev">陈独秀发表演讲</span><span class="ev">毛泽东组织罢课</span><span class="ev">周恩来策划抗议活动</span><span class="ev">赵世炎传播革命思想</span></div>
+</section>
+
+<section class="seg" id="seg42">
+  <div class="head">
+    <span class="no">第 42 段</span>
+    <span class="tm">第21集·下</span>
+    <h3>秘密转移</h3>
+  </div>
+  <p>陈独秀和李大钊在转移过程中，巧妙地避开敌人的追捕。他们在一家小旅馆中与赵世炎和陈望道会合，共同商讨对策。同时，周恩来在狱中坚持学习，为未来的斗争积累力量。胡适和蔡元培等人在公开场合继续宣传革命思想，鼓舞人心。</p>
+  <div class="events"><span class="ev">陈独秀转移途中遇险</span><span class="ev">革命者会合商讨对策</span><span class="ev">周恩来狱中坚持学习</span></div>
+</section>
+
+<section class="seg" id="seg43">
+  <div class="head">
+    <span class="no">第 43 段</span>
+    <span class="tm">第22集·上</span>
+    <h3>秘密会面</h3>
+  </div>
+  <p>陈独秀和李大钊在秘密地点与赵世炎、陈望道会面，讨论如何应对被捕的危机。他们决定通过地下渠道继续传播革命思想，并策划一次大规模的抗议活动以引起社会关注。同时，周恩来在狱中通过秘密信件与外界保持联系，为即将到来的行动做准备。胡适和蔡元培继续在公众场合发表演讲，鼓励青年学生坚持革命信念。</p>
+  <div class="events"><span class="ev">陈独秀与革命者秘密会面</span><span class="ev">策划抗议活动</span><span class="ev">周恩来狱中秘密通信</span></div>
+</section>
+
+<section class="seg" id="seg44">
+  <div class="head">
+    <span class="no">第 44 段</span>
+    <span class="tm">第22集·下</span>
+    <h3>策划抗议</h3>
+  </div>
+  <p>陈独秀、李大钊与同志们密谋策划一次抗议活动，以唤起社会对被捕同志的关注。他们制定了详细的行动计划，包括示威路线和口号。周恩来在狱中通过秘密信件提供了关键情报。然而，计划泄露，反动势力加强了对示威者的监控。</p>
+  <div class="events"><span class="ev">策划抗议活动</span><span class="ev">计划泄露</span><span class="ev">反动势力加强监控</span></div>
+</section>
+
+<section class="seg" id="seg45">
+  <div class="head">
+    <span class="no">第 45 段</span>
+    <span class="tm">第23集·上</span>
+    <h3>抗议活动准备</h3>
+  </div>
+  <p>陈独秀、李大钊与同志们在秘密地点制定抗议活动计划，确定示威路线和口号。周恩来在狱中通过秘密信件提供情报。同时，赵世炎和陈望道负责联系各校学生，确保抗议活动顺利进行。</p>
+  <div class="events"><span class="ev">制定抗议计划</span><span class="ev">周恩来提供情报</span><span class="ev">联系各校学生</span></div>
+</section>
+
+<section class="seg" id="seg46">
+  <div class="head">
+    <span class="no">第 46 段</span>
+    <span class="tm">第23集·下</span>
+    <h3>抗议活动爆发</h3>
+  </div>
+  <p>抗议活动如期举行，成千上万的青年学生走上街头，高呼口号，要求释放被捕同学。陈独秀和李大钊亲自带领队伍，周恩来在狱中通过秘密信件指导行动。抗议活动引起了社会广泛关注，反动政府不得不暂时收敛。然而，抗议活动中，赵世炎不幸被捕，陈望道受伤。</p>
+  <div class="events"><span class="ev">抗议活动举行</span><span class="ev">赵世炎被捕</span><span class="ev">陈望道受伤</span></div>
+</section>
+
+<section class="seg" id="seg47">
+  <div class="head">
+    <span class="no">第 47 段</span>
+    <span class="tm">第24集·上</span>
+    <h3>抗议活动后续</h3>
+  </div>
+  <p>抗议活动结束后，陈独秀和李大钊召集同志们开会总结经验，强调革命斗争的持续性和策略性。周恩来在狱中通过秘密信件传达了上级的指示，要求继续加强学生运动。赵世炎和陈望道汇报了各校学生的反应，表示将继续扩大抗议活动的影响力。陈独秀提出成立学生联合会，以统一行动。</p>
+  <div class="events"><span class="ev">陈独秀总结抗议经验</span><span class="ev">周恩来传达上级指示</span><span class="ev">成立学生联合会</span></div>
+</section>
+
+<section class="seg" id="seg48">
+  <div class="head">
+    <span class="no">第 48 段</span>
+    <span class="tm">第24集·下</span>
+    <h3>总结抗议活动</h3>
+  </div>
+  <p>抗议活动结束后，陈独秀和李大钊召集同志们开会，总结经验教训。周恩来在狱中通过秘密信件传达了反动势力的反应。胡适和蔡元培对抗议活动的效果表示肯定。陈独秀提出要继续扩大宣传，加强组织建设。会议结束后，同志们纷纷行动起来，继续传播革命思想。</p>
+  <div class="events"><span class="ev">陈独秀总结抗议活动</span><span class="ev">周恩来传达反动势力反应</span><span class="ev">胡适和蔡元培肯定活动效果</span></div>
+</section>
+
+<section class="seg" id="seg49">
+  <div class="head">
+    <span class="no">第 49 段</span>
+    <span class="tm">第25集·上</span>
+    <h3>秘密接头</h3>
+  </div>
+  <p>陈独秀和李大钊秘密接头，讨论如何继续革命活动。他们在一家小酒馆内，通过暗号确认身份，讨论了近期反动势力的动向和下一步行动计划。同时，周恩来在狱中通过秘密信件继续为外界提供情报，赵世炎和陈望道也参与了讨论，为革命事业出谋划策。</p>
+  <div class="events"><span class="ev">陈独秀李大钊秘密接头</span><span class="ev">讨论革命活动计划</span><span class="ev">周恩来狱中提供情报</span></div>
+</section>
+
+<section class="seg" id="seg50">
+  <div class="head">
+    <span class="no">第 50 段</span>
+    <span class="tm">第25集·下</span>
+    <h3>密谋新计划</h3>
+  </div>
+  <p>陈独秀和李大钊在秘密接头后，制定新的革命计划。他们决定成立一个秘密组织，以更有效地传播革命思想。同时，周恩来在狱中通过秘密信件传达了反动势力的反应，要求大家提高警惕。胡适和蔡元培对他们的计划表示支持，并提供了帮助。陈独秀还与陈望道讨论了翻译马克思主义著作的事宜。</p>
+  <div class="events"><span class="ev">成立秘密组织</span><span class="ev">制定革命计划</span><span class="ev">周恩来传递情报</span><span class="ev">胡适和蔡元培提供帮助</span></div>
+</section>
+
+<section class="seg" id="seg51">
+  <div class="head">
+    <span class="no">第 51 段</span>
+    <span class="tm">第26集·上</span>
+    <h3>秘密组织成立</h3>
+  </div>
+  <p>陈独秀和李大钊成立秘密组织，旨在更有效地传播革命思想。他们在酒馆内讨论组织架构和行动计划，同时，周恩来在狱中通过秘密信件传达了反动势力的反应，要求大家提高警惕。陈独秀提出要继续扩大影响力，李大钊则强调组织纪律的重要性。</p>
+  <div class="events"><span class="ev">秘密组织成立</span><span class="ev">讨论行动计划</span><span class="ev">周恩来传递情报</span></div>
+</section>
+
+<section class="seg" id="seg52">
+  <div class="head">
+    <span class="no">第 52 段</span>
+    <span class="tm">第26集·下</span>
+    <h3>秘密组织初显成效</h3>
+  </div>
+  <p>陈独秀和李大钊秘密组织成立后，迅速发展壮大。他们在全国各地设立分支机构，秘密传播革命思想。同时，周恩来在狱中通过秘密信件继续与外界保持联系。赵世炎和陈望道等青年学生积极参与组织活动，传播马克思主义。在一次秘密集会上，组织成员讨论了当前革命形势和下一步行动计划，决定扩大影响力，争取更多青年加入革命队伍。</p>
+  <div class="events"><span class="ev">秘密组织成立</span><span class="ev">传播革命思想</span><span class="ev">讨论行动计划</span></div>
+</section>
+
+<section class="seg" id="seg53">
+  <div class="head">
+    <span class="no">第 53 段</span>
+    <span class="tm">第27集·上</span>
+    <h3>秘密行动启动</h3>
+  </div>
+  <p>陈独秀和李大钊秘密组织成立后，迅速行动。陈独秀前往南方发展组织，李大钊在北京巩固基础。他们在各地设立联络点，秘密传播革命思想。周恩来在狱中通过秘密信件继续与外界保持联系，赵世炎和陈望道等青年积极参与活动。同时，反动势力开始注意秘密组织的活动，对革命者进行暗中监视。</p>
+  <div class="events"><span class="ev">陈独秀南行发展组织</span><span class="ev">李大钊巩固北京基础</span><span class="ev">秘密联络点设立</span><span class="ev">周恩来狱中传递信息</span></div>
+</section>
+
+<section class="seg" id="seg54">
+  <div class="head">
+    <span class="no">第 54 段</span>
+    <span class="tm">第27集·下</span>
+    <h3>秘密行动扩大</h3>
+  </div>
+  <p>陈独秀和李大钊的秘密组织行动扩大，陈独秀前往南方发展组织，成功建立多个联络点。李大钊在北京巩固基础，秘密传播革命思想。周恩来在狱中通过秘密信件传达情报，赵世炎和陈望道等青年学生积极参与革命活动，组织宣传队。秘密行动得到迅速发展，革命思想在各地传播。</p>
+  <div class="events"><span class="ev">陈独秀南行发展组织</span><span class="ev">李大钊巩固北京基础</span><span class="ev">周恩来狱中传递情报</span><span class="ev">赵世炎陈望道参与革命</span></div>
+</section>
+
+<section class="seg" id="seg55">
+  <div class="head">
+    <span class="no">第 55 段</span>
+    <span class="tm">第28集·上</span>
+    <h3>南行发展组织</h3>
+  </div>
+  <p>陈独秀南行，成功建立多个联络点，秘密传播革命思想。周恩来在狱中继续通过秘密信件传达情报。赵世炎和陈望道等青年学生积极参与活动，扩大组织影响力。</p>
+  <div class="events"><span class="ev">陈独秀南行建立联络点</span><span class="ev">周恩来狱中传递情报</span><span class="ev">青年学生积极参与活动</span></div>
+</section>
+
+<section class="seg" id="seg56">
+  <div class="head">
+    <span class="no">第 56 段</span>
+    <span class="tm">第28集·下</span>
+    <h3>南行胜利</h3>
+  </div>
+  <p>陈独秀南行成功建立多个联络点，秘密传播革命思想，组织影响力扩大。周恩来在狱中通过秘密信件传达情报。赵世炎和陈望道等青年学生积极参与活动，巩固革命基础。李大钊在北京巩固组织，秘密活动不断。</p>
+  <div class="events"><span class="ev">陈独秀南行建立联络点</span><span class="ev">周恩来狱中传达情报</span><span class="ev">青年学生积极参与活动</span></div>
+</section>
+
+<section class="seg" id="seg57">
+  <div class="head">
+    <span class="no">第 57 段</span>
+    <span class="tm">第29集·上</span>
+    <h3>秘密联络受阻</h3>
+  </div>
+  <p>李大钊在北方的秘密联络遭到破坏，陈独秀南方的行动也受到敌对势力的干扰，两人在不同地区面临着严峻的考验。陈独秀在南方遇到当地反动势力的阻挠，联络点接连被破坏，他不得不改变计划，寻找新的隐蔽地点。李大钊在北方则成功隐藏身份，继续秘密传播革命思想，同时积极寻找新的联络途径。周恩来在狱中通过秘密信件向外界传达情报，虽然条件艰苦，但他坚持不懈，确保了信息的传递。赵世炎和陈望道等青年学生也积极行动，协助陈独秀和李大钊的工作，尽管困难重重，但革命者的决心并未动摇。</p>
+  <div class="events"><span class="ev">陈独秀南行受挫</span><span class="ev">李大钊北方联络受损</span><span class="ev">周恩来狱中传递情报</span></div>
+</section>
+
+<section class="seg" id="seg58">
+  <div class="head">
+    <span class="no">第 58 段</span>
+    <span class="tm">第29集·下</span>
+    <h3>联络受阻再起波澜</h3>
+  </div>
+  <p>陈独秀南方联络点接连被破坏，李大钊北方联络受阻，两人在不同地区面临严峻考验。陈独秀决定改变策略，秘密转移联络点，同时与李大钊保持联系。周恩来在狱中通过秘密信件继续传达情报，赵世炎和陈望道等青年学生继续积极参与活动，扩大组织影响力。李大钊在北方的活动也取得一定进展，两人共同努力，寻找突破困境的方法。</p>
+  <div class="events"><span class="ev">陈独秀改变策略转移联络点</span><span class="ev">周恩来在狱中继续传递情报</span><span class="ev">李大钊北方活动取得进展</span></div>
+</section>
+
+<section class="seg" id="seg59">
+  <div class="head">
+    <span class="no">第 59 段</span>
+    <span class="tm">第30集·上</span>
+    <h3>秘密转移联络点</h3>
+  </div>
+  <p>陈独秀在南方联络点被破坏后，决定改变策略，秘密转移联络点。他通过地下渠道与李大钊保持联系，同时指示赵世炎和陈望道等青年学生寻找新的安全地点。周恩来在狱中通过秘密信件继续传达情报，为革命活动提供支持。李大钊在北方也面临困境，但他坚持组织学生进行抗议活动，以唤起民众对革命的认识。</p>
+  <div class="events"><span class="ev">陈独秀转移联络点</span><span class="ev">周恩来狱中传递情报</span><span class="ev">李大钊组织学生抗议</span></div>
+</section>
+
+<section class="seg" id="seg60">
+  <div class="head">
+    <span class="no">第 60 段</span>
+    <span class="tm">第30集·下</span>
+    <h3>秘密行动展开</h3>
+  </div>
+  <p>陈独秀成功转移南方联络点，李大钊在北方也找到了新的联络方式。赵世炎和陈望道在陈独秀的指示下，找到了一处偏僻的农舍作为新的联络点。周恩来在狱中通过秘密信件向陈独秀和李大钊报告狱中情况，表达了对革命事业的坚定信念。</p>
+  <div class="events"><span class="ev">陈独秀转移联络点</span><span class="ev">李大钊找到新联络方式</span><span class="ev">赵世炎和陈望道找到新地点</span><span class="ev">周恩来报告狱中情况</span></div>
+</section>
+
+<section class="seg" id="seg61">
+  <div class="head">
+    <span class="no">第 61 段</span>
+    <span class="tm">第31集·上</span>
+    <h3>新联络点启用</h3>
+  </div>
+  <p>陈独秀和李大钊在新的联络点会面，讨论革命策略。赵世炎和陈望道成功建立新的联络网络，确保信息的传递。周恩来在狱中通过秘密信件传达消息，告知陈独秀关于革命活动的最新进展。陈独秀决定在南方开展更多革命活动，李大钊则在北方寻求新的支持者。</p>
+  <div class="events"><span class="ev">陈独秀和李大钊会面</span><span class="ev">赵世炎和陈望道建立新联络网</span><span class="ev">周恩来传递狱中信件</span></div>
+</section>
+
+<section class="seg" id="seg62">
+  <div class="head">
+    <span class="no">第 62 段</span>
+    <span class="tm">第31集·下</span>
+    <h3>新联络点稳固</h3>
+  </div>
+  <p>陈独秀和李大钊在新的联络点会面，讨论革命策略。赵世炎和陈望道成功建立新的联络网络，确保信息的传递。周恩来在狱中通过秘密信件传达消息，告知陈独秀关于革命活动的最新进展。同时，地下党成员在各地积极开展工作，组织民众反抗压迫，革命力量逐渐壮大。</p>
+  <div class="events"><span class="ev">陈独秀李大钊会面讨论策略</span><span class="ev">赵世炎陈望道建立联络网络</span><span class="ev">周恩来狱中传达消息</span></div>
+</section>
+
+<section class="seg" id="seg63">
+  <div class="head">
+    <span class="no">第 63 段</span>
+    <span class="tm">第32集·上</span>
+    <h3>寻找周恩来</h3>
+  </div>
+  <p>陈独秀得知周恩来受伤后，亲自前往寻找。在一家小旅馆中，他找到了受伤的周恩来。周恩来虽然受伤，但仍然坚持革命信念。陈独秀安慰周恩来，并商讨下一步行动计划。同时，赵世炎和陈望道在另一处秘密地点继续组织活动，试图恢复联络。</p>
+  <div class="events"><span class="ev">陈独秀寻找周恩来</span><span class="ev">周恩来受伤坚持革命</span><span class="ev">陈独秀安慰周恩来</span><span class="ev">商讨行动计划</span></div>
+</section>
+
+<section class="seg" id="seg64">
+  <div class="head">
+    <span class="no">第 64 段</span>
+    <span class="tm">第32集·下</span>
+    <h3>密信传递</h3>
+  </div>
+  <p>陈独秀与周恩来在旅馆密谈，周恩来传达狱中消息，陈独秀安慰周恩来并商讨行动计划。赵世炎和陈望道成功建立新的联络网络，确保信息传递。周恩来虽受伤，但坚定革命信念。</p>
+  <div class="events"><span class="ev">周恩来传达狱中消息</span><span class="ev">陈独秀安慰周恩来</span><span class="ev">商讨行动计划</span><span class="ev">建立新的联络网络</span></div>
+</section>
+
+<section class="seg" id="seg65">
+  <div class="head">
+    <span class="no">第 65 段</span>
+    <span class="tm">第33集·上</span>
+    <h3>重燃希望之光</h3>
+  </div>
+  <p>陈独秀在旅馆中找到受伤的周恩来，两人商讨下一步行动计划。赵世炎在街头散发传单时被捕，陈独秀设法将其救出。革命者们重新集结，决心继续斗争。同时，陈独秀和李大钊秘密会面，讨论如何在困境中传播革命思想。他们在深夜的街头，用微弱的光照亮了前行的道路。</p>
+  <div class="events"><span class="ev">周恩来受伤，陈独秀寻找</span><span class="ev">赵世炎被捕，陈独秀营救</span><span class="ev">陈独秀与李大钊秘密会面</span></div>
+</section>
+
+<section class="seg" id="seg66">
+  <div class="head">
+    <span class="no">第 66 段</span>
+    <span class="tm">第33集·下</span>
+    <h3>秘密联络受阻</h3>
+  </div>
+  <p>革命者们在寻找新的联络点时，被反动势力发现，联络点被破坏。毛泽东和周恩来决定改变策略，利用夜间在隐蔽地点进行秘密会议，同时尝试通过地下渠道获取新的信息。赵世炎在街头张贴革命标语时被捕，但他的坚定信念鼓舞了其他革命者。</p>
+  <div class="events"><span class="ev">联络点被破坏</span><span class="ev">秘密会议召开</span><span class="ev">赵世炎被捕</span></div>
+</section>
+
+<section class="seg" id="seg67">
+  <div class="head">
+    <span class="no">第 67 段</span>
+    <span class="tm">第34集·上</span>
+    <h3>秘密联络受阻</h3>
+  </div>
+  <p>革命者们在寻找新的联络点时，遭遇了反动势力的阻挠，赵世炎在接头时被捕。陈望道在翻译马克思主义著作时，因保密意识不足，被特务盯上。周恩来巧妙地转移了特务的注意力，使得陈望道得以逃脱。</p>
+  <div class="events"><span class="ev">赵世炎被捕</span><span class="ev">陈望道险遭逮捕</span><span class="ev">周恩来转移特务注意力</span></div>
+</section>
+
+<section class="seg" id="seg68">
+  <div class="head">
+    <span class="no">第 68 段</span>
+    <span class="tm">第34集·下</span>
+    <h3>联络受阻再启程</h3>
+  </div>
+  <p>革命者们在寻找新的联络点时，赵世炎被捕。陈望道被特务盯上，周恩来巧妙转移注意力。陈独秀和李大钊决定改变策略，利用夜间隐蔽地点进行秘密会议。同时，他们通过地下渠道获取新的信息，以继续革命活动。</p>
+  <div class="events"><span class="ev">赵世炎被捕</span><span class="ev">陈望道被盯上</span><span class="ev">转移特务注意力</span><span class="ev">改变联络策略</span></div>
+</section>
+
+<section class="seg" id="seg69">
+  <div class="head">
+    <span class="no">第 69 段</span>
+    <span class="tm">第35集·上</span>
+    <h3>转移联络点</h3>
+  </div>
+  <p>陈独秀和李大钊在转移联络点时被反动势力发现，两人利用智慧和机智成功逃脱，同时寻找新的联络点。陈独秀和李大钊在新的地点重新组织联络，继续推动革命活动。赵世炎在接头时被捕，周恩来巧妙地转移了特务的注意力，成功保护了陈望道。</p>
+  <div class="events"><span class="ev">陈独秀李大钊逃脱追捕</span><span class="ev">赵世炎被捕</span><span class="ev">周恩来保护陈望道</span></div>
+</section>
+
+<section class="seg" id="seg70">
+  <div class="head">
+    <span class="no">第 70 段</span>
+    <span class="tm">第35集·下</span>
+    <h3>重燃希望</h3>
+  </div>
+  <p>陈独秀和李大钊在新的联络点重新组织，赵世炎在狱中坚守信念，周恩来继续转移特务注意力。陈望道成功摆脱特务，继续翻译马克思主义著作。地下渠道传来消息，中共一大即将召开，革命者们重燃希望。</p>
+  <div class="events"><span class="ev">陈独秀李大钊重新组织</span><span class="ev">赵世炎狱中坚守</span><span class="ev">周恩来转移特务</span><span class="ev">陈望道摆脱特务</span></div>
+</section>
+
+<section class="seg" id="seg71">
+  <div class="head">
+    <span class="no">第 71 段</span>
+    <span class="tm">第36集·上</span>
+    <h3>秘密会议再启程</h3>
+  </div>
+  <p>陈独秀和李大钊在夜间隐蔽地点召开秘密会议，讨论新的联络点。赵世炎在狱中坚守信念，周恩来继续转移特务注意力。陈望道成功摆脱特务，继续翻译马克思主义著作。地下渠道传来消息，中共一大即将召开。陈独秀和李大钊决定改变策略，利用夜间隐蔽地点进行秘密会议。同时，他们通过地下渠道传递消息，中共一大即将召开。</p>
+  <div class="events"><span class="ev">陈独秀李大钊召开秘密会议</span><span class="ev">赵世炎狱中坚守信念</span><span class="ev">周恩来转移特务注意力</span><span class="ev">陈望道摆脱特务</span></div>
+</section>
+
+<section class="seg" id="seg72">
+  <div class="head">
+    <span class="no">第 72 段</span>
+    <span class="tm">第36集·下</span>
+    <h3>联络再启</h3>
+  </div>
+  <p>陈独秀和李大钊在新的联络点继续组织活动，秘密联系各地革命者。赵世炎在狱中坚持信仰，陈望道成功转移了特务的注意力，周恩来组织了一次成功的抗议活动，激发了学生的爱国热情。同时，他们积极筹备下一次的革命行动，为革命事业注入新的活力。</p>
+  <div class="events"><span class="ev">陈独秀联络革命者</span><span class="ev">赵世炎狱中坚持信仰</span><span class="ev">陈望道转移特务注意力</span><span class="ev">周恩来组织抗议活动</span></div>
+</section>
+
+<section class="seg" id="seg73">
+  <div class="head">
+    <span class="no">第 73 段</span>
+    <span class="tm">第37集·上</span>
+    <h3>寻找新据点</h3>
+  </div>
+  <p>陈独秀和李大钊在转移联络点时被反动势力发现，两人机智逃脱后，决定前往农村寻找新的活动据点，沿途与农民交流，了解他们的生活状况，为革命宣传做准备。</p>
+  <div class="events"><span class="ev">陈独秀、李大钊逃脱反动势力</span><span class="ev">寻找农村新据点</span><span class="ev">与农民交流</span></div>
+</section>
+
+<section class="seg" id="seg74">
+  <div class="head">
+    <span class="no">第 74 段</span>
+    <span class="tm">第37集·下</span>
+    <h3>转移据点</h3>
+  </div>
+  <p>陈独秀和李大钊在转移联络点时被反动势力发现，机智逃脱后决定前往农村寻找新的活动据点。途中与农民交流，了解生活状况，为革命宣传做准备。抵达农村后，他们利用当地资源，建立起秘密联络点，并开始策划新的革命行动。</p>
+  <div class="events"><span class="ev">逃脱反动势力</span><span class="ev">建立农村联络点</span><span class="ev">策划革命行动</span></div>
+</section>
+
+<section class="seg" id="seg75">
+  <div class="head">
+    <span class="no">第 75 段</span>
+    <span class="tm">第38集·上</span>
+    <h3>农村宣传启程</h3>
+  </div>
+  <p>陈独秀和李大钊抵达农村，开始宣传革命思想。他们利用当地资源，组织农民学习，讲解革命的意义。同时，他们还秘密联系了当地的革命者，准备在农民中发展力量。在此期间，他们遭遇了当地恶霸的阻挠，但凭借智慧和勇气，成功化解了危机，继续宣传革命。</p>
+  <div class="events"><span class="ev">陈独秀李大钊农村宣传</span><span class="ev">组织农民学习革命思想</span><span class="ev">遭遇恶霸阻挠</span><span class="ev">化解危机继续宣传</span></div>
+</section>
+
+<section class="seg" id="seg76">
+  <div class="head">
+    <span class="no">第 76 段</span>
+    <span class="tm">第38集·下</span>
+    <h3>农村宣传深入</h3>
+  </div>
+  <p>陈独秀和李大钊在农村开展革命宣传，组织农民学习，讲解革命意义。同时，他们秘密发展革命力量，成功争取到几位年轻农民加入。在一次秘密会议中，他们讨论如何将革命思想传播到更多农村地区，并决定成立农民协会。然而，他们的行动被当地恶霸发现，恶霸派人企图破坏会议，陈独秀和李大钊巧妙应对，成功化解危机。</p>
+  <div class="events"><span class="ev">组织农民学习</span><span class="ev">秘密发展革命力量</span><span class="ev">成立农民协会</span><span class="ev">化解恶霸破坏</span></div>
+</section>
+
+<section class="seg" id="seg77">
+  <div class="head">
+    <span class="no">第 77 段</span>
+    <span class="tm">第39集·上</span>
+    <h3>农村宣传深入</h3>
+  </div>
+  <p>陈独秀和李大钊在农村宣传革命思想，组织农民学习，讲解革命意义。他们成功争取到几位年轻农民加入革命队伍。在一次秘密会议中，讨论了如何将革命思想传播给更多农民，并计划开展土地改革运动。同时，他们还与当地革命者建立了更紧密的联系，共同策划反封建的行动。然而，随着宣传活动的深入，他们开始感受到反动势力的监视和威胁，形势日益严峻。</p>
+  <div class="events"><span class="ev">农民加入革命队伍</span><span class="ev">秘密会议讨论行动计划</span><span class="ev">感受到反动势力监视</span></div>
+</section>
+
+<section class="seg" id="seg78">
+  <div class="head">
+    <span class="no">第 78 段</span>
+    <span class="tm">第39集·下</span>
+    <h3>农村宣传受阻</h3>
+  </div>
+  <p>陈独秀和李大钊在农村宣传革命思想，遭到当地豪绅的阻挠。他们在一次集会上，陈独秀用生动的比喻激发农民的斗志，李大钊则巧妙地避开敌人耳目，继续在农民中传播革命理念。然而，豪绅派来的打手突然出现，试图破坏集会。陈独秀和李大钊带领农民与打手展开斗争，最终成功击退敌人，保护了集会。</p>
+  <div class="events"><span class="ev">陈独秀激发农民斗志</span><span class="ev">李大钊避开敌人耳目</span><span class="ev">集会遭破坏</span><span class="ev">农民与打手斗争</span></div>
+</section>
+
+<section class="seg" id="seg79">
+  <div class="head">
+    <span class="no">第 79 段</span>
+    <span class="tm">第40集·上</span>
+    <h3>农村宣传受阻再起波折</h3>
+  </div>
+  <p>陈独秀和李大钊在农村宣传革命思想，遭遇豪绅阻挠。在一次集会上，陈独秀用比喻激发农民斗志，李大钊巧妙避开敌人耳目。宣传受阻，但他们决心继续传播革命理念。当地豪绅密报政府，当局派兵包围会场，陈独秀和李大钊在混乱中成功逃脱，继续传播革命火种。</p>
+  <div class="events"><span class="ev">陈独秀激发农民斗志</span><span class="ev">李大钊避开敌人耳目</span><span class="ev">当局派兵包围会场</span><span class="ev">陈李逃脱继续宣传</span></div>
+</section>
+
+<section class="seg" id="seg80">
+  <div class="head">
+    <span class="no">第 80 段</span>
+    <span class="tm">第40集·下</span>
+    <h3>宣传受阻，决心不止</h3>
+  </div>
+  <p>陈独秀和李大钊在农村的宣传遭到当地豪绅的阻挠，他们在一次集会上用生动的比喻激发农民斗志，但宣传受阻。面对困境，他们决心继续传播革命理念，并决定转移宣传地点。陈独秀向豪绅妥协，以避免更大冲突，李大钊则秘密组织农民进行抵抗。同时，毛泽东和周恩来在城市里组织学生抗议，要求政府停止打压革命活动。</p>
+  <div class="events"><span class="ev">陈独秀用比喻激发农民斗志</span><span class="ev">李大钊秘密组织农民抵抗</span><span class="ev">毛泽东和周恩来组织学生抗议</span></div>
+</section>
+
+<section class="seg" id="seg81">
+  <div class="head">
+    <span class="no">第 81 段</span>
+    <span class="tm">第41集·上</span>
+    <h3>转移宣传阵地</h3>
+  </div>
+  <p>陈独秀和李大钊在农村的宣传受阻后，决定转移宣传阵地。他们选择了一个偏远的山区，利用当地的庙会机会，向农民传播革命思想。陈独秀以讲故事的方式吸引听众，李大钊则趁机讲解马克思主义的基本原理。尽管宣传效果有限，但他们坚定了继续斗争的信念。</p>
+  <div class="events"><span class="ev">陈独秀讲故事吸引听众</span><span class="ev">李大钊讲解马克思主义</span><span class="ev">转移宣传阵地至山区</span></div>
+</section>
+
+<section class="seg" id="seg82">
+  <div class="head">
+    <span class="no">第 82 段</span>
+    <span class="tm">第41集·下</span>
+    <h3>宣传新阵地</h3>
+  </div>
+  <p>陈独秀和李大钊选择偏远山区作为新的宣传阵地，利用庙会机会向农民传播革命思想。陈独秀以讲故事吸引听众，李大钊趁机讲解马克思主义。然而，他们的行动被当地恶霸发现，恶霸试图阻止他们，但陈独秀和李大钊机智应对，继续宣传。</p>
+  <div class="events"><span class="ev">选择山区宣传</span><span class="ev">陈独秀讲故事</span><span class="ev">李大钊讲解马克思主义</span><span class="ev">恶霸阻挠</span></div>
+</section>
+
+<section class="seg" id="seg83">
+  <div class="head">
+    <span class="no">第 83 段</span>
+    <span class="tm">第42集·上</span>
+    <h3>偏远山区宣传受阻</h3>
+  </div>
+  <p>陈独秀和李大钊在偏远山区利用庙会传播革命思想，陈独秀以讲故事吸引听众，李大钊讲解马克思主义。当地恶霸发现他们的行动后，企图破坏宣传。李大钊机智应对，转移了宣传地点，继续向农民传播革命理念。</p>
+  <div class="events"><span class="ev">李大钊讲解马克思主义</span><span class="ev">恶霸企图破坏宣传</span><span class="ev">李大钊转移宣传地点</span></div>
+</section>
+
+<section class="seg" id="seg84">
+  <div class="head">
+    <span class="no">第 84 段</span>
+    <span class="tm">第42集·下</span>
+    <h3>山区宣传受阻续集</h3>
+  </div>
+  <p>陈独秀和李大钊在偏远山区继续宣传，当地恶霸企图破坏。李大钊机智转移，宣传效果受影响，但他们决心不放弃。同时，他们发现了一处隐蔽的山洞，决定将其作为新的宣传基地。</p>
+  <div class="events"><span class="ev">恶霸企图破坏宣传</span><span class="ev">李大钊机智转移</span><span class="ev">发现隐蔽山洞</span></div>
+</section>
+
+<section class="seg" id="seg85">
+  <div class="head">
+    <span class="no">第 85 段</span>
+    <span class="tm">第43集·上</span>
+    <h3>山区宣传再起波折</h3>
+  </div>
+  <p>陈独秀和李大钊在山区继续宣传，恶霸势力伺机破坏。李大钊转移宣传地点，陈独秀在隐蔽的山洞中继续宣讲。当地农民被吸引，开始了解革命思想。同时，赵世炎潜入恶霸老巢，收集情报。</p>
+  <div class="events"><span class="ev">陈独秀宣讲革命思想</span><span class="ev">李大钊转移宣传地点</span><span class="ev">赵世炎潜入恶霸老巢</span></div>
+</section>
+
+<section class="seg" id="seg86">
+  <div class="head">
+    <span class="no">第 86 段</span>
+    <span class="tm">第43集·下</span>
+    <h3>起义失败，革命者被捕</h3>
+  </div>
+  <p>陈独秀和李大钊领导的农民起义因敌强我弱而失败，起义军被迫撤退。反动军队紧追不舍，毛泽东和周恩来设法掩护陈独秀和李大钊逃脱。然而，赵世炎和陈望道不幸被捕，革命事业面临新的挑战。起义失败的消息传开后，陈独秀和李大钊决定暂时转入地下，继续策划新的革命行动。</p>
+  <div class="events"><span class="ev">起义失败</span><span class="ev">赵世炎被捕</span><span class="ev">陈望道被捕</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第3集</td><td>陈独秀创办《新青年》，开启新文化运动</td></tr><tr><td>约第10集</td><td>李大钊在北京大学传播马克思主义</td></tr><tr><td>约第20集</td><td>五四运动爆发，学生抗议政府</td></tr><tr><td>约第30集</td><td>中国共产党成立，革命进入新阶段</td></tr><tr><td>约第40集</td><td>革命者遭受迫害，但革命信念坚定</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">新文化运动</span><span class="theme">革命思想</span><span class="theme">青年力量</span><span class="theme">理想信念</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">中国共产党成立，革命者们为理想献身，革命事业继续发展</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-31 17:28 · 模型 glm-4-air,glm-4-flash · 共 86 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

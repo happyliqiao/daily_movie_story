@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐秘的角落 · 分段故事梗概 · 2027-01-01</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>隐秘的角落<span class="year">2020</span></h1>
+    <div class="chips"><span class="chip hot">2027-01-01</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">悬疑/犯罪</span><span class="chip">2020</span><span class="chip">电视剧共 12 集，单集约 45 分钟，每集拆 2 段，全剧共 24 段</span><span class="chip">现代中国</span></div>
+    <div class="logline">三个孩子意外卷入成人世界的罪与谎言，张东升与孩子们互相试探。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 24 段</h2>
+      <ol><li><a href="#seg1">初遇悲剧</a></li>
+<li><a href="#seg2">悲剧发生</a></li>
+<li><a href="#seg3">真相初现</a></li>
+<li><a href="#seg4">真相揭晓</a></li>
+<li><a href="#seg5">真相的阴影</a></li>
+<li><a href="#seg6">真相的代价</a></li>
+<li><a href="#seg7">真相的冲击</a></li>
+<li><a href="#seg8">真相的阴影笼罩</a></li>
+<li><a href="#seg9">警局审讯</a></li>
+<li><a href="#seg10">真相的揭露</a></li>
+<li><a href="#seg11">真相的阴影蔓延</a></li>
+<li><a href="#seg12">审讯与真相</a></li>
+<li><a href="#seg13">真相的冲击</a></li>
+<li><a href="#seg14">真相的阴影</a></li>
+<li><a href="#seg15">真相的裂痕</a></li>
+<li><a href="#seg16">真相的裂痕加剧</a></li>
+<li><a href="#seg17">真相迷雾渐浓</a></li>
+<li><a href="#seg18">真相的转折点</a></li>
+<li><a href="#seg19">废弃工厂的追捕</a></li>
+<li><a href="#seg20">真相揭露</a></li>
+<li><a href="#seg21">真相的阴影</a></li>
+<li><a href="#seg22">真相的裂痕</a></li>
+<li><a href="#seg23">真相的终结</a></li>
+<li><a href="#seg24">真相大白</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">张东升</span><span class="r">主角</span></div><div class="d">心理扭曲的男子，家庭悲剧的制造者</div></div>
+<div class="person"><div><span class="n">王立秋</span><span class="r">关键配角</span></div><div class="d">孩子母亲，家庭破碎的受害者</div></div>
+<div class="person"><div><span class="n">朱朝阳</span><span class="r">关键配角</span></div><div class="d">聪明机智的孩子，目睹谋杀的见证者</div></div>
+<div class="person"><div><span class="n">严峰</span><span class="r">关键配角</span></div><div class="d">警察，案件调查的关键人物</div></div>
+<div class="person"><div><span class="n">陈静文</span><span class="r">关键配角</span></div><div class="d">朱朝阳的班主任，关注孩子的成长</div></div>
+<div class="person"><div><span class="n">王瑶</span><span class="r">关键配角</span></div><div class="d">朱朝阳的邻居，与孩子关系密切</div></div>
+<div class="person"><div><span class="n">王立秋的丈夫</span><span class="r">对手</span></div><div class="d">家庭暴力的施暴者，与王立秋离婚</div></div>
+<div class="person"><div><span class="n">张东升的妻子</span><span class="r">关键配角</span></div><div class="d">张东升的家庭悲剧的受害者</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">发现谋杀</span><span class="ds">三个孩子无意中拍摄到一起谋杀，生活被卷入犯罪漩涡</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">互相试探</span><span class="ds">张东升与孩子们互相试探，家庭创伤和道德选择加深危险</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">真相大白</span><span class="ds">警察介入调查，真相逐渐浮出水面</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">后果与救赎</span><span class="ds">人物面临各自的后果，寻求救赎之路</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>初遇悲剧</h3>
+  </div>
+  <p>张东升与妻子争吵，妻子自杀身亡，张东升目睹一切。朱朝阳和王瑶在公园玩耍，意外发现张东升妻子尸体。王立秋发现女儿不见，焦急寻找。</p>
+  <div class="events"><span class="ev">张东升目睹妻子自杀</span><span class="ev">朱朝阳和王瑶发现尸体</span><span class="ev">王立秋寻找女儿</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>悲剧发生</h3>
+  </div>
+  <p>张东升目睹妻子自杀，悲痛欲绝；朱朝阳和王瑶在公园发现尸体，报警。王立秋焦急寻找女儿，与警察一同寻找线索。张东升在警方询问下保持沉默，内心痛苦。</p>
+  <div class="events"><span class="ev">张东升目睹妻子自杀</span><span class="ev">朱朝阳发现尸体报警</span><span class="ev">王立秋寻找女儿</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>真相初现</h3>
+  </div>
+  <p>王立秋在公园发现女儿不见，焦急寻找。朱朝阳和王瑶在公园发现张东升妻子的尸体，报警。警方介入调查，张东升在询问下保持沉默。王立秋的丈夫因家庭暴力被捕，王立秋情绪崩溃。朱朝阳在陈静文的鼓励下，开始面对自己的恐惧。</p>
+  <div class="events"><span class="ev">王立秋寻找女儿发现尸体</span><span class="ev">朱朝阳报警，警方介入</span><span class="ev">张东升保持沉默</span><span class="ev">王立秋丈夫被捕</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>真相揭晓</h3>
+  </div>
+  <p>王立秋的丈夫因家庭暴力被捕，警方调查发现张东升妻子自杀并非意外，而是他亲手所为。朱朝阳和王瑶被警方传唤，王立秋情绪崩溃，在警察面前崩溃大哭。张东升在警局沉默不语，内心充满悔恨。</p>
+  <div class="events"><span class="ev">张东升妻子自杀真相曝光</span><span class="ev">王立秋丈夫被捕</span><span class="ev">朱朝阳和王瑶被警方传唤</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>真相的阴影</h3>
+  </div>
+  <p>王立秋在警局情绪崩溃，朱朝阳和王瑶被警方传唤。张东升在警局沉默不语，内心痛苦。王立秋的丈夫因家庭暴力被捕。朱朝阳和王瑶在警局回忆发现尸体的经过。张东升的妻子自杀真相逐渐浮出水面。</p>
+  <div class="events"><span class="ev">王立秋情绪崩溃</span><span class="ev">朱朝阳和王瑶被传唤</span><span class="ev">张东升妻子自杀真相浮出水面</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>真相的代价</h3>
+  </div>
+  <p>王立秋在警局情绪崩溃，朱朝阳和王瑶被警方传唤。张东升在警局沉默不语，内心痛苦。王立秋的丈夫因家庭暴力被捕。朱朝阳和王瑶在警局回忆发现尸体的经过。张东升的妻子自杀。警方调查发现张东升妻子自杀并非意外，而是他亲手所为。朱朝阳和王瑶被警方询问，两人紧张地回忆发现尸体的经过，同时担心自己的安全。张东升在警局沉默不语，内心痛苦。王立秋在警局情绪崩溃，无法接受丈夫的暴力行为和妻子的死。警方对案件有了新的线索，案件调查进入关键阶段。</p>
+  <div class="events"><span class="ev">王立秋情绪崩溃</span><span class="ev">朱朝阳和王瑶被警方传唤</span><span class="ev">张东升沉默不语</span><span class="ev">警方调查新线索</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>真相的冲击</h3>
+  </div>
+  <p>朱朝阳和王瑶被警方传唤，王立秋情绪崩溃，在警局崩溃大哭。朱朝阳回忆起与王瑶发现尸体的经过，王立秋的丈夫因家庭暴力被捕。张东升在警局沉默不语，内心痛苦。王瑶向朱朝阳透露张东升妻子自杀的真相。</p>
+  <div class="events"><span class="ev">朱朝阳和王瑶被警方传唤</span><span class="ev">王立秋情绪崩溃大哭</span><span class="ev">朱朝阳回忆发现尸体经过</span><span class="ev">王立秋丈夫被捕</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>真相的阴影笼罩</h3>
+  </div>
+  <p>朱朝阳和王瑶在警局回忆发现尸体的经过，王立秋情绪崩溃，在警局崩溃大哭。张东升在警局沉默不语，内心痛苦。王立秋的丈夫因家庭暴力被捕。张东升的妻子自杀，家庭悲剧加剧。朱朝阳在王瑶的鼓励下，决定保护自己和王瑶的秘密。</p>
+  <div class="events"><span class="ev">朱朝阳回忆发现尸体经过</span><span class="ev">王立秋情绪崩溃大哭</span><span class="ev">张东升沉默不语内心痛苦</span><span class="ev">王立秋丈夫被捕</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>警局审讯</h3>
+  </div>
+  <p>朱朝阳和王瑶在警局接受审讯，王立秋情绪崩溃，朱朝阳回忆发现尸体的经过。王立秋的丈夫被正式逮捕，张东升在警局沉默不语，内心痛苦。警方对案件的调查有了新的进展。</p>
+  <div class="events"><span class="ev">朱朝阳和王瑶接受审讯</span><span class="ev">王立秋情绪崩溃</span><span class="ev">王立秋丈夫被捕</span><span class="ev">警方调查进展</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>真相的揭露</h3>
+  </div>
+  <p>朱朝阳和王瑶在警局接受审讯，王立秋情绪崩溃，朱朝阳回忆发现尸体的经过。王立秋的丈夫被正式逮捕，张东升在警局沉默不语，内心痛苦。警方对案件的调查有了新的进展。王瑶向警方提供了关键线索，案件出现转机。</p>
+  <div class="events"><span class="ev">朱朝阳回忆发现尸体</span><span class="ev">王立秋丈夫被捕</span><span class="ev">王瑶提供关键线索</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>真相的阴影蔓延</h3>
+  </div>
+  <p>王立秋的丈夫在狱中自杀，张东升情绪崩溃，朱朝阳和王瑶被带到警局接受第二次审讯，朱朝阳对王瑶的保护感到疑惑。王瑶在审讯中保持沉默，而朱朝阳则试图保护王瑶，两人之间的关系变得紧张。</p>
+  <div class="events"><span class="ev">王立秋丈夫自杀</span><span class="ev">朱朝阳和王瑶被再次审讯</span><span class="ev">朱朝阳保护王瑶</span><span class="ev">王瑶保持沉默</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>审讯与真相</h3>
+  </div>
+  <p>朱朝阳和王瑶在警局接受第二次审讯，朱朝阳对王瑶的保护感到疑惑。王瑶在审讯中保持沉默，朱朝阳试图保护她。张东升情绪崩溃，王立秋的丈夫在狱中自杀。警方调查深入，案件逐渐明朗化。</p>
+  <div class="events"><span class="ev">朱朝阳接受审讯</span><span class="ev">王瑶保持沉默</span><span class="ev">张东升情绪崩溃</span><span class="ev">王立秋丈夫自杀</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>真相的冲击</h3>
+  </div>
+  <p>王立秋的丈夫在狱中自杀，张东升情绪崩溃，朱朝阳和王瑶在警局接受第二次审讯，王瑶保持沉默。张东升在警局中沉默不语，内心痛苦。朱朝阳试图保护王瑶，但对其沉默感到疑惑。警方调查深入，案件陷入僵局。</p>
+  <div class="events"><span class="ev">王立秋丈夫自杀</span><span class="ev">张东升情绪崩溃</span><span class="ev">朱朝阳王瑶二次审讯</span><span class="ev">案件调查深入</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>真相的阴影</h3>
+  </div>
+  <p>朱朝阳和王瑶在王瑶家继续调查真相，王瑶的母亲突然回家，王瑶紧张地掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。王立秋的丈夫在警局接受审讯，张东升试图联系他，但被严峰阻止。王立秋的丈夫自杀，留下遗书。朱朝阳和王瑶决定揭露真相。</p>
+  <div class="events"><span class="ev">王瑶母亲突然回家，王瑶紧张掩饰</span><span class="ev">朱朝阳和王瑶决定继续调查</span><span class="ev">王立秋丈夫自杀，留下遗书</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>真相的裂痕</h3>
+  </div>
+  <p>朱朝阳和王瑶在王瑶家继续调查真相，王瑶的母亲突然回家，王瑶紧张地掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。王立秋的丈夫在警局接受审讯，张东升试图联系王瑶，但被王瑶拒绝。朱朝阳向王瑶透露自己对真相的怀疑，王瑶表示愿意帮助。同时，警方在调查中发现新的线索，案件更加扑朔迷离。</p>
+  <div class="events"><span class="ev">王瑶母亲突然回家</span><span class="ev">朱朝阳和王瑶继续调查</span><span class="ev">王立秋丈夫警局受审</span><span class="ev">张东升联系王瑶被拒</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>真相的裂痕加剧</h3>
+  </div>
+  <p>朱朝阳和王瑶继续调查真相，王瑶的母亲突然回家，王瑶紧张地掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。王立秋的丈夫在警局接受审讯，张东升试图联系他，但被拒绝。王瑶的母亲发现两人调查真相，警告他们不要多管闲事。朱朝阳和王瑶决定深入调查，寻找更多线索。</p>
+  <div class="events"><span class="ev">朱朝阳和王瑶继续调查真相</span><span class="ev">王瑶的母亲警告两人不要多管闲事</span><span class="ev">王立秋的丈夫在警局接受审讯</span><span class="ev">张东升试图联系王立秋的丈夫被拒绝</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>真相迷雾渐浓</h3>
+  </div>
+  <p>警察严峰追捕张东升，张东升藏匿于废弃工厂。朱朝阳和王瑶在王瑶家讨论真相，王瑶的母亲突然回家，王瑶紧张地掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。</p>
+  <div class="events"><span class="ev">严峰追捕张东升</span><span class="ev">王瑶母亲回家，王瑶紧张</span><span class="ev">朱朝阳和王瑶决定继续调查</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>真相的转折点</h3>
+  </div>
+  <p>警察严峰在废弃工厂找到张东升，将其制服。朱朝阳和王瑶在王瑶家继续调查，王瑶的母亲突然回家，王瑶紧张地掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。王立秋的丈夫在警局接受审讯，张东升试图联系他，但被拒绝。</p>
+  <div class="events"><span class="ev">警察严峰制服张东升</span><span class="ev">朱朝阳和王瑶继续调查</span><span class="ev">王瑶的母亲突然回家</span><span class="ev">王立秋的丈夫警局受审</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>废弃工厂的追捕</h3>
+  </div>
+  <p>警察严峰在废弃工厂找到张东升，将其制服。朱朝阳和王瑶在王瑶家继续调查，王瑶的母亲突然回家，王瑶紧张地掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。王立秋的丈夫在警局接受审讯，张东升试图联系他，但被拒绝。</p>
+  <div class="events"><span class="ev">警察找到张东升</span><span class="ev">朱朝阳和王瑶继续调查</span><span class="ev">王瑶的母亲回家</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>警察严峰在废弃工厂制服张东升，朱朝阳和王瑶继续调查，王瑶的母亲突然回家，王瑶紧张掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。王立秋与丈夫的矛盾激化，最终爆发争吵。张东升的妻子在绝望中自杀。</p>
+  <div class="events"><span class="ev">警察制服张东升</span><span class="ev">朱朝阳和王瑶继续调查</span><span class="ev">王瑶母亲突然回家</span><span class="ev">王立秋与丈夫争吵</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>真相的阴影</h3>
+  </div>
+  <p>警察严峰制服张东升，朱朝阳和王瑶继续调查。王瑶的母亲突然回家，王瑶紧张掩饰。朱朝阳意识到王瑶可能知道更多，两人决定继续调查。王立秋与丈夫的矛盾激化，最终导致离婚。张东升的妻子自杀，真相更加复杂。</p>
+  <div class="events"><span class="ev">警察制服张东升</span><span class="ev">朱朝阳和王瑶继续调查</span><span class="ev">王瑶母亲回家，王瑶紧张</span><span class="ev">王立秋与丈夫矛盾激化</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>真相的裂痕</h3>
+  </div>
+  <p>王立秋与丈夫的矛盾升级，最终导致离婚。朱朝阳和王瑶继续调查，发现王瑶的母亲与案件有关。警察严峰调查张东升，发现其妻子自杀。朱朝阳和王瑶决定深入调查，揭开真相的面纱。</p>
+  <div class="events"><span class="ev">王立秋与丈夫离婚</span><span class="ev">朱朝阳和王瑶继续调查</span><span class="ev">发现王瑶母亲涉案</span><span class="ev">张东升妻子自杀</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>真相的终结</h3>
+  </div>
+  <p>朱朝阳和王瑶在王瑶家找到关键证据，严峰和陈静文调查王立秋，王立秋与丈夫对峙。王瑶的母亲透露真相，朱朝阳揭露真相。</p>
+  <div class="events"><span class="ev">朱朝阳和王瑶找到关键证据</span><span class="ev">严峰和陈静文调查王立秋</span><span class="ev">王立秋与丈夫对峙</span><span class="ev">王瑶的母亲透露真相</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>朱朝阳和王瑶在王瑶家找到关键证据，严峰和陈静文调查王立秋，王立秋与丈夫对峙。王瑶的母亲透露真相，朱朝阳揭露真相。王立秋的丈夫承认罪行，王立秋崩溃。张东升被逮捕，真相终于大白。</p>
+  <div class="events"><span class="ev">王瑶家找到关键证据</span><span class="ev">王立秋与丈夫对峙</span><span class="ev">王瑶的母亲透露真相</span><span class="ev">朱朝阳揭露真相</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>第3集</td><td>张东升与朱朝阳第一次相遇，开始试探孩子</td></tr><tr><td>第6集</td><td>朱朝阳意识到自己可能成为目击者，开始保护自己</td></tr><tr><td>第9集</td><td>警察介入调查，案件有了新进展</td></tr><tr><td>第11集</td><td>张东升的妻子自杀，真相更加复杂</td></tr><tr><td>第12集</td><td>最终真相大白，人物面临各自的结局</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">家庭悲剧</span><span class="theme">道德困境</span><span class="theme">成长与救赎</span><span class="theme">真相与谎言</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">朱朝阳最终揭露了真相，但代价是沉重的，每个人物都面临着自己的后果，而生活似乎回到了平静，但罪恶的阴影永远无法抹去。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2027-01-01 17:21 · 模型 glm-4-air,glm-4-flash · 共 24 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

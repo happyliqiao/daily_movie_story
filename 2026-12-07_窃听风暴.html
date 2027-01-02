@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>窃听风暴 · 分段故事梗概 · 2026-12-07</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>窃听风暴<span class="year">2006</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-07</span><span class="chip">电影</span><span class="chip">德国</span><span class="chip">剧情/政治</span><span class="chip">2006</span><span class="chip">电影片长约 125 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">20世纪80年代东德</span></div>
+    <div class="logline">东德秘密警察魏斯勒监听剧作家夫妇，人性触动下转向保护。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">监听启动</a></li>
+<li><a href="#seg2">初次交锋</a></li>
+<li><a href="#seg3">初次交锋升级</a></li>
+<li><a href="#seg4">危机初现</a></li>
+<li><a href="#seg5">密谈揭露</a></li>
+<li><a href="#seg6">密谈动摇</a></li>
+<li><a href="#seg7">密谈动摇续</a></li>
+<li><a href="#seg8">私会玛格达</a></li>
+<li><a href="#seg9">私会动摇</a></li>
+<li><a href="#seg10">密会泄露危机</a></li>
+<li><a href="#seg11">密谋行动曝光</a></li>
+<li><a href="#seg12">逃离计划败露</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">魏斯勒</span><span class="r">主角</span></div><div class="d">秘密警察，监听剧作家夫妇</div></div>
+<div class="person"><div><span class="n">格罗斯</span><span class="r">对手</span></div><div class="d">剧作家，政治上的对立面</div></div>
+<div class="person"><div><span class="n">克里斯蒂安</span><span class="r">关键配角</span></div><div class="d">剧作家，格罗斯的恋人</div></div>
+<div class="person"><div><span class="n">玛格达</span><span class="r">关键配角</span></div><div class="d">克里斯蒂安的妻子，格罗斯的密友</div></div>
+<div class="person"><div><span class="n">海因里希</span><span class="r">关键配角</span></div><div class="d">魏斯勒的上司，秘密警察头目</div></div>
+<div class="person"><div><span class="n">克劳迪娅</span><span class="r">关键配角</span></div><div class="d">玛格达的妹妹，克里斯蒂安的学生</div></div>
+<div class="person"><div><span class="n">贝特曼</span><span class="r">关键配角</span></div><div class="d">克里斯蒂安的朋友，东德异议人士</div></div>
+<div class="person"><div><span class="n">米歇尔</span><span class="r">关键配角</span></div><div class="d">克劳迪娅的男友，东德异议人士</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">监听开始</span><span class="ds">魏斯勒开始监听格罗斯和克里斯蒂安</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">人性触动</span><span class="ds">魏斯勒被格罗斯和克里斯蒂安的人性所打动</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">转向保护</span><span class="ds">魏斯勒决定保护格罗斯和克里斯蒂安</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">危机爆发</span><span class="ds">格罗斯和克里斯蒂安的政治活动引发东德政府注意</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">结局</span><span class="ds">格罗斯和克里斯蒂安逃离东德，魏斯勒面临选择</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>监听启动</h3>
+  </div>
+  <p>魏斯勒被派往监听格罗斯和克里斯蒂安的住宅，他开始记录两人的对话，同时注意到克里斯蒂安和玛格达的亲密关系，以及格罗斯对政治的敏感态度。魏斯勒在监听过程中，对两人的生活产生了兴趣。</p>
+  <div class="events"><span class="ev">魏斯勒开始监听格罗斯和克里斯蒂安</span><span class="ev">魏斯勒注意到克里斯蒂安和玛格达的亲密关系</span><span class="ev">魏斯勒了解到格罗斯的政治态度</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:21</span>
+    <h3>初次交锋</h3>
+  </div>
+  <p>魏斯勒开始监听格罗斯和克里斯蒂安的对话，他记录下格罗斯对剧本的修改意见，克里斯蒂安则表达了对现状的不满。魏斯勒在监听过程中，注意到玛格达对克里斯蒂安的支持。在一次对话中，克里斯蒂安提到他即将参加一个政治集会，魏斯勒意识到格罗斯和克里斯蒂安的政治立场。他开始思考自己的监听任务，内心的矛盾逐渐显现。</p>
+  <div class="events"><span class="ev">魏斯勒开始监听格罗斯和克里斯蒂安的对话</span><span class="ev">格罗斯修改剧本意见</span><span class="ev">克里斯蒂安表达不满</span><span class="ev">玛格达支持克里斯蒂安</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:21–00:31</span>
+    <h3>初次交锋升级</h3>
+  </div>
+  <p>魏斯勒在监听中记录下格罗斯对剧本的修改意见，克里斯蒂安对现状的不满表达更加激烈。玛格达对克里斯蒂安的支持愈发明显，三人之间的对话充满火药味。魏斯勒在监听室内，对这段对话感到不安。同时，海因里希对魏斯勒的监听进度表示不满，要求他加大力度。</p>
+  <div class="events"><span class="ev">格罗斯修改剧本</span><span class="ev">克里斯蒂安表达不满</span><span class="ev">玛格达支持克里斯蒂安</span><span class="ev">海因里希催促魏斯勒</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:31–00:42</span>
+    <h3>危机初现</h3>
+  </div>
+  <p>魏斯勒在监听中意外发现克里斯蒂安和玛格达的密谈，内容涉及政治敏感话题。他记录下两人的对话，同时注意到玛格达对克里斯蒂安的担忧。魏斯勒开始意识到格罗斯和克里斯蒂安的政治立场可能引发严重后果。</p>
+  <div class="events"><span class="ev">魏斯勒发现克里斯蒂安和玛格达的密谈</span><span class="ev">记录下敏感对话内容</span><span class="ev">意识到政治立场可能引发后果</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:42–00:52</span>
+    <h3>密谈揭露</h3>
+  </div>
+  <p>魏斯勒监听到克里斯蒂安和玛格达的密谈，内容涉及政治敏感话题。玛格达对克里斯蒂安的担忧溢于言表，克里斯蒂安则表达了对现状的绝望。魏斯勒在监听室内，内心开始动摇，他记录下对话内容，同时思考自己的立场。</p>
+  <div class="events"><span class="ev">玛格达担忧克里斯蒂安</span><span class="ev">克里斯蒂安表达绝望</span><span class="ev">魏斯勒内心动摇</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:52–01:02</span>
+    <h3>密谈动摇</h3>
+  </div>
+  <p>魏斯勒监听到克里斯蒂安和玛格达的密谈，内容涉及政治敏感话题。玛格达对克里斯蒂安的担忧溢于言表，克里斯蒂安则表达了对现状的绝望。魏斯勒在监听室内，内心开始动摇，他意识到自己可能正在监听无辜者。魏斯勒决定暂时停止监听，去寻找更多证据。</p>
+  <div class="events"><span class="ev">监听密谈</span><span class="ev">玛格达担忧</span><span class="ev">克里斯蒂安绝望</span><span class="ev">魏斯勒动摇</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:02–01:13</span>
+    <h3>密谈动摇续</h3>
+  </div>
+  <p>魏斯勒在监听室内，内心动摇愈发明显。他开始怀疑自己的职责，对克里斯蒂安和玛格达的对话内容感到不安。他决定暂时停止监听，私下与玛格达见面，试图了解她的真实想法。玛格达透露了克里斯蒂安的政治活动，魏斯勒意识到自己可能正在监听无辜的人。魏斯勒在道德与职责之间挣扎，内心痛苦不已。</p>
+  <div class="events"><span class="ev">魏斯勒停止监听</span><span class="ev">魏斯勒与玛格达见面</span><span class="ev">玛格达透露克里斯蒂安的政治活动</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:13–01:23</span>
+    <h3>私会玛格达</h3>
+  </div>
+  <p>魏斯勒决定暂时停止监听，私下与玛格达见面，试图了解她的真实想法。玛格达对魏斯勒的举动感到惊讶，但并未拒绝。两人交谈中，玛格达透露了克里斯蒂安对现状的绝望和对自由的渴望。魏斯勒被玛格达的真诚所打动，内心更加矛盾。他决定继续监听，但开始对克里斯蒂安产生同情。魏斯勒离开玛格达的住处，心中充满困惑。</p>
+  <div class="events"><span class="ev">魏斯勒私会玛格达</span><span class="ev">玛格达透露克里斯蒂安的想法</span><span class="ev">魏斯勒对克里斯蒂安产生同情</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:23–01:34</span>
+    <h3>私会动摇</h3>
+  </div>
+  <p>魏斯勒在监听室内，内心动摇愈发明显。他开始怀疑自己的职责，对克里斯蒂安和玛格达的对话内容感到不安。他决定暂时停止监听，私下与玛格达见面，试图了解她的真实想法。玛格达对魏斯勒的举动感到惊讶，但并未拒绝。两人交谈中，玛格达透露了克里斯蒂安对现状的绝望和对自由的渴望。魏斯勒被玛格达的坦诚所打动，他意识到自己的监听行为可能对这对夫妇造成了伤害。</p>
+  <div class="events"><span class="ev">魏斯勒决定停止监听</span><span class="ev">魏斯勒与玛格达私会</span><span class="ev">玛格达透露克里斯蒂安的绝望</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:34–01:44</span>
+    <h3>密会泄露危机</h3>
+  </div>
+  <p>魏斯勒在监听室内，玛格达的妹妹克劳迪娅因好奇进入监听室，意外听到魏斯勒与玛格达的对话。克劳迪娅离开后，将此事告知了克里斯蒂安。克里斯蒂安意识到监听的存在，决定采取行动。魏斯勒在犹豫是否继续监听时，海因里希提醒他职责所在，魏斯勒内心挣扎。</p>
+  <div class="events"><span class="ev">克劳迪娅意外听到监听内容</span><span class="ev">克里斯蒂安得知监听存在</span><span class="ev">魏斯勒面临是否继续监听的抉择</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:44–01:55</span>
+    <h3>密谋行动曝光</h3>
+  </div>
+  <p>格罗斯和克里斯蒂安的密谋逃离计划被魏斯勒记录，玛格达提醒克里斯蒂安注意安全，克里斯蒂安保证会带她一起走。魏斯勒的监听行动被海因里希发现，海因里希警告魏斯勒要小心，但魏斯勒未予理会。</p>
+  <div class="events"><span class="ev">格罗斯和克里斯蒂安密谋逃离</span><span class="ev">玛格达提醒注意安全</span><span class="ev">魏斯勒监听行动被发现</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:55–02:05</span>
+    <h3>逃离计划败露</h3>
+  </div>
+  <p>克里斯蒂安和格罗斯的逃离计划在玛格达家中被魏斯勒暗中记录，海因里希警告魏斯勒要小心。玛格达提醒克里斯蒂安注意安全，克里斯蒂安保证会带她一起走。魏斯勒的监听行动被海因里希发现，海因里希警告魏斯勒要小心。</p>
+  <div class="events"><span class="ev">逃离计划被监听</span><span class="ev">玛格达提醒注意安全</span><span class="ev">海因里希警告魏斯勒</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第10分钟</td><td>魏斯勒开始监听格罗斯和克里斯蒂安的对话</td></tr><tr><td>约第50分钟</td><td>魏斯勒决定不再执行监听任务</td></tr><tr><td>约第70分钟</td><td>格罗斯和克里斯蒂安的政治活动引发东德政府注意</td></tr><tr><td>约第90分钟</td><td>克里斯蒂安和玛格达被捕</td></tr><tr><td>约第110分钟</td><td>格罗斯试图逃离东德</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">政治压迫</span><span class="theme">人性与道德</span><span class="theme">背叛与忠诚</span><span class="theme">自由与束缚</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">格罗斯和克里斯蒂安成功逃离东德，魏斯勒面临道德抉择，电影以他的沉默结束</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-07 09:48 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

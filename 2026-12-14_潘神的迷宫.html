@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潘神的迷宫 · 分段故事梗概 · 2026-12-14</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>潘神的迷宫<span class="year">2006</span></h1>
+    <div class="chips"><span class="chip hot">2026-12-14</span><span class="chip">电影</span><span class="chip">墨西哥/西班牙</span><span class="chip">奇幻/战争</span><span class="chip">2006</span><span class="chip">电影片长约 122 分钟，按每 10 分钟一段切分，共 12 段</span><span class="chip">墨西哥内战时期，军营与地下迷宫</span></div>
+    <div class="logline">奥菲莉亚在军营与迷宫间寻找父亲，奇幻任务成为对抗暴力的方式。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 12 段</h2>
+      <ol><li><a href="#seg1">军营初见</a></li>
+<li><a href="#seg2">迷宫入口</a></li>
+<li><a href="#seg3">养母的暗示</a></li>
+<li><a href="#seg4">迷宫初探</a></li>
+<li><a href="#seg5">迷宫的秘密</a></li>
+<li><a href="#seg6">真相揭露</a></li>
+<li><a href="#seg7">迷宫深处遇险境</a></li>
+<li><a href="#seg8">迷宫深处的危机</a></li>
+<li><a href="#seg9">迷宫中的挑战</a></li>
+<li><a href="#seg10">生死较量</a></li>
+<li><a href="#seg11">军营的危机</a></li>
+<li><a href="#seg12">真相揭露</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">奥菲莉亚</span><span class="r">主角</span></div><div class="d">寻找父亲，勇敢对抗邪恶</div></div>
+<div class="person"><div><span class="n">弗洛雷斯</span><span class="r">关键配角</span></div><div class="d">奥菲莉亚的养父，军营指挥官</div></div>
+<div class="person"><div><span class="n">伊斯拉</span><span class="r">关键配角</span></div><div class="d">奥菲莉亚的养母，神秘角色</div></div>
+<div class="person"><div><span class="n">卡洛斯</span><span class="r">关键配角</span></div><div class="d">奥菲莉亚的青梅竹马，军营士兵</div></div>
+<div class="person"><div><span class="n">潘多拉</span><span class="r">关键配角</span></div><div class="d">迷宫中的女巫，引导奥菲莉亚</div></div>
+<div class="person"><div><span class="n">弗洛雷斯将军</span><span class="r">对手</span></div><div class="d">奥菲莉亚的亲生父亲，军营的敌人</div></div>
+<div class="person"><div><span class="n">黑王子</span><span class="r">关键配角</span></div><div class="d">迷宫中的邪恶势力</div></div>
+<div class="person"><div><span class="n">国王</span><span class="r">关键配角</span></div><div class="d">迷宫中的正义守护者</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">军营生活</span><span class="ds">奥菲莉亚在军营中适应生活，遭遇冲突</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">迷宫探险</span><span class="ds">奥菲莉亚进入迷宫，寻找父亲</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">对抗邪恶</span><span class="ds">奥菲莉亚与黑王子对抗，保护迷宫的纯真</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">真相大白</span><span class="ds">奥菲莉亚揭开真相，揭示父亲身份</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">00:00–00:10</span>
+    <h3>军营初见</h3>
+  </div>
+  <p>奥菲莉亚跟随养父弗洛雷斯进入军营，初次体验军营生活。她目睹了士兵们的训练和军营的纪律，对军营的环境感到陌生而好奇。在与士兵们的互动中，奥菲莉亚展现了她的勇气和聪明，赢得了大家的尊重。</p>
+  <div class="events"><span class="ev">奥菲莉亚进入军营</span><span class="ev">观察士兵训练</span><span class="ev">与士兵互动</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">00:10–00:20</span>
+    <h3>迷宫入口</h3>
+  </div>
+  <p>奥菲莉亚在军营中度过紧张的第一夜，次日清晨，她跟随养父弗洛雷斯前往迷宫入口。途中，奥菲莉亚目睹了军营士兵的训练，对即将踏入的未知世界充满好奇。到达迷宫入口，奥菲莉亚被迷宫的神秘氛围所吸引，她鼓起勇气，踏入了迷宫。在迷宫深处，她遇到了一位神秘女子，这位女子自称是迷宫的守护者，她告诉奥菲莉亚，只有通过迷宫的考验，才能找到她的父亲。奥菲莉亚决定接受挑战，开始了她的奇幻冒险。</p>
+  <div class="events"><span class="ev">奥菲莉亚踏入迷宫</span><span class="ev">遇到神秘女子</span><span class="ev">接受迷宫考验</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">00:20–00:30</span>
+    <h3>养母的暗示</h3>
+  </div>
+  <p>奥菲莉亚在军营中与养母伊斯拉交流，伊斯拉对迷宫的秘密有所暗示，让奥菲莉亚感到困惑。她开始怀疑自己与迷宫之间是否存在某种联系，这让她更加坚定了要寻找真相的决心。</p>
+  <div class="events"><span class="ev">奥菲莉亚与养母交流</span><span class="ev">伊斯拉暗示迷宫秘密</span><span class="ev">奥菲莉亚怀疑与迷宫的联系</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">00:30–00:41</span>
+    <h3>迷宫初探</h3>
+  </div>
+  <p>奥菲莉亚与养父弗洛雷斯抵达迷宫入口，开始探险。她目睹了迷宫的神秘氛围，与养父分开后，奥菲莉亚在迷宫中迷路，却意外发现了一扇通往另一个世界的门。她勇敢地推开这扇门，进入了一个充满奇幻生物的领域。在探索过程中，奥菲莉亚遇到了一只会说话的蝴蝶，蝴蝶指引她继续前行。</p>
+  <div class="events"><span class="ev">奥菲莉亚抵达迷宫入口</span><span class="ev">奥菲莉亚在迷宫中迷路</span><span class="ev">奥菲莉亚发现通往另一个世界的门</span><span class="ev">奥菲莉亚遇到会说话的蝴蝶</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">00:41–00:51</span>
+    <h3>迷宫的秘密</h3>
+  </div>
+  <p>奥菲莉亚在迷宫中深入，发现隐藏的房间，房间里有一面镜子，镜中映出弗洛雷斯将军与神秘人物的密谋，奥菲莉亚意识到父亲的真相；她遭遇迷宫守卫的袭击，险些丧命，但在卡洛斯的帮助下逃脱。</p>
+  <div class="events"><span class="ev">奥菲莉亚发现密谋”，“遭遇守卫袭击”，“卡洛斯助奥菲莉亚逃脱</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">00:51–01:01</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>奥菲莉亚在迷宫深处找到一间密室，密室内有一张画像，画像上的人物与弗洛雷斯将军相似。她意识到弗洛雷斯将军的真实身份，同时，潘多拉告诉她，只有通过黑王子才能找到通往迷宫中心的道路。奥菲莉亚与卡洛斯在迷宫中重逢，他们决定一同面对接下来的挑战。</p>
+  <div class="events"><span class="ev">奥菲莉亚发现密室和画像</span><span class="ev">潘多拉告知奥菲莉亚真相</span><span class="ev">奥菲莉亚与卡洛斯重逢决定共同挑战</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">01:01–01:11</span>
+    <h3>迷宫深处遇险境</h3>
+  </div>
+  <p>奥菲莉亚在迷宫深处遭遇黑王子手下袭击，她机智逃脱，途中发现更多关于迷宫的秘密。在与黑王子手下激战时，卡洛斯及时出现，两人合力击退敌人。奥菲莉亚在卡洛斯的帮助下，深入迷宫，寻找通往父亲所在之地的线索。</p>
+  <div class="events"><span class="ev">奥菲莉亚遇袭逃脱</span><span class="ev">卡洛斯及时救援</span><span class="ev">合力击退敌人</span><span class="ev">深入迷宫寻找线索</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">01:11–01:21</span>
+    <h3>迷宫深处的危机</h3>
+  </div>
+  <p>奥菲莉亚在迷宫深处遭遇黑王子手下袭击，机智逃脱过程中发现更多秘密。卡洛斯及时出现，两人合力击退敌人。奥菲莉亚在卡洛斯帮助下，继续深入迷宫寻找线索。黑王子手下撤退，迷宫深处危机暂时解除。</p>
+  <div class="events"><span class="ev">奥菲莉亚遭遇袭击</span><span class="ev">卡洛斯及时支援</span><span class="ev">击退黑王子手下</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">01:21–01:32</span>
+    <h3>迷宫中的挑战</h3>
+  </div>
+  <p>奥菲莉亚在迷宫中继续探险，她成功避开守卫，找到了通往更深处的通道。在迷宫深处，她遇到了黑王子，一场激烈的战斗即将展开。同时，卡洛斯在军营中得知奥菲莉亚的行踪，决定加入寻找她的队伍。</p>
+  <div class="events"><span class="ev">奥菲莉亚深入迷宫</span><span class="ev">奥菲莉亚与黑王子相遇</span><span class="ev">卡洛斯决定加入寻找队伍</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">01:32–01:42</span>
+    <h3>生死较量</h3>
+  </div>
+  <p>奥菲莉亚与黑王子展开生死对决，她凭借智慧和勇气，成功击败了黑王子。然而，黑王子的力量并未完全消失，他临死前释放出强大的黑暗能量，使得迷宫中的环境变得极度恶劣。卡洛斯在寻找奥菲莉亚的过程中，也遭遇了危险，但他勇敢地挺了过来。</p>
+  <div class="events"><span class="ev">奥菲莉亚击败黑王子</span><span class="ev">黑王子释放黑暗能量</span><span class="ev">卡洛斯遭遇危险</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">01:42–01:52</span>
+    <h3>军营的危机</h3>
+  </div>
+  <p>弗洛雷斯将军发现奥菲莉亚失踪，开始怀疑她的真实身份。他在军营中展开调查，威胁士兵们必须找到奥菲莉亚。同时，伊斯拉的神秘身份也逐渐浮出水面，她与弗洛雷斯将军之间的关系变得紧张。卡洛斯在军营中保护奥菲莉亚的家人，同时也在寻找奥菲莉亚的下落。</p>
+  <div class="events"><span class="ev">弗洛雷斯将军展开调查</span><span class="ev">伊斯拉身份浮出水面</span><span class="ev">卡洛斯保护奥菲莉亚家人</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">01:52–02:02</span>
+    <h3>真相揭露</h3>
+  </div>
+  <p>奥菲莉亚在迷宫深处与黑王子决战后，黑王子临终前透露了迷宫的秘密，奥菲莉亚得知自己与迷宫的命运紧密相连。同时，弗洛雷斯将军在军营中发现了奥菲莉亚的线索，决定亲自前往迷宫寻找她。伊斯拉在军营中与弗洛雷斯将军发生冲突，暗示她可能知道更多秘密。卡洛斯在军营中紧张地等待奥菲莉亚的消息。</p>
+  <div class="events"><span class="ev">奥菲莉亚得知迷宫秘密</span><span class="ev">弗洛雷斯将军决定寻找奥菲莉亚</span><span class="ev">伊斯拉与弗洛雷斯将军冲突</span><span class="ev">卡洛斯等待奥菲莉亚消息</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第10分钟</td><td>奥菲莉亚进入迷宫，开始奇幻冒险</td></tr><tr><td>约第40分钟</td><td>奥菲莉亚在迷宫中遇到潘多拉，获得指引</td></tr><tr><td>约第60分钟</td><td>奥菲莉亚发现父亲的秘密，决心对抗邪恶</td></tr><tr><td>约第90分钟</td><td>奥菲莉亚与黑王子决战，保护迷宫</td></tr><tr><td>约第120分钟</td><td>奥菲莉亚揭示真相，拯救父亲和迷宫</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">奇幻成长</span><span class="theme">亲子关系</span><span class="theme">反抗暴政</span><span class="theme">纯真与邪恶</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">奥菲莉亚成功拯救父亲和迷宫，但付出了巨大代价，最终在迷宫中找到了真正的家。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2026-12-14 15:36 · 模型 glm-4-air,glm-4-flash · 共 12 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
