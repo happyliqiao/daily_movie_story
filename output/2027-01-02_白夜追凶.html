@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白夜追凶 · 分段故事梗概 · 2027-01-02</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --text:#1b1f24; --muted:#666f7a;
+  --line:#e3e7ec; --accent:#b4262b; --accent-soft:#fdf1f1; --chip:#eef1f5;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171c; --panel:#1b1f26; --text:#e8ecf1; --muted:#9aa4b1;
+    --line:#2b313a; --accent:#e2565b; --accent-soft:#2a1d1f; --chip:#242a33;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  font-size:16px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
+header.top{padding:56px 0 28px; border-bottom:1px solid var(--line)}
+h1{margin:0 0 14px; font-size:34px; line-height:1.25; letter-spacing:.5px}
+h1 .year{color:var(--muted); font-size:20px; font-weight:400; margin-left:8px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.chip{
+  background:var(--chip); color:var(--muted); border-radius:999px;
+  padding:3px 12px; font-size:13px; line-height:1.7;
+}
+.chip.hot{background:var(--accent-soft); color:var(--accent)}
+.logline{
+  margin:30px 0 8px; padding:22px 26px; background:var(--panel); border-radius:14px;
+  border-left:4px solid var(--accent); box-shadow:var(--shadow); font-size:18px; line-height:1.9;
+}
+.layout{display:grid; grid-template-columns:230px minmax(0,1fr); gap:36px; margin-top:34px; align-items:start}
+nav.toc{position:sticky; top:24px; max-height:calc(100vh - 60px); overflow:auto; padding-right:6px}
+nav.toc h2{font-size:12px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase; margin:0 0 12px}
+nav.toc ol{list-style:none; margin:0; padding:0; counter-reset:seg}
+nav.toc li{counter-increment:seg; margin:0}
+nav.toc a{
+  display:block; padding:6px 10px 6px 34px; position:relative; border-radius:8px;
+  font-size:13.5px; color:var(--muted); text-decoration:none; line-height:1.5;
+  border-left:2px solid transparent;
+}
+nav.toc a::before{
+  content:counter(seg); position:absolute; left:10px; top:6px;
+  font-size:11px; color:var(--muted); opacity:.7; font-variant-numeric:tabular-nums;
+}
+nav.toc a:hover{background:var(--chip); color:var(--text)}
+nav.toc a.active{background:var(--accent-soft); color:var(--accent); border-left-color:var(--accent)}
+main{min-width:0}
+section{margin-bottom:44px}
+h2.sec{
+  font-size:15px; letter-spacing:2px; color:var(--muted); font-weight:600;
+  margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line);
+}
+table{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--panel);
+  border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--chip); font-weight:600; font-size:13px; color:var(--muted); letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+.person{background:var(--panel); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow)}
+.person .n{font-weight:600}
+.person .r{font-size:12px; color:var(--accent); margin-left:6px}
+.person .d{font-size:13.5px; color:var(--muted); margin-top:4px; line-height:1.6}
+.acts{counter-reset:act; display:grid; gap:10px}
+.act{display:flex; gap:14px; align-items:baseline; background:var(--panel);
+  border-radius:10px; padding:12px 16px; box-shadow:var(--shadow)}
+.act .idx{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:1px; min-width:22px}
+.act .nm{font-weight:600; min-width:110px}
+.act .ds{color:var(--muted); font-size:14px}
+.seg{
+  background:var(--panel); border-radius:14px; padding:20px 24px; margin-bottom:14px;
+  box-shadow:var(--shadow); scroll-margin-top:20px; border:1px solid transparent;
+}
+.seg:target{border-color:var(--accent)}
+.seg .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.seg .no{
+  background:var(--accent); color:#fff; border-radius:6px; font-size:12px;
+  padding:1px 8px; font-weight:600; letter-spacing:.5px; font-variant-numeric:tabular-nums;
+}
+.seg .tm{font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+.seg h3{margin:0; font-size:17.5px; line-height:1.5}
+.seg p{margin:0; font-size:15.5px; line-height:1.95; color:var(--text)}
+.events{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
+.ev{background:var(--chip); color:var(--muted); border-radius:6px; padding:3px 10px; font-size:12.5px}
+.themes{display:flex; flex-wrap:wrap; gap:8px}
+.theme{background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:13.5px}
+.ending{background:var(--panel); border-radius:12px; padding:18px 22px; box-shadow:var(--shadow); line-height:1.95}
+footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr; gap:20px}
+  nav.toc{position:static; max-height:none; display:none}
+  h1{font-size:26px}
+  .wrap{padding:0 16px 60px}
+  header.top{padding:34px 0 20px}
+  .seg{padding:16px 18px}
+}
+@media print{
+  nav.toc{display:none} .layout{grid-template-columns:1fr}
+  body{background:#fff} .seg,.logline,.person,.act,.ending,table{box-shadow:none; border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>白夜追凶<span class="year">2017</span></h1>
+    <div class="chips"><span class="chip hot">2027-01-02</span><span class="chip">电视剧</span><span class="chip">中国</span><span class="chip">犯罪/悬疑</span><span class="chip">2017</span><span class="chip">电视剧共 32 集，单集约 45 分钟，每集拆 2 段，全剧共 64 段</span><span class="chip">现代，中国城市</span></div>
+    <div class="logline">刑警关宏峰与弟弟联手，在追查真相的同时隐藏身份，面对重重阻碍。</div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc">
+      <h2>分段导航 · 64 段</h2>
+      <ol><li><a href="#seg1">真相初现</a></li>
+<li><a href="#seg2">暗中调查</a></li>
+<li><a href="#seg3">暗中布局</a></li>
+<li><a href="#seg4">真相迷雾</a></li>
+<li><a href="#seg5">追踪线索</a></li>
+<li><a href="#seg6">危机四伏</a></li>
+<li><a href="#seg7">危机解除</a></li>
+<li><a href="#seg8">危机解除</a></li>
+<li><a href="#seg9">真相初现</a></li>
+<li><a href="#seg10">废弃工厂的秘密</a></li>
+<li><a href="#seg11">真相初现</a></li>
+<li><a href="#seg12">真相转机</a></li>
+<li><a href="#seg13">真相疑云再起</a></li>
+<li><a href="#seg14">李墨白被捕</a></li>
+<li><a href="#seg15">李墨白被捕</a></li>
+<li><a href="#seg16">追捕潜逃者</a></li>
+<li><a href="#seg17">废弃工厂再探</a></li>
+<li><a href="#seg18">警局内部调查</a></li>
+<li><a href="#seg19">线索追踪</a></li>
+<li><a href="#seg20">仓库围捕</a></li>
+<li><a href="#seg21">真相初现</a></li>
+<li><a href="#seg22">工厂搜查</a></li>
+<li><a href="#seg23">工厂密室</a></li>
+<li><a href="#seg24">工厂深处</a></li>
+<li><a href="#seg25">真相重燃</a></li>
+<li><a href="#seg26">神秘地点追踪</a></li>
+<li><a href="#seg27">神秘地点调查</a></li>
+<li><a href="#seg28">线索追踪</a></li>
+<li><a href="#seg29">线索追踪</a></li>
+<li><a href="#seg30">真相浮出水面</a></li>
+<li><a href="#seg31">潜入追踪</a></li>
+<li><a href="#seg32">工厂深处</a></li>
+<li><a href="#seg33">追踪线索</a></li>
+<li><a href="#seg34">神秘组织浮现</a></li>
+<li><a href="#seg35">神秘组织真相</a></li>
+<li><a href="#seg36">真相渐露</a></li>
+<li><a href="#seg37">神秘地点调查</a></li>
+<li><a href="#seg38">真相追踪</a></li>
+<li><a href="#seg39">追踪神秘组织</a></li>
+<li><a href="#seg40">秘密揭露</a></li>
+<li><a href="#seg41">神秘组织覆灭</a></li>
+<li><a href="#seg42">神秘组织覆灭</a></li>
+<li><a href="#seg43">真相边缘</a></li>
+<li><a href="#seg44">真相边缘</a></li>
+<li><a href="#seg45">线索追踪</a></li>
+<li><a href="#seg46">真相再探</a></li>
+<li><a href="#seg47">工厂激战</a></li>
+<li><a href="#seg48">决战时刻</a></li>
+<li><a href="#seg49">线索追踪</a></li>
+<li><a href="#seg50">线索深挖</a></li>
+<li><a href="#seg51">线索追踪升级</a></li>
+<li><a href="#seg52">证据重审</a></li>
+<li><a href="#seg53">真相再探</a></li>
+<li><a href="#seg54">线索再寻</a></li>
+<li><a href="#seg55">线索追踪</a></li>
+<li><a href="#seg56">赵冰真相大白</a></li>
+<li><a href="#seg57">赵冰的背叛</a></li>
+<li><a href="#seg58">真相终现</a></li>
+<li><a href="#seg59">李墨白被捕</a></li>
+<li><a href="#seg60">真相大白</a></li>
+<li><a href="#seg61">真相边缘</a></li>
+<li><a href="#seg62">赵冰揭露真相</a></li>
+<li><a href="#seg63">赵冰的背叛</a></li>
+<li><a href="#seg64">赵冰背叛真相</a></li></ol>
+    </nav>
+    <main>
+      <section><h2 class="sec">主要人物</h2><div class="cards"><div class="person"><div><span class="n">关宏峰</span><span class="r">主角</span></div><div class="d">刑警，因弟弟涉案被迫离开警队，暗中追查真相</div></div>
+<div class="person"><div><span class="n">关宏宇</span><span class="r">主角</span></div><div class="d">关宏峰的弟弟，涉案者，与哥哥共同追查真相</div></div>
+<div class="person"><div><span class="n">李墨白</span><span class="r">对手</span></div><div class="d">狡猾的罪犯，关宏峰与关宏宇的追查对象</div></div>
+<div class="person"><div><span class="n">陈思诚</span><span class="r">关键配角</span></div><div class="d">刑警队队长，关宏峰的上级，对关宏峰的行动有所怀疑</div></div>
+<div class="person"><div><span class="n">周巡</span><span class="r">关键配角</span></div><div class="d">刑警队副队长，协助关宏峰调查案件</div></div>
+<div class="person"><div><span class="n">刘音</span><span class="r">关键配角</span></div><div class="d">关宏峰的前女友，对关宏峰的行动有所了解</div></div>
+<div class="person"><div><span class="n">赵冰</span><span class="r">关键配角</span></div><div class="d">李墨白的同伙，对李墨白的行动有所隐瞒</div></div>
+<div class="person"><div><span class="n">何勇</span><span class="r">关键配角</span></div><div class="d">关宏峰的同事，对关宏峰的处境表示同情</div></div></div></section>
+      <section><h2 class="sec">故事脉络</h2><div class="acts"><div class="act"><span class="idx">01</span><span class="nm">真相揭露</span><span class="ds">关宏峰发现弟弟涉案，开始暗中调查</span></div>
+<div class="act"><span class="idx">02</span><span class="nm">身份伪装</span><span class="ds">兄弟二人轮流以同一身份出现，隐藏真实身份</span></div>
+<div class="act"><span class="idx">03</span><span class="nm">追查罪犯</span><span class="ds">关宏峰和关宏宇在追查罪犯的过程中，逐渐揭开真相</span></div>
+<div class="act"><span class="idx">04</span><span class="nm">真相大白</span><span class="ds">最终揭露罪犯的真实身份，解决案件</span></div>
+<div class="act"><span class="idx">05</span><span class="nm">身份暴露</span><span class="ds">在案件解决后，关宏峰的身份暴露，面临新的挑战</span></div></div></section>
+      <section>
+        <h2 class="sec">分段梗概</h2>
+        
+<section class="seg" id="seg1">
+  <div class="head">
+    <span class="no">第 1 段</span>
+    <span class="tm">第1集·上</span>
+    <h3>真相初现</h3>
+  </div>
+  <p>关宏峰因调查一起案件发现弟弟关宏宇涉案，决定暗中追查。他利用警队资源调查弟弟的犯罪行为，同时试图找到证据证明弟弟的清白。在调查过程中，关宏峰意外发现了一串神秘的指纹，这成为了他追查的关键线索。此外，他得知李墨白可能与案件有关，开始追踪这个狡猾的罪犯。</p>
+  <div class="events"><span class="ev">关宏峰发现弟弟涉案</span><span class="ev">发现神秘指纹</span><span class="ev">追踪李墨白</span></div>
+</section>
+
+<section class="seg" id="seg2">
+  <div class="head">
+    <span class="no">第 2 段</span>
+    <span class="tm">第1集·下</span>
+    <h3>暗中调查</h3>
+  </div>
+  <p>关宏峰深入调查弟弟关宏宇的犯罪行为，利用警队资源寻找证据。他秘密接触弟弟的同事，获取线索，同时面对同事何勇的同情和警队队长陈思诚的怀疑。关宏峰在深夜潜入弟弟的住处，发现更多证据，却意外被关宏宇发现，两人在紧张对峙中，关宏峰成功逃脱。</p>
+  <div class="events"><span class="ev">关宏峰深入调查弟弟犯罪行为</span><span class="ev">秘密接触同事获取线索</span><span class="ev">深夜潜入弟弟住处发现证据</span></div>
+</section>
+
+<section class="seg" id="seg3">
+  <div class="head">
+    <span class="no">第 3 段</span>
+    <span class="tm">第2集·上</span>
+    <h3>暗中布局</h3>
+  </div>
+  <p>关宏峰深入调查弟弟关宏宇的犯罪行为，秘密接触其同事，获取线索。同时，关宏峰在警队内部寻找支持，与同事何勇建立联系，但警队队长陈思诚对其行动有所怀疑。关宏峰在弟弟的住处潜入，发现重要证据，但被周巡发现并阻止。</p>
+  <div class="events"><span class="ev">关宏峰接触同事获取线索</span><span class="ev">建立内部联系，寻求支持</span><span class="ev">发现弟弟住处重要证据</span><span class="ev">被周巡阻止</span></div>
+</section>
+
+<section class="seg" id="seg4">
+  <div class="head">
+    <span class="no">第 4 段</span>
+    <span class="tm">第2集·下</span>
+    <h3>真相迷雾</h3>
+  </div>
+  <p>关宏峰深入调查弟弟关宏宇的犯罪行为，秘密接触其同事获取线索。在警队内部，他与同事何勇建立联系，但警队队长陈思诚对其行动有所怀疑。关宏峰在弟弟的住处发现重要证据，同时，刘音透露出对关宏峰行动的了解，让关宏峰意识到周围可能存在更多秘密。</p>
+  <div class="events"><span class="ev">关宏峰秘密接触同事</span><span class="ev">发现弟弟住处重要证据</span><span class="ev">刘音透露对关宏峰行动的了解</span></div>
+</section>
+
+<section class="seg" id="seg5">
+  <div class="head">
+    <span class="no">第 5 段</span>
+    <span class="tm">第3集·上</span>
+    <h3>追踪线索</h3>
+  </div>
+  <p>关宏峰在调查中追踪到李墨白的同伙赵冰，通过赵冰获取到李墨白可能藏匿的地点。同时，关宏宇在警局协助调查，意外发现李墨白的犯罪证据。陈思诚对关宏峰的行动表示怀疑，但关宏峰巧妙地掩饰过去。</p>
+  <div class="events"><span class="ev">关宏峰追踪赵冰</span><span class="ev">关宏宇发现李墨白犯罪证据</span><span class="ev">陈思诚怀疑关宏峰</span></div>
+</section>
+
+<section class="seg" id="seg6">
+  <div class="head">
+    <span class="no">第 6 段</span>
+    <span class="tm">第3集·下</span>
+    <h3>危机四伏</h3>
+  </div>
+  <p>关宏峰和关宏宇前往李墨白可能藏匿的地点，遭遇埋伏。在激战中，关宏宇受伤，关宏峰为了保护弟弟，独自应对敌人。陈思诚赶到现场，发现关宏峰的真实身份。关宏峰被迫放弃追捕李墨白，返回警局。</p>
+  <div class="events"><span class="ev">遭遇埋伏</span><span class="ev">关宏宇受伤</span><span class="ev">陈思诚发现关宏峰身份</span></div>
+</section>
+
+<section class="seg" id="seg7">
+  <div class="head">
+    <span class="no">第 7 段</span>
+    <span class="tm">第4集·上</span>
+    <h3>危机解除</h3>
+  </div>
+  <p>关宏峰在陈思诚的帮助下，成功解救了被李墨白绑架的刘音。关宏峰利用李墨白对刘音的威胁，迫使李墨白交出人质。同时，关宏宇在医院接受治疗，周巡和何勇继续调查李墨白的犯罪证据。</p>
+  <div class="events"><span class="ev">关宏峰解救刘音</span><span class="ev">李墨白交出人质</span><span class="ev">关宏宇治疗中</span></div>
+</section>
+
+<section class="seg" id="seg8">
+  <div class="head">
+    <span class="no">第 8 段</span>
+    <span class="tm">第4集·下</span>
+    <h3>危机解除</h3>
+  </div>
+  <p>关宏峰在陈思诚协助下，成功解救被李墨白绑架的刘音。关宏峰利用李墨白对刘音的威胁，迫使李墨白交出人质。关宏宇在医院接受治疗，周巡和何勇继续调查李墨白的犯罪线索。陈思诚对关宏峰的行动表示怀疑，但最终选择支持他。</p>
+  <div class="events"><span class="ev">关宏峰解救刘音</span><span class="ev">李墨白交出人质</span><span class="ev">关宏宇医院治疗</span></div>
+</section>
+
+<section class="seg" id="seg9">
+  <div class="head">
+    <span class="no">第 9 段</span>
+    <span class="tm">第5集·上</span>
+    <h3>真相初现</h3>
+  </div>
+  <p>关宏峰和关宏宇在医院外监视李墨白，发现李墨白与赵冰有联系。他们跟踪赵冰至一处废弃工厂，发现李墨白藏匿的毒品。关宏峰试图接近李墨白，但被赵冰发现，双方发生激烈追逐。关宏宇及时赶到，兄弟二人合力制服赵冰，并成功获取了李墨白的犯罪证据。</p>
+  <div class="events"><span class="ev">关宏峰监视李墨白</span><span class="ev">发现赵冰与李墨白联系</span><span class="ev">获取毒品藏匿地点</span><span class="ev">兄弟合力制服赵冰</span></div>
+</section>
+
+<section class="seg" id="seg10">
+  <div class="head">
+    <span class="no">第 10 段</span>
+    <span class="tm">第5集·下</span>
+    <h3>废弃工厂的秘密</h3>
+  </div>
+  <p>关宏峰和关宏宇在废弃工厂中找到了李墨白藏匿的毒品，赵冰试图阻挠，双方发生追逐。关宏峰巧妙地摆脱赵冰，成功进入藏匿毒品的地方。周巡和何勇在附近调查，发现异常后迅速赶到现场支援。赵冰见状逃离现场。关宏峰和关宏宇继续调查，发现更多线索。</p>
+  <div class="events"><span class="ev">关宏峰找到毒品藏匿点</span><span class="ev">赵冰阻挠并逃离</span><span class="ev">周巡何勇支援调查</span></div>
+</section>
+
+<section class="seg" id="seg11">
+  <div class="head">
+    <span class="no">第 11 段</span>
+    <span class="tm">第6集·上</span>
+    <h3>真相初现</h3>
+  </div>
+  <p>关宏峰和关宏宇在医院外监视李墨白，发现李墨白与赵冰有联系。他们跟踪赵冰至一处废弃工厂，发现李墨白藏匿的毒品。关宏峰试图接近李墨白，但被赵冰发现，双方发生激烈追逐。最终，关宏峰巧妙地摆脱赵冰，成功进入藏匿毒品的地方。周巡和何勇在附近调查，发现异常后迅速赶到现场。</p>
+  <div class="events"><span class="ev">关宏峰监视李墨白</span><span class="ev">发现赵冰与李墨白联系</span><span class="ev">废弃工厂发现毒品</span></div>
+</section>
+
+<section class="seg" id="seg12">
+  <div class="head">
+    <span class="no">第 12 段</span>
+    <span class="tm">第6集·下</span>
+    <h3>真相转机</h3>
+  </div>
+  <p>关宏峰在废弃工厂成功进入藏匿毒品的地方，周巡和何勇迅速赶到现场，发现异常。赵冰试图逃脱，被关宏峰制服。李墨白的藏匿毒品被警方查获，案件有了重大突破。</p>
+  <div class="events"><span class="ev">关宏峰进入藏匿毒品的地方</span><span class="ev">周巡和何勇赶到现场</span><span class="ev">赵冰被制服</span><span class="ev">毒品被查获</span></div>
+</section>
+
+<section class="seg" id="seg13">
+  <div class="head">
+    <span class="no">第 13 段</span>
+    <span class="tm">第7集·上</span>
+    <h3>真相疑云再起</h3>
+  </div>
+  <p>关宏峰在调查中发现李墨白可能涉及更深的犯罪网络，同时赵冰的隐瞒引起他的怀疑，关宏宇在警局内部调查中遭遇阻力，刘音向关宏峰透露关键信息。</p>
+  <div class="events"><span class="ev">关宏峰发现李墨白犯罪网络</span><span class="ev">赵冰隐瞒关键信息</span><span class="ev">关宏宇警局内部受阻</span><span class="ev">刘音透露关键信息</span></div>
+</section>
+
+<section class="seg" id="seg14">
+  <div class="head">
+    <span class="no">第 14 段</span>
+    <span class="tm">第7集·下</span>
+    <h3>李墨白被捕</h3>
+  </div>
+  <p>关宏峰和李墨白展开生死搏斗，关宏峰利用警匪知识制服李墨白，李墨白被成功逮捕。赵冰在关键时刻出现，为李墨白提供掩护，但最终被捕。关宏峰和关宏宇对赵冰的忠诚产生怀疑，开始深入调查。刘音向关宏峰透露赵冰可能还有同伙，提醒他不能掉以轻心。</p>
+  <div class="events"><span class="ev">关宏峰制服李墨白</span><span class="ev">赵冰被捕</span><span class="ev">赵冰为李墨白提供掩护</span><span class="ev">刘音透露赵冰同伙信息</span></div>
+</section>
+
+<section class="seg" id="seg15">
+  <div class="head">
+    <span class="no">第 15 段</span>
+    <span class="tm">第8集·上</span>
+    <h3>李墨白被捕</h3>
+  </div>
+  <p>关宏峰和李墨白在废弃工厂展开生死搏斗，关宏峰利用警匪知识制服李墨白，李墨白被成功逮捕。赵冰在关键时刻出现，为李墨白提供掩护，但最终被捕。关宏峰和关宏宇对赵冰的忠诚产生怀疑。周巡和何勇赶到现场，发现赵冰试图逃脱，被关宏峰制服。李墨白的藏匿毒品被警方查获，案件有了重大突破。</p>
+  <div class="events"><span class="ev">李墨白被捕</span><span class="ev">赵冰被捕</span><span class="ev">周巡何勇赶到现场</span></div>
+</section>
+
+<section class="seg" id="seg16">
+  <div class="head">
+    <span class="no">第 16 段</span>
+    <span class="tm">第8集·下</span>
+    <h3>追捕潜逃者</h3>
+  </div>
+  <p>关宏峰根据线索追捕李墨白，周巡暗中协助，赵冰被逮捕。李墨白潜藏于废弃工厂，关宏峰和李墨白展开激烈追逐，最终成功将其制服，但自己也身受重伤。陈思诚对关宏峰的行动产生怀疑，周巡透露李墨白可能藏匿的地点，刘音透露李墨白可能藏匿的地点。</p>
+  <div class="events"><span class="ev">关宏峰追捕李墨白</span><span class="ev">赵冰被捕</span><span class="ev">关宏峰重伤</span><span class="ev">陈思诚怀疑关宏峰</span></div>
+</section>
+
+<section class="seg" id="seg17">
+  <div class="head">
+    <span class="no">第 17 段</span>
+    <span class="tm">第9集·上</span>
+    <h3>废弃工厂再探</h3>
+  </div>
+  <p>关宏峰和关宏宇再次深入废弃工厂，追踪李墨白的同伙赵冰，发现赵冰试图销毁重要证据，兄弟二人展开激烈的追逐，最终成功阻止赵冰，并从其身上获取关键线索。同时，周巡在警局内部调查中发现了李墨白的新罪行。</p>
+  <div class="events"><span class="ev">追踪赵冰</span><span class="ev">阻止销毁证据</span><span class="ev">获取关键线索</span><span class="ev">周巡发现新罪行</span></div>
+</section>
+
+<section class="seg" id="seg18">
+  <div class="head">
+    <span class="no">第 18 段</span>
+    <span class="tm">第9集·下</span>
+    <h3>警局内部调查</h3>
+  </div>
+  <p>关宏峰在警局内部调查中，通过刘音的帮助，揭露了陈思诚对李墨白的庇护，陈思诚试图掩盖事实，但关宏峰凭借证据，迫使陈思诚承认错误。同时，关宏峰和关宏宇继续调查，发现李墨白与一起未破的案件有关。</p>
+  <div class="events"><span class="ev">揭露陈思诚庇护</span><span class="ev">陈思诚承认错误</span><span class="ev">发现李墨白与未破案件有关</span></div>
+</section>
+
+<section class="seg" id="seg19">
+  <div class="head">
+    <span class="no">第 19 段</span>
+    <span class="tm">第10集·上</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的线索，深入调查李墨白的藏身之处。他们在废弃仓库中发现了李墨白的藏匿点，并成功将其包围。同时，陈思诚对关宏峰的行动产生怀疑，暗中调查关宏峰的真实身份。周巡在警局内部协助关宏峰，试图揭露陈思诚的庇护行为。</p>
+  <div class="events"><span class="ev">关宏峰追踪李墨白藏身点</span><span class="ev">陈思诚怀疑关宏峰身份</span><span class="ev">周巡协助关宏峰调查</span></div>
+</section>
+
+<section class="seg" id="seg20">
+  <div class="head">
+    <span class="no">第 20 段</span>
+    <span class="tm">第10集·下</span>
+    <h3>仓库围捕</h3>
+  </div>
+  <p>关宏峰和关宏宇在废弃仓库中成功包围李墨白，李墨白企图逃脱，但被兄弟二人合力制服。同时，陈思诚暗中调查关宏峰的行动，周巡在警局内部协助关宏峰。赵冰在审讯中透露出李墨白可能的藏身之处，关宏峰和关宏宇据此展开新的调查。</p>
+  <div class="events"><span class="ev">李墨白被包围</span><span class="ev">陈思诚暗中调查</span><span class="ev">赵冰透露藏身之处</span></div>
+</section>
+
+<section class="seg" id="seg21">
+  <div class="head">
+    <span class="no">第 21 段</span>
+    <span class="tm">第11集·上</span>
+    <h3>真相初现</h3>
+  </div>
+  <p>关宏峰和关宏宇在审讯赵冰时，赵冰透露李墨白可能藏有重要证据。兄弟二人根据赵冰的指引，找到了一处废弃的工厂，发现李墨白曾在此处活动。他们在工厂内找到了李墨白的藏匿处，并成功获取了关键证据。同时，陈思诚在警局内部对关宏峰的行动进行调查，但被周巡巧妙地掩盖。</p>
+  <div class="events"><span class="ev">赵冰透露李墨白藏有证据</span><span class="ev">兄弟二人找到废弃工厂</span><span class="ev">获取关键证据</span><span class="ev">陈思诚调查关宏峰</span></div>
+</section>
+
+<section class="seg" id="seg22">
+  <div class="head">
+    <span class="no">第 22 段</span>
+    <span class="tm">第11集·下</span>
+    <h3>工厂搜查</h3>
+  </div>
+  <p>关宏峰和关宏宇在废弃工厂中搜查，发现李墨白留下的线索。赵冰在审讯中透露李墨白可能藏有重要证据，关宏峰和关宏宇根据线索找到了工厂。他们在工厂内找到了李墨白的藏匿点，并发现了关键证据。陈思诚对关宏峰的行动产生怀疑，暗中调查关宏峰。</p>
+  <div class="events"><span class="ev">发现工厂藏匿点</span><span class="ev">找到关键证据</span><span class="ev">陈思诚暗中调查</span></div>
+</section>
+
+<section class="seg" id="seg23">
+  <div class="head">
+    <span class="no">第 23 段</span>
+    <span class="tm">第12集·上</span>
+    <h3>工厂密室</h3>
+  </div>
+  <p>关宏峰和关宏宇在废弃工厂中搜查，发现李墨白留下的线索。赵冰在审讯中透露李墨白可能藏有重要证据，关宏峰和关宏宇根据线索找到了工厂。他们在工厂内找到了李墨白的藏匿点，发现了一间密室，里面藏有大量非法交易证据。同时，陈思诚在警局内部对关宏峰的行动进行调查，周巡协助关宏峰应对。</p>
+  <div class="events"><span class="ev">找到工厂藏匿点</span><span class="ev">发现密室</span><span class="ev">揭露非法交易证据</span></div>
+</section>
+
+<section class="seg" id="seg24">
+  <div class="head">
+    <span class="no">第 24 段</span>
+    <span class="tm">第12集·下</span>
+    <h3>工厂深处</h3>
+  </div>
+  <p>关宏峰和关宏宇在工厂深处发现了李墨白留下的复杂线索，赵冰在审讯中透露的更多信息指引他们深入调查，他们在地下室中发现了一本日记，记录了李墨白的犯罪计划和行动步骤，而就在他们深入调查时，李墨白的手下出现，一场激烈的追逐战展开，关宏峰和关宏宇成功击退敌人，保护了证据。</p>
+  <div class="events"><span class="ev">发现日记记录犯罪计划</span><span class="ev">深入地下室寻找线索</span><span class="ev">遭遇李墨手下攻击</span><span class="ev">击退敌人保护证据</span></div>
+</section>
+
+<section class="seg" id="seg25">
+  <div class="head">
+    <span class="no">第 25 段</span>
+    <span class="tm">第13集·上</span>
+    <h3>真相重燃</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的审讯下保持沉默，同时继续调查李墨白的线索。他们发现赵冰可能掌握关键信息，决定对其进行审问。审问中，赵冰透露出李墨白曾提及的一个神秘地点。</p>
+  <div class="events"><span class="ev">关宏峰和关宏宇拒绝自首</span><span class="ev">发现赵冰掌握关键信息</span><span class="ev">赵冰透露神秘地点信息</span></div>
+</section>
+
+<section class="seg" id="seg26">
+  <div class="head">
+    <span class="no">第 26 段</span>
+    <span class="tm">第13集·下</span>
+    <h3>神秘地点追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的神秘地点，展开调查。他们在废弃仓库中发现了一处隐藏的地下室，地下室中藏有大量非法物品。同时，陈思诚对关宏峰的行动产生了怀疑，开始暗中调查。</p>
+  <div class="events"><span class="ev">发现神秘地点</span><span class="ev">地下室藏有非法物品</span><span class="ev">陈思诚怀疑关宏峰</span></div>
+</section>
+
+<section class="seg" id="seg27">
+  <div class="head">
+    <span class="no">第 27 段</span>
+    <span class="tm">第14集·上</span>
+    <h3>神秘地点调查</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的神秘地点，深入调查，发现李墨白曾在此地留下线索。他们在废弃工厂内找到了被隐藏的电脑，电脑中存储着李墨白的犯罪证据。同时，陈思诚在警局内部对关宏峰的审讯毫无进展，周巡对关宏峰的行动表示同情。</p>
+  <div class="events"><span class="ev">发现神秘地点</span><span class="ev">找到隐藏电脑</span><span class="ev">获取犯罪证据</span></div>
+</section>
+
+<section class="seg" id="seg28">
+  <div class="head">
+    <span class="no">第 28 段</span>
+    <span class="tm">第14集·下</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇根据神秘地点的线索，在废弃工厂内找到隐藏的电脑，电脑中存储着李墨白的犯罪证据。陈思诚在警局内部调查，发现关宏峰与案件有关。刘音向关宏峰透露赵冰可能藏有重要信息，关宏峰决定再次审问赵冰。</p>
+  <div class="events"><span class="ev">电脑中发现犯罪证据</span><span class="ev">陈思诚调查关宏峰</span><span class="ev">刘音提供赵冰线索</span><span class="ev">关宏峰再次审问赵冰</span></div>
+</section>
+
+<section class="seg" id="seg29">
+  <div class="head">
+    <span class="no">第 29 段</span>
+    <span class="tm">第15集·上</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇深入调查神秘地点，发现隐藏的电脑，内含李墨白犯罪证据；陈思诚在警局内部调查，发现关宏峰与案件有关；刘音向关宏峰透露赵冰可能掌握更多信息。</p>
+  <div class="events"><span class="ev">发现隐藏电脑</span><span class="ev">陈思诚调查关宏峰</span><span class="ev">刘音透露赵冰线索</span></div>
+</section>
+
+<section class="seg" id="seg30">
+  <div class="head">
+    <span class="no">第 30 段</span>
+    <span class="tm">第15集·下</span>
+    <h3>真相浮出水面</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的协助下，成功破解李墨白隐藏的密码，获取关键证据。赵冰在关键时刻背叛李墨白，向警方提供重要信息。李墨白意识到自己即将被捕，企图逃离现场，最终被关宏峰和关宏宇联手制服。</p>
+  <div class="events"><span class="ev">破解密码获取证据</span><span class="ev">赵冰背叛李墨白</span><span class="ev">李墨白企图逃跑被捕</span></div>
+</section>
+
+<section class="seg" id="seg31">
+  <div class="head">
+    <span class="no">第 31 段</span>
+    <span class="tm">第16集·上</span>
+    <h3>潜入追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇潜入李墨白的藏身之处，发现赵冰与李墨白有秘密交易。关宏峰试图说服赵冰，但被李墨白察觉，一场激烈的追逐战展开。关宏宇在关键时刻出现，成功帮助哥哥摆脱危险，赵冰则被警方控制。</p>
+  <div class="events"><span class="ev">关宏峰潜入藏身之处</span><span class="ev">赵冰被警方控制</span><span class="ev">追逐战爆发</span><span class="ev">关宏宇及时支援</span></div>
+</section>
+
+<section class="seg" id="seg32">
+  <div class="head">
+    <span class="no">第 32 段</span>
+    <span class="tm">第16集·下</span>
+    <h3>工厂深处</h3>
+  </div>
+  <p>关宏峰和关宏宇在废弃工厂内发现隐藏的电脑，电脑中存储的李墨白犯罪证据被提取，李墨白的同伙赵冰被逮捕；陈思诚在警局内部继续调查，发现更多关于关宏峰的线索；刘音对关宏峰的行动表示担忧。</p>
+  <div class="events"><span class="ev">电脑中存储李墨白犯罪证据被提取</span><span class="ev">赵冰被逮捕</span><span class="ev">陈思诚发现更多关于关宏峰的线索</span></div>
+</section>
+
+<section class="seg" id="seg33">
+  <div class="head">
+    <span class="no">第 33 段</span>
+    <span class="tm">第17集·上</span>
+    <h3>追踪线索</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的线索，前往神秘地点调查，发现李墨白曾在此进行非法交易。他们在交易现场遭遇埋伏，险象环生，但最终成功逃脱。同时，陈思诚在警局内部对赵冰进行审讯，试图获取更多信息。</p>
+  <div class="events"><span class="ev">神秘地点调查</span><span class="ev">遭遇埋伏逃脱</span><span class="ev">陈思诚审讯赵冰</span></div>
+</section>
+
+<section class="seg" id="seg34">
+  <div class="head">
+    <span class="no">第 34 段</span>
+    <span class="tm">第17集·下</span>
+    <h3>神秘组织浮现</h3>
+  </div>
+  <p>关宏峰和关宏宇深入调查神秘组织，发现赵冰与组织有关联。他们在废弃仓库内遭遇埋伏，关宏峰利用智慧成功逃脱，并从赵冰口中获得更多线索。陈思诚在警局内部对赵冰展开审讯，试图找到关宏峰的破绽。</p>
+  <div class="events"><span class="ev">关宏峰逃脱埋伏</span><span class="ev">赵冰提供更多线索</span><span class="ev">陈思诚审讯赵冰</span></div>
+</section>
+
+<section class="seg" id="seg35">
+  <div class="head">
+    <span class="no">第 35 段</span>
+    <span class="tm">第18集·上</span>
+    <h3>神秘组织真相</h3>
+  </div>
+  <p>关宏峰和关宏宇深入调查神秘组织，发现赵冰与组织头目有直接联系。他们在废弃仓库内遭遇埋伏，关宏峰巧妙逃脱，从赵冰口中逼出更多线索。同时，陈思诚在警局内部审讯赵冰，获取关键情报。刘音透露关宏峰的真实身份，使其陷入危险。</p>
+  <div class="events"><span class="ev">赵冰供出组织头目</span><span class="ev">关宏峰逃脱埋伏</span><span class="ev">陈思诚审讯赵冰</span><span class="ev">刘音透露关宏峰身份</span></div>
+</section>
+
+<section class="seg" id="seg36">
+  <div class="head">
+    <span class="no">第 36 段</span>
+    <span class="tm">第18集·下</span>
+    <h3>真相渐露</h3>
+  </div>
+  <p>关宏峰和关宏宇在赵冰的带领下，深入废弃工厂，发现李墨白与神秘组织交易的证据。赵冰在关键时刻背叛组织，向警方透露更多信息。陈思诚在警局内部对赵冰进行审讯，试图挖出更多线索。</p>
+  <div class="events"><span class="ev">赵冰背叛组织</span><span class="ev">发现交易证据</span><span class="ev">陈思诚审讯赵冰</span></div>
+</section>
+
+<section class="seg" id="seg37">
+  <div class="head">
+    <span class="no">第 37 段</span>
+    <span class="tm">第19集·上</span>
+    <h3>神秘地点调查</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的线索，前往神秘地点调查，发现李墨白曾在此进行非法交易。他们在交易现场遭遇埋伏，险象环生，但最终成功逃脱。同时，陈思诚在警局内部对赵冰进行审问，试图获取更多信息。</p>
+  <div class="events"><span class="ev">神秘地点调查发现交易现场</span><span class="ev">遭遇埋伏险象环生</span><span class="ev">成功逃脱</span><span class="ev">陈思诚审问赵冰</span></div>
+</section>
+
+<section class="seg" id="seg38">
+  <div class="head">
+    <span class="no">第 38 段</span>
+    <span class="tm">第19集·下</span>
+    <h3>真相追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的线索，深入调查神秘组织，发现李墨白曾在此进行非法交易。他们在交易现场遭遇埋伏，险象环生，但最终成功逃脱。同时，陈思诚在警局内部对赵冰进行审讯，获取关键信息。赵冰透露更多线索，揭示李墨白真实身份。</p>
+  <div class="events"><span class="ev">交易现场遭遇埋伏</span><span class="ev">赵冰透露更多线索</span><span class="ev">陈思诚审讯赵冰</span></div>
+</section>
+
+<section class="seg" id="seg39">
+  <div class="head">
+    <span class="no">第 39 段</span>
+    <span class="tm">第20集·上</span>
+    <h3>追踪神秘组织</h3>
+  </div>
+  <p>关宏峰和关宏宇追踪神秘组织的线索，发现组织成员的活动范围不断扩大。他们在调查过程中，意外地发现了一个与李墨白有关的秘密，这个秘密可能会对案件产生重大影响。</p>
+  <div class="events"><span class="ev">追踪神秘组织线索</span><span class="ev">发现组织成员活动范围扩大</span><span class="ev">发现与李墨白有关的秘密</span></div>
+</section>
+
+<section class="seg" id="seg40">
+  <div class="head">
+    <span class="no">第 40 段</span>
+    <span class="tm">第20集·下</span>
+    <h3>秘密揭露</h3>
+  </div>
+  <p>关宏峰和关宏宇深入调查神秘组织，发现李墨白曾在此进行非法交易。他们在交易现场遭遇埋伏，险象环生，但最终成功逃脱。同时，陈思诚在警局内部对赵冰进行审问，赵冰透露出李墨白可能隐藏的另一个身份。</p>
+  <div class="events"><span class="ev">发现李墨白非法交易地点</span><span class="ev">遭遇埋伏成功逃脱</span><span class="ev">陈思诚审问赵冰</span><span class="ev">赵冰透露李墨白另一身份</span></div>
+</section>
+
+<section class="seg" id="seg41">
+  <div class="head">
+    <span class="no">第 41 段</span>
+    <span class="tm">第21集·上</span>
+    <h3>神秘组织覆灭</h3>
+  </div>
+  <p>关宏峰和关宏宇深入调查神秘组织，发现组织核心成员的藏身之处。他们制定周密计划，成功潜入并捣毁组织据点，缴获大量非法物品。同时，赵冰在审讯中透露出李墨白的行踪，为后续行动提供关键线索。陈思诚在警局内部对赵冰进行审问，赵冰透露出李墨白的行踪，为后续行动提供关键线索。</p>
+  <div class="events"><span class="ev">潜入组织据点</span><span class="ev">缴获非法物品</span><span class="ev">赵冰透露李墨白行踪</span></div>
+</section>
+
+<section class="seg" id="seg42">
+  <div class="head">
+    <span class="no">第 42 段</span>
+    <span class="tm">第21集·下</span>
+    <h3>神秘组织覆灭</h3>
+  </div>
+  <p>关宏峰和关宏宇深入调查神秘组织，发现组织核心成员的藏身之处。他们制定周密计划，成功潜入并捣毁组织据点，缴获大量非法物品。同时，赵冰在审讯中透露出李墨白的行踪，为后续追捕李墨白提供了重要线索。事件1：成功捣毁组织据点，事件2：缴获大量非法物品，事件3：赵冰透露李墨白行踪</p>
+  
+</section>
+
+<section class="seg" id="seg43">
+  <div class="head">
+    <span class="no">第 43 段</span>
+    <span class="tm">第22集·上</span>
+    <h3>真相边缘</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的线索，追踪李墨白至一处废弃工厂，发现李墨白正与神秘人物交易。兄弟二人展开激战，成功制服李墨白，但神秘人物逃脱。陈思诚在警局内部对赵冰进行审问，赵冰透露出李墨白的行踪，为后续调查提供关键线索。</p>
+  <div class="events"><span class="ev">关宏峰追踪李墨白</span><span class="ev">兄弟激战神秘人物</span><span class="ev">赵冰提供关键线索</span></div>
+</section>
+
+<section class="seg" id="seg44">
+  <div class="head">
+    <span class="no">第 44 段</span>
+    <span class="tm">第22集·下</span>
+    <h3>真相边缘</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的线索，追踪李墨白至一处废弃工厂，发现李墨白正与神秘人物交易。兄弟二人展开激战，成功制服李墨白，但神秘人物逃脱。陈思诚在警局内部对赵冰进行审讯，试图挖掘更多线索。同时，刘音向关宏峰透露了关于神秘组织的最新情报，为后续调查提供了新的方向。</p>
+  <div class="events"><span class="ev">关宏峰追踪李墨白</span><span class="ev">兄弟激战制服李墨白</span><span class="ev">神秘人物逃脱</span><span class="ev">陈思诚审讯赵冰</span></div>
+</section>
+
+<section class="seg" id="seg45">
+  <div class="head">
+    <span class="no">第 45 段</span>
+    <span class="tm">第23集·上</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇在调查中追踪到李墨白的旧部，通过审讯，旧部透露李墨白曾试图逃离组织，但最终被组织追杀。他们重新审查案件资料，发现关键证据被人为销毁，怀疑是李墨白所为。</p>
+  <div class="events"><span class="ev">旧部透露李墨白逃离组织</span><span class="ev">关键证据被销毁</span><span class="ev">怀疑李墨白所为</span></div>
+</section>
+
+<section class="seg" id="seg46">
+  <div class="head">
+    <span class="no">第 46 段</span>
+    <span class="tm">第23集·下</span>
+    <h3>真相再探</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的协助下，深入调查李墨白的旧部，发现其曾试图逃离组织，但被追杀。他们重新审查案件资料，发现关键证据被销毁，怀疑是李墨白所为。同时，刘音向关宏峰透露，神秘人物可能是赵冰。</p>
+  <div class="events"><span class="ev">调查旧部”，“发现证据被销毁”，“刘音透露赵冰线索</span></div>
+</section>
+
+<section class="seg" id="seg47">
+  <div class="head">
+    <span class="no">第 47 段</span>
+    <span class="tm">第24集·上</span>
+    <h3>工厂激战</h3>
+  </div>
+  <p>关宏峰和关宏宇追踪李墨白至废弃工厂，发现其与神秘人物交易，激战展开，制服李墨白，神秘人物逃脱。陈思诚对赵冰的行动有所怀疑，刘音向关宏峰提供新线索。</p>
+  <div class="events"><span class="ev">激战制服李墨白</span><span class="ev">神秘人物逃脱</span><span class="ev">陈思诚怀疑赵冰</span><span class="ev">刘音提供新线索</span></div>
+</section>
+
+<section class="seg" id="seg48">
+  <div class="head">
+    <span class="no">第 48 段</span>
+    <span class="tm">第24集·下</span>
+    <h3>决战时刻</h3>
+  </div>
+  <p>关宏峰和关宏宇在神秘组织的藏身之处展开决战，成功击溃组织，李墨白被逮捕。关宏峰的身份最终被确认，他决定继续在警队工作，追查更多犯罪线索。</p>
+  <div class="events"><span class="ev">决战神秘组织藏身之处</span><span class="ev">击溃组织逮捕李墨白</span><span class="ev">关宏峰身份确认继续工作</span></div>
+</section>
+
+<section class="seg" id="seg49">
+  <div class="head">
+    <span class="no">第 49 段</span>
+    <span class="tm">第25集·上</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的协助下，深入调查李墨白的旧部，发现其曾试图逃离组织，但被追杀。他们重新审查案件资料，发现关键证据被销毁，怀疑是李墨白所为。同时，刘音向关宏峰提供新线索，指向神秘组织可能存在的秘密基地。</p>
+  <div class="events"><span class="ev">发现李墨白旧部线索</span><span class="ev">关键证据被销毁</span><span class="ev">刘音提供新线索指向秘密基地</span></div>
+</section>
+
+<section class="seg" id="seg50">
+  <div class="head">
+    <span class="no">第 50 段</span>
+    <span class="tm">第25集·下</span>
+    <h3>线索深挖</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的协助下，深入调查李墨白的旧部，发现其曾试图逃离组织，但被追杀。他们重新审查案件资料，发现关键证据被销毁，怀疑是李墨白所为。同时，刘音向关宏峰提供新线索，指向李墨白可能的藏身之处。</p>
+  <div class="events"><span class="ev">关宏峰调查旧部</span><span class="ev">发现证据被销毁</span><span class="ev">刘音提供新线索</span></div>
+</section>
+
+<section class="seg" id="seg51">
+  <div class="head">
+    <span class="no">第 51 段</span>
+    <span class="tm">第26集·上</span>
+    <h3>线索追踪升级</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的协助下，深入调查李墨白的旧部，发现其曾试图逃离组织，但被追杀。他们重新审查案件资料，发现关键证据被销毁，怀疑是李墨白所为。同时，刘音向关宏峰透露了李墨白可能的藏身之处，三人决定展开秘密行动。</p>
+  <div class="events"><span class="ev">调查李墨旧部</span><span class="ev">发现证据被销毁</span><span class="ev">刘音透露藏身线索</span></div>
+</section>
+
+<section class="seg" id="seg52">
+  <div class="head">
+    <span class="no">第 52 段</span>
+    <span class="tm">第26集·下</span>
+    <h3>证据重审</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的协助下，重新审查案件资料，发现关键证据被销毁，怀疑是李墨白所为。他们深入调查李墨白的旧部，发现其曾试图逃离组织，但被追杀。刘音向关宏峰透露更多信息，三人决定调整调查方向。</p>
+  <div class="events"><span class="ev">关键证据被销毁</span><span class="ev">发现李墨白旧部线索</span><span class="ev">刘音提供更多信息</span></div>
+</section>
+
+<section class="seg" id="seg53">
+  <div class="head">
+    <span class="no">第 53 段</span>
+    <span class="tm">第27集·上</span>
+    <h3>真相再探</h3>
+  </div>
+  <p>关宏峰和关宏宇在陈思诚的协助下，深入调查李墨白的旧部，发现其曾试图逃离组织，但被追杀。他们重新审查案件资料，发现关键证据被销毁，怀疑是李墨白所为。同时，刘音向关宏峰透露李墨白可能藏匿的地点。</p>
+  <div class="events"><span class="ev">审查案件资料</span><span class="ev">发现证据被销毁</span><span class="ev">怀疑李墨白</span></div>
+</section>
+
+<section class="seg" id="seg54">
+  <div class="head">
+    <span class="no">第 54 段</span>
+    <span class="tm">第27集·下</span>
+    <h3>线索再寻</h3>
+  </div>
+  <p>关宏峰和关宏宇继续追查，发现李墨白曾试图逃离组织，但被追杀。陈思诚提供关键线索，指出销毁证据的可能是赵冰。刘音透露赵冰与李墨白有旧情，关宏峰决定深入调查赵冰。</p>
+  <div class="events"><span class="ev">发现李墨白逃离组织的线索</span><span class="ev">陈思诚提供销毁证据的线索</span><span class="ev">刘音透露赵冰与李墨白的关系</span></div>
+</section>
+
+<section class="seg" id="seg55">
+  <div class="head">
+    <span class="no">第 55 段</span>
+    <span class="tm">第28集·上</span>
+    <h3>线索追踪</h3>
+  </div>
+  <p>关宏峰和关宏宇追踪赵冰，发现其与李墨白关系密切，赵冰试图掩盖真相。周巡提供关键信息，揭示赵冰曾协助李墨白。关宏峰决定深入调查赵冰的过去，寻找更多线索。</p>
+  <div class="events"><span class="ev">追踪赵冰</span><span class="ev">发现赵冰与李墨白关系密切</span><span class="ev">周巡提供关键信息</span><span class="ev">揭示赵冰协助李墨白</span></div>
+</section>
+
+<section class="seg" id="seg56">
+  <div class="head">
+    <span class="no">第 56 段</span>
+    <span class="tm">第28集·下</span>
+    <h3>赵冰真相大白</h3>
+  </div>
+  <p>关宏峰深入调查赵冰，发现其与李墨白关系密切，赵冰试图掩盖真相。周巡提供关键信息，揭示赵冰曾协助李墨白。关宏峰在赵冰家中找到李墨白的线索，赵冰最终承认协助李墨白，但拒绝透露更多细节。</p>
+  <div class="events"><span class="ev">关宏峰调查赵冰</span><span class="ev">赵冰承认协助李墨白</span><span class="ev">找到李墨白线索</span></div>
+</section>
+
+<section class="seg" id="seg57">
+  <div class="head">
+    <span class="no">第 57 段</span>
+    <span class="tm">第29集·上</span>
+    <h3>赵冰的背叛</h3>
+  </div>
+  <p>关宏峰深入调查赵冰，发现其与李墨白关系密切，赵冰试图掩盖真相。周巡提供关键信息，揭示赵冰曾协助李墨白。关宏峰在赵冰家中找到李墨白的线索，赵冰最终承认协助李墨白，但拒绝透露更多细节。</p>
+  <div class="events"><span class="ev">关宏峰调查赵冰</span><span class="ev">周巡提供关键信息</span><span class="ev">赵冰承认协助李墨白</span></div>
+</section>
+
+<section class="seg" id="seg58">
+  <div class="head">
+    <span class="no">第 58 段</span>
+    <span class="tm">第29集·下</span>
+    <h3>真相终现</h3>
+  </div>
+  <p>关宏峰在赵冰家中找到关键证据，揭露李墨白的罪行，赵冰被迫承认协助。周巡和何勇协助关宏峰，成功锁定李墨白的藏身之处。李墨白最终被捕，真相大白。</p>
+  <div class="events"><span class="ev">找到关键证据</span><span class="ev">揭露罪行</span><span class="ev">赵冰承认协助</span><span class="ev">李墨白被捕</span></div>
+</section>
+
+<section class="seg" id="seg59">
+  <div class="head">
+    <span class="no">第 59 段</span>
+    <span class="tm">第30集·上</span>
+    <h3>李墨白被捕</h3>
+  </div>
+  <p>关宏峰和关宏宇根据赵冰提供的线索，成功找到李墨白的藏身之处。在一场激烈的追逐战中，李墨白被制服，最终被捕。周巡和何勇协助关宏峰，成功锁定李墨白的藏身之处。李墨白最终被捕，真相大白。</p>
+  <div class="events"><span class="ev">关宏峰找到李墨白藏身之处</span><span class="ev">李墨白被捕</span><span class="ev">周巡和何勇协助关宏峰</span></div>
+</section>
+
+<section class="seg" id="seg60">
+  <div class="head">
+    <span class="no">第 60 段</span>
+    <span class="tm">第30集·下</span>
+    <h3>真相大白</h3>
+  </div>
+  <p>关宏峰和关宏宇在赵冰的协助下，逼近李墨白藏身之处。陈思诚率队包围赵冰，赵冰被捕。关宏峰和关宏宇在关键时刻赶到，展开激战。李墨白试图逃脱，但最终被制服。赵冰在审讯中透露出李墨白背后势力的线索，案件真相逐渐明朗。</p>
+  <div class="events"><span class="ev">李墨白被制服</span><span class="ev">赵冰被捕</span><span class="ev">赵冰透露线索</span></div>
+</section>
+
+<section class="seg" id="seg61">
+  <div class="head">
+    <span class="no">第 61 段</span>
+    <span class="tm">第31集·上</span>
+    <h3>真相边缘</h3>
+  </div>
+  <p>关宏峰和关宏宇在审讯赵冰时，赵冰透露出李墨白可能还隐藏着更大的秘密。周巡和李墨白的关系曝光，让关宏峰意识到李墨白可能有着更深的背景。陈思诚对关宏峰的行动表示怀疑，但关宏峰坚持自己的判断。</p>
+  <div class="events"><span class="ev">赵冰透露李墨白秘密</span><span class="ev">周巡与李墨白关系曝光</span><span class="ev">陈思诚怀疑关宏峰行动</span></div>
+</section>
+
+<section class="seg" id="seg62">
+  <div class="head">
+    <span class="no">第 62 段</span>
+    <span class="tm">第31集·下</span>
+    <h3>赵冰揭露真相</h3>
+  </div>
+  <p>赵冰在审讯中透露李墨白可能还隐藏着更大的秘密，关宏峰意识到李墨白可能有着更深的背景。陈思诚对关宏峰的行动表示怀疑，周巡和李墨白的关系曝光。关宏峰和关宏宇在赵冰的协助下，逼近李墨白藏身之处，展开激战。李墨白试图逃脱，但最终被制服。</p>
+  <div class="events"><span class="ev">赵冰揭露李墨白秘密</span><span class="ev">关宏峰怀疑李墨白背景</span><span class="ev">陈思诚怀疑关宏峰行动</span><span class="ev">周巡关系曝光</span></div>
+</section>
+
+<section class="seg" id="seg63">
+  <div class="head">
+    <span class="no">第 63 段</span>
+    <span class="tm">第32集·上</span>
+    <h3>赵冰的背叛</h3>
+  </div>
+  <p>赵冰在审讯中突然倒地，关宏峰发现其身上有针孔摄像头，意识到赵冰可能已经背叛。陈思诚下令逮捕赵冰，关宏峰和关宏宇试图阻止，但被制服。周巡和李墨白的关系曝光，李墨白试图逃跑，但被关宏峰和关宏宇联手制服。</p>
+  <div class="events"><span class="ev">赵冰背叛被揭露</span><span class="ev">陈思诚下令逮捕赵冰</span><span class="ev">关宏峰阻止被捕</span><span class="ev">周巡李墨白关系曝光</span></div>
+</section>
+
+<section class="seg" id="seg64">
+  <div class="head">
+    <span class="no">第 64 段</span>
+    <span class="tm">第32集·下</span>
+    <h3>赵冰背叛真相</h3>
+  </div>
+  <p>赵冰在审讯中突然倒地，关宏峰发现其身上有针孔摄像头，意识到赵冰可能已经背叛。陈思诚下令逮捕赵冰，关宏峰和关宏宇试图阻止，但被制服。周巡和李墨白的关系曝光，李墨白试图逃脱，最终被周巡制服。</p>
+  <div class="events"><span class="ev">赵冰背叛关宏峰</span><span class="ev">陈思诚下令逮捕赵冰</span><span class="ev">关宏峰阻止被捕</span><span class="ev">周巡制服李墨白</span></div>
+</section>
+      </section>
+      
+<section>
+  <h2 class="sec">关键转折</h2>
+  <table><thead><tr><th style="width:150px">位置</th><th>转折</th></tr></thead>
+  <tbody><tr><td>约第6集</td><td>关宏峰发现弟弟涉案，决定暗中调查</td></tr><tr><td>约第12集</td><td>关宏峰和关宏宇开始轮流以同一身份出现</td></tr><tr><td>约第18集</td><td>关宏峰和关宏宇在调查过程中，发现李墨白的线索</td></tr><tr><td>约第24集</td><td>关宏峰和关宏宇接近真相，但遭遇李墨白的反击</td></tr><tr><td>约第30集</td><td>关宏峰和关宏宇揭露李墨白的罪行，案件接近解决</td></tr></tbody></table>
+</section>
+      <section><h2 class="sec">主题关键词</h2><div class="themes"><span class="theme">身份伪装</span><span class="theme">亲情与正义</span><span class="theme">犯罪与惩罚</span><span class="theme">真相与谎言</span></div></section>
+      <section><h2 class="sec">结局走向</h2><div class="ending">关宏峰和关宏宇成功揭露真相，但身份暴露，面临新的挑战，而李墨白最终受到应有的惩罚。</div></section>
+    </main>
+  </div>
+
+  <footer>
+    生成时间 2027-01-02 07:51 · 模型 glm-4-air,glm-4-flash · 共 64 段<br>
+    内容由 AI 依据作品公开剧情整理，仅作阅读参考。
+  </footer>
+</div>
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        if(current) current.classList.remove('active');
+        current = map[e.target.id];
+        if(current) current.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-10% 0px -75% 0px', threshold:0});
+  document.querySelectorAll('section.seg').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
